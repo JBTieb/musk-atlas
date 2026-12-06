@@ -15,7 +15,9 @@ This weekly pass covers what no free API provides: new or changed sites, new fin
      delivery reports, Starlink subscriber milestones, valuation events (tender offers, funding rounds,
      market-cap changes for listed companies), corporate events (mergers, listings).
    - Major news per site (max 5 per site, newest first) and per company (max 6).
-4. Edit only `data/sites/*.json`, `data/financials.json`, `data/changelog.json` (and `data/config.json`
+   - Energy: new power figures per site (turbines, grid connections, data-centre MW, Megapack/cell
+     factory output), storage deployments, compute-power totals, and new or revised goals.
+4. Edit only `data/sites/*.json`, `data/financials.json`, `data/power_patch.json`, `data/energy.json`, `data/changelog.json` (and `data/config.json`
    to add a ticker when a company lists). Never invent coordinates or figures; every new site and every
    number needs a source URL. Unknown = `null`.
 5. Add one changelog entry per meaningful change, newest first, e.g.

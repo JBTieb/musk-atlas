@@ -13,7 +13,7 @@ export const S = {
   sites: [], byId: new Map(), fin: null, quotes: null, launches: null, sc: null, changelog: { entries: [] }, meta: {},
   year: NOW_YEAR, nowYear: NOW_YEAR,
   filters: { companies: new Set(COMPANY_ORDER), statuses: new Set(['operational', 'construction', 'planned', 'paused']), categories: new Set(Object.keys(CATEGORIES)) },
-  live: { starlink: true, launches: true, superchargers: false, news: true },
+  live: { starlink: true, launches: true, superchargers: false, news: true, power: false },
   base: 'auto',
   selected: null,
 };
@@ -154,6 +154,7 @@ function addLayers() {
   map.addSource('sats', { type: 'geojson', data: empty() });
   map.addSource('pads', { type: 'geojson', data: empty() });
   map.addSource('selected', { type: 'geojson', data: empty() });
+  map.addSource('power', { type: 'geojson', data: empty() });
 
   const companyColor = ['match', ['get', 'company'], ...COMPANY_ORDER.flatMap(c => [c, COMPANIES[c].color]), '#888'];
 
@@ -189,6 +190,18 @@ function addLayers() {
       'circle-stroke-color': ['match', ['get', 's'], 'o', '#0b0f14', '#eb6263'],
       'circle-stroke-width': 1.5,
     },
+  });
+
+  // Power: planned size as a faint disc, current size as a stronger disc
+  const kindColor = ['match', ['get', 'kind'], 'generation', '#f2a600', 'storage', '#00b894', 'manufacturing', '#338ced', '#9887ef'];
+  const powerRadius = key => ['interpolate', ['linear'], ['zoom'], 1, ['*', 0.32, ['sqrt', ['get', key]]], 6, ['*', 0.8, ['sqrt', ['get', key]]], 12, ['*', 2.2, ['sqrt', ['get', key]]]];
+  map.addLayer({
+    id: 'power-target', type: 'circle', source: 'power', filter: ['>', ['get', 'tgt'], 0],
+    paint: { 'circle-radius': powerRadius('tgt'), 'circle-color': kindColor, 'circle-opacity': 0.1, 'circle-stroke-color': kindColor, 'circle-stroke-width': 1, 'circle-stroke-opacity': 0.55, 'circle-pitch-alignment': 'map' },
+  });
+  map.addLayer({
+    id: 'power-current', type: 'circle', source: 'power', filter: ['>', ['get', 'cur'], 0],
+    paint: { 'circle-radius': powerRadius('cur'), 'circle-color': kindColor, 'circle-opacity': 0.32, 'circle-stroke-color': kindColor, 'circle-stroke-width': 1.5, 'circle-pitch-alignment': 'map' },
   });
 
   // Tunnels
@@ -264,10 +277,32 @@ function refreshSites() {
   const { pts, lines, shown, operating, undated } = siteFeatures();
   map.getSource('sites').setData({ type: 'FeatureCollection', features: pts });
   map.getSource('tunnels').setData({ type: 'FeatureCollection', features: lines });
+  refreshPower();
   document.getElementById('tl-sub').textContent = S.year > NOW_YEAR
     ? `${shown} sites · projected from announced dates`
     : `${shown} sites shown · ${operating} operating${undated ? ` · ${undated} without a known date hidden` : ''}`;
   renderFilterCounts();
+}
+
+function refreshPower() {
+  if (!map.getSource('power')) return;
+  const on = S.live.power;
+  for (const id of ['power-target', 'power-current']) map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
+  if (!on) return;
+  const feats = [];
+  for (const s of S.sites) {
+    const p = s.power;
+    if (!p || p.kind === 'manufacturing' || !isFinite(s.lat)) continue; // GWh/yr is not MW: tab + site panel only
+    const st = statusAt(s, S.year);
+    if (!visible(s, st)) continue;
+    // storage is MWh; draw it at half weight so a 1 GWh battery does not look like a 1 GW plant
+    const w = p.kind === 'storage' ? 0.5 : 1;
+    const cur = S.year >= NOW_YEAR || st === 'operational' ? (p.current_mw ?? 0) * w : 0;
+    const tgt = (S.year >= NOW_YEAR ? (p.target_mw ?? 0) : 0) * w;
+    if (!cur && !tgt) continue;
+    feats.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [s.lon, s.lat] }, properties: { id: s.id, kind: p.kind, cur, tgt } });
+  }
+  map.getSource('power').setData({ type: 'FeatureCollection', features: feats });
 }
 
 function refreshSuperchargers() {
@@ -287,17 +322,44 @@ function refreshSuperchargers() {
   map.getSource('sc').setData({ type: 'FeatureCollection', features: feats });
 }
 
-let satTimer = null;
+let satOn = false, satLast = 0, satRaf = 0;
 function refreshStarlink() {
   if (!map.getLayer('sats')) return;
-  const on = S.live.starlink && starlink.count() > 0 && S.year === NOW_YEAR;
-  map.setLayoutProperty('sats', 'visibility', on ? 'visible' : 'none');
-  clearInterval(satTimer);
-  if (!on) return;
-  const tick = () => map.getSource('sats').setData(starlink.positions(new Date()));
-  tick();
-  satTimer = setInterval(tick, 3000);
+  satOn = S.live.starlink && starlink.count() > 0 && S.year === NOW_YEAR;
+  map.setLayoutProperty('sats', 'visibility', satOn ? 'visible' : 'none');
+  if (satOn && !satRaf) { satLast = 0; satRaf = requestAnimationFrame(satFrame); }
 }
+
+// Interpolated positions every frame-ish. Zoomed out the whole constellation is drawn
+// (movement is sub-pixel there, so ~2.5 updates/s is enough); zoomed in only satellites near
+// the view are sent, at up to ~30 updates/s, so motion stays smooth without heavy setData calls.
+function satUpdate(t) {
+  satLast = t;
+  const z = map.getZoom();
+  let bounds = null;
+  if (z >= 3.5) {
+    const b = map.getBounds();
+    const padLon = Math.min(60, (b.getEast() - b.getWest()) * 0.25 + 2), padLat = 6;
+    let w = b.getWest() - padLon, e = b.getEast() + padLon;
+    if (e - w >= 360) { w = -180; e = 180; }
+    const wrap = x => ((x + 540) % 360) - 180;
+    bounds = [wrap(w), Math.max(-90, b.getSouth() - padLat), wrap(e), Math.min(90, b.getNorth() + padLat)];
+  }
+  map.getSource('sats').setData(starlink.positions(Date.now(), bounds));
+}
+function satFrame(t) {
+  satRaf = 0;
+  if (!satOn) return;
+  const z = map.getZoom();
+  const interval = z < 2.5 ? 400 : z < 4 ? 120 : 33;
+  if (t - satLast >= interval) satUpdate(t);
+  satRaf = requestAnimationFrame(satFrame);
+}
+// Fallback when the browser throttles animation frames (background tab, hidden pane).
+setInterval(() => {
+  const t = performance.now();
+  if (satOn && map?.getSource('sats') && t - satLast > 1500) satUpdate(t);
+}, 1000);
 
 function refreshPads() {
   if (!map.getSource('pads')) return;
@@ -401,6 +463,7 @@ function renderFilters() {
     toggleRow({ id: 'starlink', label: 'Starlink satellites', checked: S.live.starlink, color: '#7fe0cc', hint: starlink.count() ? `${starlink.count().toLocaleString('en-US')} tracked live` : 'loading…' }),
     toggleRow({ id: 'launches', label: 'Upcoming launches', checked: S.live.launches, color: '#5fb4ff', hint: 'pads with a launch in the next 45 days' }),
     toggleRow({ id: 'superchargers', label: 'Tesla Superchargers', checked: S.live.superchargers, color: '#eb6263', hint: scT ? `${scT.sites_open.toLocaleString('en-US')} open · ${scT.stalls_open.toLocaleString('en-US')} stalls` : 'loading…' }),
+    toggleRow({ id: 'power', label: 'Power (MW)', checked: S.live.power, color: '#f2a600', hint: `${S.sites.filter(x => x.power && x.power.kind !== 'manufacturing').length} sites sized by MW generated, drawn or stored` }),
     toggleRow({ id: 'news', label: 'Recent news pulse', checked: S.live.news, color: '#5fb4ff', hint: 'sites with news in the last 45 days' }),
   ].join('');
   fl.onchange = e => { S.live[e.target.dataset.id] = e.target.checked; refreshAll(); };
@@ -594,6 +657,10 @@ function wireMap() {
   });
   map.on('mouseleave', 'sites', () => { map.getCanvas().style.cursor = ''; hoverPop.remove(); });
   map.on('click', 'sites', e => { hoverPop.remove(); selectSite(e.features[0].properties.id, { fly: false }); openSide(); });
+  for (const id of ['power-current', 'power-target']) map.on('click', id, e => {
+    if (map.queryRenderedFeatures(e.point, { layers: ['sites'] }).length) return;
+    selectSite(e.features[0].properties.id, { fly: false }); openSide();
+  });
   map.on('click', 'tunnels', e => selectSite(e.features[0].properties.id, { fly: false }));
   map.on('click', 'tunnels-planned', e => selectSite(e.features[0].properties.id, { fly: false }));
 
@@ -608,8 +675,9 @@ function wireMap() {
     pin.setLngLat(e.features[0].geometry.coordinates).setHTML(`<div class="pop-t">Supercharger · ${fmt.esc(p.name)}</div><div class="pop-s">${st}${p.stalls !== 'null' && p.stalls ? ` · ${p.stalls} stalls` : ''}${p.kw && p.kw !== 'null' ? ` · ${p.kw} kW` : ''}${p.yr && p.yr !== 'null' ? ` · since ${p.yr}` : ''}</div><div class="pop-s">Source: supercharge.info</div>`).addTo(map);
   });
   map.on('click', 'sats', e => {
-    const p = e.features[0].properties;
-    pin.setLngLat(e.features[0].geometry.coordinates).setHTML(`<div class="pop-t">${fmt.esc(p.name)}</div><div class="pop-s">NORAD ${p.norad} · altitude ${p.alt} km${p.vel ? ` · ${p.vel} km/s` : ''}</div>${p.low ? '<div class="pop-s">Low orbit: recently launched or de-orbiting</div>' : ''}`).addTo(map);
+    const p = starlink.info(e.features[0].properties.i);
+    if (!p) return;
+    pin.setLngLat(e.features[0].geometry.coordinates).setHTML(`<div class="pop-t">${fmt.esc(p.name)}</div><div class="pop-s">NORAD ${p.norad}${p.alt ? ` · altitude ${p.alt} km` : ''}${p.vel ? ` · ${p.vel} km/s` : ''}</div>${p.inc ? `<div class="pop-s">Inclination ${p.inc}° · one orbit every ${p.period} min</div>` : ''}${p.alt && p.alt < 400 ? '<div class="pop-s">Low orbit: recently launched or de-orbiting</div>' : ''}`).addTo(map);
   });
   map.on('click', 'pads', e => {
     const p = e.features[0].properties;
@@ -618,12 +686,12 @@ function wireMap() {
     const rows = pad.launches.slice(0, 5).map(l => `<div style="margin-top:5px"><b>${fmt.esc(l.mission ?? l.name)}</b><div class="pop-s">${fmt.esc(l.rocket ?? '')} · ${fmt.dateTime(l.net)}</div></div>`).join('');
     pin.setLngLat(e.features[0].geometry.coordinates).setHTML(`<div class="pop-t">${fmt.esc(pad.pad)}</div><div class="pop-s">${fmt.esc(pad.location ?? '')}</div>${rows}`).addTo(map);
   });
-  for (const id of ['sc-cluster', 'sc-point', 'sats', 'pads', 'tunnels', 'tunnels-planned']) {
+  for (const id of ['sc-cluster', 'sc-point', 'sats', 'pads', 'tunnels', 'tunnels-planned', 'power-current', 'power-target']) {
     map.on('mouseenter', id, () => map.getCanvas().style.cursor = 'pointer');
     map.on('mouseleave', id, () => map.getCanvas().style.cursor = '');
   }
   map.on('click', e => {
-    const hit = map.queryRenderedFeatures(e.point, { layers: ['sites', 'sc-cluster', 'sc-point', 'sats', 'pads', 'tunnels', 'tunnels-planned'].filter(l => map.getLayer(l)) });
+    const hit = map.queryRenderedFeatures(e.point, { layers: ['sites', 'sc-cluster', 'sc-point', 'sats', 'pads', 'tunnels', 'tunnels-planned', 'power-current', 'power-target'].filter(l => map.getLayer(l)) });
     if (!hit.length) clearSelection();
   });
 }
@@ -643,6 +711,7 @@ async function boot() {
     getJson('live/quotes.json'),
     getJson('live/launches.json'),
   ]);
+  const [energy, powerPatch] = await Promise.all([getJson('energy.json'), getJson('power_patch.json')]);
   const seen = new Set();
   for (const f of siteFiles) {
     for (const s of f?.sites ?? []) {
@@ -653,6 +722,8 @@ async function boot() {
     }
     if (f?.updated && (!S.sitesUpdated || f.updated > S.sitesUpdated)) S.sitesUpdated = f.updated;
   }
+  for (const [id, p] of Object.entries(powerPatch?.sites ?? {})) { const s = S.byId.get(id); if (s) s.power = p; }
+  S.energy = energy;
   Object.assign(S, { fin, changelog: changelog ?? { entries: [] }, meta: meta ?? {}, quotes, launches });
 
   panels = initPanels(S, { selectSite, flyTo, openSide, countdown, statusAt, renderTicker });

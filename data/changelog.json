@@ -1,1 +1,12 @@
-{"entries":[{"date":"2026-12-06","text":"Musk Atlas launched: first full map of built, under-construction and planned sites."}]}
+{
+ "entries": [
+  {
+   "date": "2026-12-06",
+   "text": "Added energy: power (MW) per site, totals and stated goals (Energy tab and Power layer); smoother Starlink motion."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Musk Atlas launched: first full map of built, under-construction and planned sites."
+  }
+ ]
+}

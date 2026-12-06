@@ -49,6 +49,11 @@ jobs:
         run: |
           mkdir -p _site
           cp -r index.html css js data favicon.svg _site/
+          # cache-bust our own modules and stylesheet per deploy
+          V=${{ github.run_id }}
+          sed -i "s#js/app.js\"#js/app.js?v=$V\"#; s#css/app.css\"#css/app.css?v=$V\"#" _site/index.html
+          sed -i -E "s#(from '\./[a-z]+)\.js'#\1.js?v=$V'#g" _site/js/*.js
+          grep -c "?v=$V" _site/index.html _site/js/app.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

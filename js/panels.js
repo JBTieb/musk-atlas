@@ -23,6 +23,7 @@ export function initPanels(S, api) {
     document.querySelectorAll('.tab-pane').forEach(p => p.classList.toggle('on', p.dataset.pane === name));
     if (open) api.openSide();
     if (name === 'markets') renderMarkets();
+    if (name === 'energy') renderEnergy();
     if (name === 'launches') renderLaunches();
     if (name === 'portfolio') renderPortfolio();
     if (name === 'news') renderNews();
@@ -75,6 +76,7 @@ export function initPanels(S, api) {
       </div>
       ${s.summary ? `<p class="summary">${esc(s.summary)}</p>` : ''}
       ${stats.length ? `<div class="kv-grid">${stats.map(x => `<div class="kv"><div class="k">${esc(x.k)}</div><div class="v">${esc(x.v)}</div></div>`).join('')}</div>` : ''}
+      ${powerBlock(s.power)}
       <div class="actions">
         <button class="btn" id="fly-here">Fly here</button>
         <a class="btn-ghost" style="display:inline-flex;align-items:center" href="${gmaps}" target="_blank" rel="noopener">Google Maps ↗</a>
@@ -334,6 +336,93 @@ export function initPanels(S, api) {
       <div class="co-chips"><button class="co-chip ${newsCo === 'all' ? 'on' : ''}" data-nco="all">All</button>${present.map(c => `<button class="co-chip ${newsCo === c ? 'on' : ''}" data-nco="${c}"><span class="dot" style="background:${COMPANIES[c].color}"></span>${COMPANIES[c].short}</button>`).join('')}</div>
       <ul class="news-list">${shown.map(n => `<li><div class="d"><span class="dot" style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${COMPANIES[n.company]?.color}"></span>${fmt.date(n.date)} · ${esc(fmt.host(n.url))}${n.site ? ` · <button class="site-link" data-site="${n.site}">${esc(n.siteName)}</button>` : ''}</div><a href="${fmt.safeUrl(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`).join('') || '<div class="empty">No news yet</div>'}</ul>`;
     el.querySelectorAll('[data-nco]').forEach(b => b.onclick = () => { newsCo = b.dataset.nco; renderNews(); });
+  }
+
+  // ------------------------------------------------------------ energy
+  const KIND = {
+    generation: { label: 'Power generation', color: '#f2a600' },
+    consumption: { label: 'Power demand', color: '#9887ef' },
+    storage: { label: 'Battery storage', color: '#00b894' },
+    manufacturing: { label: 'Manufacturing capacity', color: '#338ced' },
+  };
+  const mw = v => v == null ? '—' : v >= 1000 ? `${(v / 1000).toFixed(v >= 10000 ? 0 : 2).replace(/\.?0+$/, '')} GW` : `${Math.round(v)} MW`;
+  const mwh = v => v == null ? '—' : v >= 1000 ? `${(v / 1000).toFixed(2).replace(/\.?0+$/, '')} GWh` : `${Math.round(v)} MWh`;
+  const powerVal = (p, v) => p.kind === 'storage' ? mwh(v) : mw(v);
+
+  function progressBar(cur, target, color) {
+    if (cur == null || !target) return '';
+    const pctv = Math.max(0, Math.min(100, cur / target * 100));
+    return `<div class="prog" title="${pctv.toFixed(0)}% of target"><div style="width:${pctv}%;background:${color}"></div></div>`;
+  }
+
+  function powerBlock(p) {
+    if (!p) return '';
+    const k = KIND[p.kind] ?? KIND.consumption;
+    const rows = [];
+    if (p.current_mw != null) rows.push(['Now', powerVal(p, p.current_mw)]);
+    if (p.target_mw != null) rows.push([`Target${p.target_date ? ` (${esc(p.target_date)})` : ''}`, powerVal(p, p.target_mw)]);
+    if (p.manufacturing_gwh_per_year != null) rows.push(['Output capacity', `${p.manufacturing_gwh_per_year} GWh/yr`]);
+    if (p.manufacturing_target_gwh_per_year != null) rows.push(['Output target', `${p.manufacturing_target_gwh_per_year} GWh/yr`]);
+    if (p.source_type) rows.push(['Source', esc(p.source_type)]);
+    return `<div class="sec-title" style="margin-top:4px">Energy<span class="badge"><span class="dot" style="background:${k.color}"></span>${k.label}${p.estimate ? ' · estimate' : ''}</span></div>
+      <div class="kv-grid">${rows.map(([a, b]) => `<div class="kv"><div class="k">${a}</div><div class="v">${b}</div></div>`).join('')}</div>
+      ${progressBar(p.current_mw, p.target_mw, k.color)}
+      ${p.note ? `<p class="summary" style="font-size:12.5px;margin-top:8px">${esc(p.note)}</p>` : ''}
+      ${p.sources?.length ? `<div class="sources" style="margin:-6px 0 14px">${p.sources.map(u => `<a href="${fmt.safeUrl(u)}" target="_blank" rel="noopener">${esc(fmt.host(u))}</a>`).join(' · ')}</div>` : ''}`;
+  }
+
+  function renderEnergy() {
+    const el = $('pane-energy');
+    const E = S.energy;
+    const powered = S.sites.filter(x => x.power);
+    if (!E && !powered.length) { el.innerHTML = '<div class="empty">Energy data is not available yet.</div>'; return; }
+    // Sums over mapped sites, per kind
+    const sum = (kind, key) => powered.filter(x => x.power.kind === kind && x.power[key] != null).reduce((a, x) => a + x.power[key], 0);
+    const mapped = ['consumption', 'generation', 'storage'].map(kind => ({
+      kind, cur: sum(kind, 'current_mw'),
+      tgt: powered.filter(x => x.power.kind === kind).reduce((a, x) => a + (x.power.target_mw ?? x.power.current_mw ?? 0), 0),
+      n: powered.filter(x => x.power.kind === kind).length,
+    })).filter(m => m.n);
+    const unitFmt = (v, u) => v == null ? '—' : `${(+v).toLocaleString('en-US', { maximumFractionDigits: 2 })} ${esc(u ?? '')}`;
+    const totals = E?.totals ?? [], goals = E?.goals ?? [], hist = E?.history ?? [];
+    const histMetrics = [...new Set(hist.map(h => h.metric))];
+    const top = powered.slice().sort((a, b) => (b.power.target_mw ?? b.power.current_mw ?? 0) - (a.power.target_mw ?? a.power.current_mw ?? 0)).slice(0, 25);
+
+    el.innerHTML = `
+      <div class="note">How much power the companies generate, use and store at their own sites, and what they have said they will reach. Data-centre figures are power demand; storage is in MWh/GWh.</div>
+      ${mapped.length ? `<div class="sec-title" style="margin-top:0">Mapped sites, added up</div>
+      <div class="kv-grid">${mapped.map(m => `<div class="kv"><div class="k">${KIND[m.kind].label}</div><div class="v">${m.kind === 'storage' ? mwh(m.cur) : mw(m.cur)}</div>
+        <div class="k" style="text-transform:none;letter-spacing:0;margin-top:2px">${m.n} sites · planned ${m.kind === 'storage' ? mwh(m.tgt) : mw(m.tgt)}</div>${progressBar(m.cur, m.tgt, KIND[m.kind].color)}</div>`).join('')}</div>` : ''}
+      ${totals.length ? `<div class="sec-title">Totals and targets</div>
+      ${totals.map(t => `<div class="goal">
+        <div class="goal-top"><span>${esc(t.label)}${t.estimate ? '<span class="est">est</span>' : ''}</span><span class="goal-num">${unitFmt(t.current, t.unit)}${t.target != null ? ` <span class="muted">→ ${unitFmt(t.target, t.unit)}${t.target_date ? ` by ${esc(t.target_date)}` : ''}</span>` : ''}</span></div>
+        ${progressBar(t.current, t.target, '#5fb4ff')}
+        ${t.note ? `<div class="goal-note">${esc(t.note)}${t.current_date ? ` · as of ${esc(t.current_date)}` : ''}</div>` : ''}
+        ${t.sources?.length ? `<div class="sources">${t.sources.slice(0, 3).map(u => `<a href="${fmt.safeUrl(u)}" target="_blank" rel="noopener">${esc(fmt.host(u))}</a>`).join(' · ')}</div>` : ''}
+      </div>`).join('')}` : ''}
+      ${histMetrics.length ? `<div class="chart-title"><span>History</span><select id="en-hist">${histMetrics.map(m => `<option>${esc(m)}</option>`).join('')}</select></div><div class="chart" id="ch-energy"></div><div id="tv-energy"></div>` : ''}
+      ${goals.length ? `<div class="sec-title">Stated goals</div>
+      <ul class="news-list">${goals.slice().sort((a, b) => String(a.target_year ?? 9999).localeCompare(String(b.target_year ?? 9999))).map(g => `<li>
+        <div class="d"><span class="dot" style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${COMPANIES[g.company]?.color ?? '#888'}"></span>${esc(COMPANIES[g.company]?.short ?? g.company ?? '')} · said ${fmt.date(g.date_said)}${g.who ? ` · ${esc(g.who)}` : ''}</div>
+        <div><b>${g.target != null ? `${(+g.target).toLocaleString('en-US')} ${esc(g.metric ?? '')}` : ''}${g.target_year ? ` by ${esc(g.target_year)}` : ''}</b> — ${esc(g.goal)}</div>
+        ${g.progress ? `<div class="goal-note">Status: ${esc(g.progress)}</div>` : ''}
+        ${g.sources?.length ? `<div class="sources">${g.sources.slice(0, 3).map(u => `<a href="${fmt.safeUrl(u)}" target="_blank" rel="noopener">${esc(fmt.host(u))}</a>`).join(' · ')}</div>` : ''}
+      </li>`).join('')}</ul>` : ''}
+      ${top.length ? `<div class="sec-title">Largest sites by power</div>
+      <table class="data"><thead><tr><th>Site</th><th>Now</th><th>Target</th></tr></thead><tbody>
+      ${top.map(x => `<tr><td><button class="site-link" data-site="${x.id}" style="border:0;background:none;padding:0;color:var(--accent);text-align:left"><span class="dot" style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${KIND[x.power.kind]?.color}"></span> ${esc(x.name)}</button></td><td>${powerVal(x.power, x.power.current_mw)}</td><td>${powerVal(x.power, x.power.target_mw)}</td></tr>`).join('')}
+      </tbody></table>` : ''}
+      <p class="sources" style="margin-top:14px">Updated ${esc(E?.updated ?? '—')}. Company and press figures; estimates and Musk claims are marked. Turn on the "Power" layer to see these sites sized by MW on the globe.</p>`;
+    if (histMetrics.length) {
+      const sel = $('en-hist');
+      const draw = () => {
+        const rows = hist.filter(h => h.metric === sel.value).sort((a, b) => String(a.period).localeCompare(String(b.period)));
+        const unit = rows[0]?.unit ?? '';
+        barChart($('ch-energy'), rows.map(r => ({ label: String(r.period), value: r.value, note: r.note })), { color: '#00b894', format: v => `${fmt.num(v)} ${unit}`, shortLabel: l => l.replace(/^20(\d\d)-/, "'$1 ") });
+        $('tv-energy').innerHTML = tableView(rows.slice().reverse(), [{ key: 'period', label: 'Period' }, { key: 'value', label: `${sel.value} (${unit})`, fmt: v => fmt.num(v) }]);
+      };
+      sel.onchange = draw; draw();
+    }
   }
 
   function refreshLive() {

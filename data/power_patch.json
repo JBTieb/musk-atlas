@@ -1,0 +1,359 @@
+{
+ "updated": "2026-12-06",
+ "sites": {
+  "xai-colossus-2": {
+   "kind": "consumption",
+   "source_type": "mixed",
+   "current_mw": 946,
+   "target_mw": 1531,
+   "target_date": "2027-Q1",
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Epoch AI estimates about 946 MW of IT power now (another Epoch page lists 1,246 MW; the gap is date or definition) and projects about 1,531 MW in Q1 2027. Musk said on 29 Nov 2026 that the TVA 500 kV link adds nearly 1 GW; TVA confirmed the connection and on-site batteries but not that figure (only a 'more than 100 MW' load approval is documented). Reports cite 720 Megapacks on site (press count, unverified).",
+   "estimate": true,
+   "sources": [
+    "https://epoch.ai/data/ai-data-centers/directory/colossus-2",
+    "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+    "https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/",
+    "https://baxtel.com/news/tva-connects-spacex-s-colossus-2-campus-to-grid-adding-nearly-1-gw",
+    "https://cryptobriefing.com/tesla-largest-grid-battery-xai-memphis/"
+   ]
+  },
+  "xai-southaven-permanent-plant": {
+   "kind": "generation",
+   "source_type": "gas turbines",
+   "current_mw": null,
+   "target_mw": 1200,
+   "target_date": "2027",
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "41 permanent gas turbines, 1,200 MW maximum generation, permitted by MDEQ on 10 March 2026. Not yet reported operating; a permit-based tracker puts completion around July 2027, when the temporary turbines must be gone.",
+   "estimate": false,
+   "sources": [
+    "https://www.datacenterdynamics.com/news/musks-xai-gets-go-ahead-for-41-natural-gas-turbines-in-mississippi-to-power-colossus-data-centers/",
+    "https://mississippitoday.org/2026/03/10/xai-permit-approved-southaven/",
+    "https://mississippitoday.org/2026/07/31/southaven-xai-turbines-deadline/"
+   ]
+  },
+  "xai-southaven-power-plant": {
+   "kind": "generation",
+   "source_type": "gas turbines",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": "2027-07",
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "69 temporary mobile turbines feed Colossus 2; under a July 2026 agreed order they are to be retired between Aug 2026 and Jul 2027, replaced by the 1.2 GW permanent plant. No reliable per-unit MW total found; some press cite up to about 1.24 GW of on-site gas capacity in total (unverified), so current_mw is left null. Mississippi Today reported the units had no air permit.",
+   "estimate": true,
+   "sources": [
+    "https://mississippitoday.org/2026/07/31/southaven-xai-turbines-deadline/",
+    "https://mississippitoday.org/2026/03/10/xai-permit-approved-southaven/",
+    "https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/"
+   ]
+  },
+  "xai-colossus-1": {
+   "kind": "consumption",
+   "source_type": "mixed",
+   "current_mw": 300,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "About 300 MW: 150 MW from MLGW/TVA plus a further 150 MW requested (total 300 MW), with about 150 MW of Tesla Megapacks as backup (Greater Memphis Chamber, 2025). Press figures for the Megapack count differ (119 to 168 units). Later analyst work cites roughly 500 MW total capacity including batteries after temporary turbines were removed.",
+   "estimate": true,
+   "sources": [
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/musks-colossus-is-fully-operational-with-200-000-gpus-backed-by-tesla-batteries-phase-2-to-consume-300-mw-enough-to-power-300-000-homes",
+    "https://cleanview.co/reports/behind-the-meter-data-centers/full-report/colossus",
+    "https://www.canarymedia.com/articles/batteries/xai-massive-battery-memphis-data-center"
+   ]
+  },
+  "xai-colossus-1-power": {
+   "kind": "generation",
+   "source_type": "mixed",
+   "current_mw": 198,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Tracker-listed on-site generation of about 198 MW (turbines, after some temporary units were removed) plus Tesla Megapacks (168 installed by May 2025 per press; MWh not published). The Cleanview figure is from a customer-only report and could not be verified here.",
+   "estimate": true,
+   "sources": [
+    "https://cleanview.co/reports/behind-the-meter-data-centers/full-report/colossus",
+    "https://www.canarymedia.com/articles/batteries/xai-massive-battery-memphis-data-center",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/musks-colossus-is-fully-operational-with-200-000-gpus-backed-by-tesla-batteries-phase-2-to-consume-300-mw-enough-to-power-300-000-homes"
+   ]
+  },
+  "xai-minihard": {
+   "kind": "consumption",
+   "source_type": "grid",
+   "current_mw": null,
+   "target_mw": 400,
+   "target_date": null,
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Epoch AI describes the next phase next to Colossus 2 as at least 220,000 GB300 chips and over 400 additional MW. Musk confirmed it as a data centre in July 2026; no official MW figure.",
+   "estimate": true,
+   "sources": [
+    "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
+   ]
+  },
+  "xai-atlanta-qts": {
+   "kind": "consumption",
+   "source_type": "grid",
+   "current_mw": 17,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Epoch AI estimates about 17 MW IT power for about 11,000 H100-equivalents (12,448 GPUs listed). The whole QTS facilities are far larger; this is xAI/X's share only.",
+   "estimate": true,
+   "sources": [
+    "https://epoch.ai/data/ai-data-centers/directory/xai-qts-atlanta"
+   ]
+  },
+  "xai-saudi-humain": {
+   "kind": "consumption",
+   "source_type": null,
+   "current_mw": null,
+   "target_mw": 500,
+   "target_date": null,
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Announced 19 Nov 2025: 500 MW data centre with HUMAIN and Nvidia chips. No construction schedule, site or power-supply plan found.",
+   "estimate": false,
+   "sources": [
+    "https://www.nbcnews.com/tech/tech-news/elon-musk-announces-massive-xai-data-center-saudi-arabia-x-rcna244804",
+    "https://news.bloomberglaw.com/tech-and-telecom-law/musks-xai-to-build-500-megawatt-data-center-in-saudi-arabia"
+   ]
+  },
+  "xai-starbase-data-center": {
+   "kind": "generation",
+   "source_type": "gas turbines",
+   "current_mw": null,
+   "target_mw": 750,
+   "target_date": "2026-11",
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Texas issued a permit on 16 Nov 2026 for 35 gas turbines, about 750 MW (earlier filing: 748 MW). A separate TCEQ permit request of 13 Nov lists up to 4.3 GW of Bloom Energy fuel cells (not confirmed by SpaceX or Bloom; permit headroom often exceeds what is built). Reports say more than $250M of Megapacks are already installed (MWh not given). target_date marks the permit, not an in-service date.",
+   "estimate": true,
+   "sources": [
+    "https://datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report",
+    "https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/",
+    "https://baxtel.com/news/spacex-permit-lists-4-3gw-of-bloom-fuel-cells-at-starbase-data-center"
+   ]
+  },
+  "tesla-cortex-1": {
+   "kind": "consumption",
+   "source_type": "grid",
+   "current_mw": 105,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "More than 105 MW in Tesla's Q3 2026 update (secondary coverage; earlier Q2 figure was about 90 MW).",
+   "estimate": false,
+   "sources": [
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://fourweekmba.com/ai-tesla-plans-400-mw-of-ai-training-compute-from-over-225-mw/"
+   ]
+  },
+  "tesla-cortex-2": {
+   "kind": "consumption",
+   "source_type": "mixed",
+   "current_mw": 120,
+   "target_mw": 500,
+   "target_date": null,
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "More than 120 MW in Tesla's Q3 2026 update. The full Cortex 2 design ceiling is reported as 500 MW with no timeline (single-source). Tesla targets 400 MW of training compute across Giga Texas (Cortex 1 + 2 + about 40 MW elsewhere) by end of 2026. About 130 Megapacks buffer the site.",
+   "estimate": true,
+   "sources": [
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://fourweekmba.com/ai-tesla-plans-400-mw-of-ai-training-compute-from-over-225-mw/",
+    "https://notateslaapp.com/news/4509/tesla-doubles-texas-ai-compute-capacity-in-q2-2026",
+    "https://www.basenor.com/blogs/news/tesla-cortex-2-ai-cluster-is-live-and-running-workloads"
+   ]
+  },
+  "tesla-giga-texas": {
+   "kind": "generation",
+   "source_type": "solar",
+   "current_mw": 10,
+   "target_mw": 30,
+   "target_date": null,
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Rooftop solar planned at 30 MW (about 70,000 panels). A presentation to Travis County said Phase 1 let the factory draw 10 MW; trackers list 5 MW or 1.9 MWac operating, so the current figure is uncertain. Tesla also signed in July 2026 to buy the output of a 140 MWac solar farm (online 2029).",
+   "estimate": true,
+   "sources": [
+    "https://www.torquenews.com/14335/giga-texas-will-boast-worlds-largest-solar-array-staggering-30-mw",
+    "https://cleanview.co/power-projects/operating/solar-farms/texas/65070/austin-tx-gigafactory"
+   ]
+  },
+  "tesla-giga-texas-4680": {
+   "kind": "manufacturing",
+   "source_type": "battery",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": 40,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "A Tesla investor-deck exhibit lists Texas 4680 capacity as over 40 GWh/yr, in production (quarter of the exhibit unconfirmed). This is listed installed capacity, not actual output, which Tesla says is constrained.",
+   "estimate": true,
+   "sources": [
+    "https://sec.gov/Archives/edgar/data/1318605/000162828026049213/exhibit991.htm"
+   ]
+  },
+  "tesla-megafactory-lathrop": {
+   "kind": "manufacturing",
+   "source_type": "battery",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": 40,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Listed at 40 GWh/yr of Megapack capacity in the Q3 2026 update; Utility Dive earlier reported 80 GWh combined for California plus Shanghai at 40 GWh each. Tesla notes installed capacity is not the current production rate.",
+   "estimate": false,
+   "sources": [
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://www.utilitydive.com/news/tesla-battery-storage-ev-samsung-lg/811266/"
+   ]
+  },
+  "tesla-megafactory-shanghai": {
+   "kind": "manufacturing",
+   "source_type": "battery",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": 20,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Listed at 20 GWh/yr in the Q3 2026 update, cut from 40 GWh/yr listed earlier (design capacity 40 GWh at the Feb 2025 start). In production since Feb 2025.",
+   "estimate": false,
+   "sources": [
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://driveteslacanada.ca/news/tesla-megapack-almost-sold-out-q3-2026/",
+    "https://energy-storage.news/tesla-energy-storage-deployments-jumped-in-crucial-ai-transformation-year-company-expects-margin-compression-in-2026"
+   ]
+  },
+  "tesla-megafactory-texas": {
+   "kind": "manufacturing",
+   "source_type": "battery",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": 50,
+   "note": "Megapack 3 production began in Sept 2026 at a planned 50 GWh/yr. Planned, not yet installed output; the deck does not give current output.",
+   "estimate": false,
+   "sources": [
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://www.energy-storage.news/tesla-q3-2026-energy-storage-revenues-fall-despite-second-highest-quarterly-deployments/",
+    "https://driveteslacanada.ca/news/tesla-megapack-almost-sold-out-q3-2026/"
+   ]
+  },
+  "tesla-giga-nevada-lfp": {
+   "kind": "manufacturing",
+   "source_type": "battery",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": 7,
+   "manufacturing_target_gwh_per_year": 10,
+   "note": "LFP cell line listed at 7 GWh/yr, in early ramp (Q3 2026). A 10 GWh figure was reported in 2025 as the plant size when it neared completion. First Megapacks with Nevada-made cells shipped in Q3 2026.",
+   "estimate": false,
+   "sources": [
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://driveteslacanada.ca/news/tesla-megapack-almost-sold-out-q3-2026/",
+    "https://pv-magazine-usa.com/2025/07/07/tesla-deploys-9-6-gwh-of-batteries-in-q2-10-gwh-nevada-cell-factory-nears-completion-2/"
+   ]
+  },
+  "tesla-giga-nevada": {
+   "kind": "manufacturing",
+   "source_type": "battery",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": 6,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "More than 6 GWh/yr of Powerwall capacity listed at Nevada (Q3 2026 update). Cell lines at the site are under their own entries.",
+   "estimate": false,
+   "sources": [
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/"
+   ]
+  },
+  "tesla-giga-berlin-cells": {
+   "kind": "manufacturing",
+   "source_type": "battery",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": "2027",
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": 18,
+   "note": "4680 cell plan raised in May 2026 from 8 to 18 GWh/yr (about $250M extra); first cells expected in 2027, construction not started.",
+   "estimate": false,
+   "sources": [
+    "https://www.electrive.com/2026/05/13/tesla-expands-grunheide-battery-cell-plans-to-18-gwh-annually/"
+   ]
+  },
+  "tesla-giga-new-york": {
+   "kind": "manufacturing",
+   "source_type": "solar",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Solar module assembly of more than 300 MW/yr (0.3 GW/yr), against Musk's 100 GW/yr goal; this is the only US Tesla solar capacity cited. Capacity figure is from press coverage of Tesla executives.",
+   "estimate": true,
+   "sources": [
+    "https://www.ctvnews.ca/business/article/tesla-executives-say-company-is-hiring-to-support-musks-expanded-solar-strategy/",
+    "https://www.pv-magazine.com/2026/05/27/assessing-elon-musks-massive-100-gw-solar-ambitions/"
+   ]
+  },
+  "tesla-project-crystal-sun": {
+   "kind": "manufacturing",
+   "source_type": "solar",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": "2029",
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Proposed $10.1B integrated solar factory (ingot to module). No official GW figure in the filing; construction complete by 2028 and operations in 2029 per press. An analyst comparison suggests more than 10 GW/yr is possible on one site (inference, not Tesla's number).",
+   "estimate": true,
+   "sources": [
+    "https://www.pv-tech.org/tesla-plans-us10-1-billion-vertically-integrated-solar-cell-plant-in-texas/",
+    "https://www.pv-magazine.com/2026/08/12/tesla-files-tax-incentive-application-for-10-1-billion-texas-solar-cell-plant/",
+    "https://www.solarpowerworldonline.com/2026/02/imagine-if-teslas-100-gw-solar-factory-gets-built/"
+   ]
+  },
+  "spacex-bastrop-gigasat-factory": {
+   "kind": "manufacturing",
+   "source_type": "solar",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": "2027",
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "Permit filings describe a solar-cell plant with two floors of 5 GW each, so 10 GW/yr of cells at full build (permit stage, not built). Separate goal: about 1 GW/yr of orbital AI compute from the satellites by end of 2027 (about 150 kW per satellite, so over 6,000 satellites a year per one analysis). Solar production starts first.",
+   "estimate": true,
+   "sources": [
+    "https://news.bgov.com/antitrust/spacex-aims-to-build-10-gigawatt-solar-factory-near-austin",
+    "https://www.tomshardware.com/tech-industry/big-tech/spacex-unveils-11-million-square-foot-gigasat-factory-a-new-manufacturing-facility-for-space-based-data-centers-aims-for-1-gw-year-of-space-ai-compute-by-late-2027"
+   ]
+  },
+  "spacex-terafab-grimes-county": {
+   "kind": "manufacturing",
+   "source_type": "grid",
+   "current_mw": null,
+   "target_mw": null,
+   "target_date": null,
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "No power figure for the plant itself found; reports say it is not planned to connect to the ERCOT grid. The '1 terawatt of compute per year' goal is chip output, not plant power draw (Musk: global AI chip output is about 20 GW/yr).",
+   "estimate": true,
+   "sources": [
+    "https://www.techradar.com/pro/we-are-going-to-push-the-limits-of-physics-in-compute-elon-musk-wants-texas-terafab-plant-to-produce-one-terawatt-of-computing-power-each-year-and-build-a-global-robot-population-using-tesla-and-spacex-tech",
+    "https://electrek.co/2026/08/06/tesla-spacex-terafab-grimes-county-16-8-billion/"
+   ]
+  }
+ }
+}

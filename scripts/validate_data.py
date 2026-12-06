@@ -19,6 +19,7 @@ PRECISION = {"exact", "approx", "city"}
 DATE_RE = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
 
 errors, warnings = [], []
+SITE_IDS = {}
 
 
 def err(msg):
@@ -43,7 +44,7 @@ def load(path):
 
 def check_sites():
     config = load(DATA / "config.json") or {}
-    ids = {}
+    ids = SITE_IDS
     for rel in config.get("site_files", []):
         path = DATA / rel
         if not path.exists():
@@ -136,9 +137,38 @@ def check_changelog():
             err(f"changelog: bad entry {e}")
 
 
+def check_energy(site_ids):
+    pp = DATA / "power_patch.json"
+    if pp.exists():
+        doc = load(pp) or {}
+        for sid, p in (doc.get("sites") or {}).items():
+            if sid not in site_ids:
+                err(f"power_patch: unknown site id {sid}")
+            if p.get("kind") not in ("generation", "consumption", "storage", "manufacturing"):
+                err(f"power_patch {sid}: bad kind {p.get('kind')!r}")
+            for k in ("current_mw", "target_mw", "manufacturing_gwh_per_year", "manufacturing_target_gwh_per_year"):
+                v = p.get(k)
+                if v is not None and not isinstance(v, (int, float)):
+                    err(f"power_patch {sid}: {k} not a number ({v!r})")
+                if isinstance(v, (int, float)) and v > 200000:
+                    warn(f"power_patch {sid}: {k}={v} looks too large for MW")
+            if not p.get("sources"):
+                err(f"power_patch {sid}: no sources")
+    en = DATA / "energy.json"
+    if en.exists():
+        doc = load(en) or {}
+        for t in doc.get("totals", []):
+            if not t.get("label") or not t.get("sources"):
+                err(f"energy totals: incomplete entry {t.get('id')}")
+        for g in doc.get("goals", []):
+            if not g.get("goal") or not g.get("sources"):
+                err(f"energy goals: incomplete entry {g}")
+
+
 n_sites = check_sites()
 n_fin = check_financials()
 check_changelog()
+check_energy(SITE_IDS)
 for w in warnings:
     print("WARN ", w)
 for e in errors:

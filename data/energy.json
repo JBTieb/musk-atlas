@@ -1,0 +1,519 @@
+{
+ "updated": "2026-12-06",
+ "totals": [
+  {
+   "id": "ai-compute-power",
+   "label": "AI data-centre power (SpaceXAI nameplate compute + Tesla training compute)",
+   "unit": "GW",
+   "current": 1.97,
+   "current_date": "2026-09",
+   "target": 2.4,
+   "target_date": "2026-12",
+   "note": "SpaceX reported 1.7 GW 'nameplate compute' for Q3 2026 (an undefined metric, not metered load) plus Tesla's about 265 MW (Cortex 1 >105, Cortex 2 >120, about 40 MW elsewhere). Target is the sum of management goals for end 2026 (SpaceX over 2 GW, Tesla 0.4 GW). Our arithmetic from press coverage of filings.",
+   "estimate": true,
+   "sources": [
+    "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/",
+    "https://fourweekmba.com/ai-how-spacexs-ai-compute-strategy-works-from-1-7-gw-to-orbit/",
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://www.datacenterdynamics.com/en/news/spacex-earnings-2gw-of-compute-by-year-end-aiming-for-10-20gw-by-end-of-2027/",
+    "https://fourweekmba.com/ai-tesla-plans-400-mw-of-ai-training-compute-from-over-225-mw/"
+   ]
+  },
+  {
+   "id": "spacexai-compute-2027",
+   "label": "SpaceXAI compute, end-2027 goal",
+   "unit": "GW",
+   "current": 1.7,
+   "current_date": "2026-09",
+   "target": 10,
+   "target_date": "2027-12",
+   "note": "Musk said on the Aug 2026 call that end-2027 compute would be closer to 10 GW than 5 GW. A Musk claim; analysts call it very aggressive (SemiAnalysis estimate quoted: $300-500B capex for 10 GW).",
+   "estimate": true,
+   "sources": [
+    "https://www.datacenterdynamics.com/en/news/spacex-earnings-2gw-of-compute-by-year-end-aiming-for-10-20gw-by-end-of-2027/",
+    "https://www.fool.com/investing/2026/08/13/spacex-expects-to-soon-have-the-same-amount-of-art/",
+    "https://baxtel.com/news/spacex-s-first-earnings-call-was-mostly-a-data-center-call"
+   ]
+  },
+  {
+   "id": "ai-power-plant-level",
+   "label": "AI power and cooling capacity at power-plant level (all projects)",
+   "unit": "GW",
+   "current": null,
+   "current_date": null,
+   "target": 15,
+   "target_date": "2027-12",
+   "note": "Musk called 20 GW a tentative end-2027 target and said it would likely land near 15 GW. Plant-level units differ from 'compute GW'; no current figure published.",
+   "estimate": true,
+   "sources": [
+    "https://www.datacenterdynamics.com/en/news/spacex-earnings-2gw-of-compute-by-year-end-aiming-for-10-20gw-by-end-of-2027/",
+    "https://baxtel.com/news/spacex-s-first-earnings-call-was-mostly-a-data-center-call",
+    "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/08/spacex-postq-ai-growth-drives-earnings-beat-as-capex-expectations-surge"
+   ]
+  },
+  {
+   "id": "colossus-2-it-power",
+   "label": "Colossus 2 IT power (Memphis/Whitehaven)",
+   "unit": "GW",
+   "current": 0.946,
+   "current_date": "2026-11",
+   "target": 1.531,
+   "target_date": "2027-03",
+   "note": "Epoch AI estimates; a second Epoch page gives 1.246 GW. Musk claims the TVA link adds nearly 1 GW (unconfirmed by TVA).",
+   "estimate": true,
+   "sources": [
+    "https://epoch.ai/data/ai-data-centers/directory/colossus-2",
+    "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+    "https://baxtel.com/news/tva-connects-spacex-s-colossus-2-campus-to-grid-adding-nearly-1-gw"
+   ]
+  },
+  {
+   "id": "onsite-gas-generation",
+   "label": "Permitted on-site gas generation for AI sites (Southaven permanent + Starbase turbines)",
+   "unit": "GW",
+   "current": null,
+   "current_date": null,
+   "target": 1.95,
+   "target_date": "2027",
+   "note": "Southaven 41 turbines 1.2 GW (MDEQ permit, Mar 2026) plus Starbase 35 turbines about 0.75 GW (TCEQ permit, Nov 2026). Neither is reported operating; 69 temporary Southaven turbines run until retirement by Jul 2027 (no reliable MW total). Starbase fuel cells up to 4.3 GW were requested in a permit but are unconfirmed and not counted.",
+   "estimate": true,
+   "sources": [
+    "https://www.datacenterdynamics.com/news/musks-xai-gets-go-ahead-for-41-natural-gas-turbines-in-mississippi-to-power-colossus-data-centers/",
+    "https://mississippitoday.org/2026/03/10/xai-permit-approved-southaven/",
+    "https://datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report",
+    "https://baxtel.com/news/spacex-permit-lists-4-3gw-of-bloom-fuel-cells-at-starbase-data-center",
+    "https://mississippitoday.org/2026/07/31/southaven-xai-turbines-deadline/"
+   ]
+  },
+  {
+   "id": "tesla-ai-compute",
+   "label": "Tesla AI training compute (Giga Texas)",
+   "unit": "GW",
+   "current": 0.265,
+   "current_date": "2026-09",
+   "target": 0.4,
+   "target_date": "2026-12",
+   "note": "Cortex 1 >105 MW, Cortex 2 >120 MW and about 40 MW elsewhere per Q3 2026 update (secondary coverage; earlier-quarter figures conflict). Target 400 MW by end 2026.",
+   "estimate": true,
+   "sources": [
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://fourweekmba.com/ai-tesla-plans-400-mw-of-ai-training-compute-from-over-225-mw/",
+    "https://notateslaapp.com/news/4509/tesla-doubles-texas-ai-compute-capacity-in-q2-2026"
+   ]
+  },
+  {
+   "id": "tesla-storage-annual",
+   "label": "Tesla energy storage deployed, 2026 year to date (Q1-Q3)",
+   "unit": "GWh",
+   "current": 36.0,
+   "current_date": "2026-09",
+   "target": null,
+   "target_date": null,
+   "note": "8.8 + 13.5 + 13.7 GWh. Full-year 2025 was 46.7 GWh (record). Tesla says Megapacks are nearly sold out for 2027.",
+   "estimate": false,
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.energy-storage.news/tesla-q3-2026-energy-storage-revenues-fall-despite-second-highest-quarterly-deployments/",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+   ]
+  },
+  {
+   "id": "tesla-storage-cumulative",
+   "label": "Tesla energy storage deployed, cumulative since 2018",
+   "unit": "GWh",
+   "current": 145.1,
+   "current_date": "2026-09",
+   "target": null,
+   "target_date": null,
+   "note": "Our sum of annual figures 2018-2025 (109.1 GWh) plus 2026 Q1-Q3 (36.0 GWh). Excludes 2015-2017, which Tesla did not report in the sources found, so it is a lower bound. Tesla's own post said 22+ GWh of Megapack operating at end-2024 (a different measure).",
+   "estimate": true,
+   "sources": [
+    "https://digitalassets.tesla.com/tesla-contents/image/upload/IR/TSLA-Q4-2022-Update",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+   ]
+  },
+  {
+   "id": "megapack-capacity",
+   "label": "Megapack manufacturing capacity (annual)",
+   "unit": "GWh",
+   "current": 60,
+   "current_date": "2026-10",
+   "target": 110,
+   "target_date": null,
+   "note": "Producing lines: Lathrop 40 + Shanghai 20 (cut from 40). Texas (Brookshire) started Sept 2026 at a planned 50 GWh, taking the total to 110 GWh once ramped; no date given. 'Installed' is Tesla's listed capacity, not actual output. Powerwall adds more than 6 GWh (Nevada). The 110 total is arithmetic from the table.",
+   "estimate": true,
+   "sources": [
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://driveteslacanada.ca/news/tesla-megapack-almost-sold-out-q3-2026/",
+    "https://www.energy-storage.news/tesla-q3-2026-energy-storage-revenues-fall-despite-second-highest-quarterly-deployments/",
+    "https://www.utilitydive.com/news/tesla-battery-storage-ev-samsung-lg/811266/"
+   ]
+  },
+  {
+   "id": "tesla-cell-capacity",
+   "label": "Tesla in-house cell capacity (annual)",
+   "unit": "GWh",
+   "current": 47,
+   "current_date": "2026-10",
+   "target": 68,
+   "target_date": "2027",
+   "note": "Today: Texas 4680 listed at over 40 GWh (installed, output well below) + Nevada LFP 7 GWh early ramp. Target: Texas 40 + Nevada LFP about 10 + Berlin 18 (first cells 2027). Excludes Panasonic, CATL and LG supply. Our arithmetic; Texas quarter of source unconfirmed.",
+   "estimate": true,
+   "sources": [
+    "https://sec.gov/Archives/edgar/data/1318605/000162828026049213/exhibit991.htm",
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://pv-magazine-usa.com/2025/07/07/tesla-deploys-9-6-gwh-of-batteries-in-q2-10-gwh-nevada-cell-factory-nears-completion-2/",
+    "https://www.electrive.com/2026/05/13/tesla-expands-grunheide-battery-cell-plans-to-18-gwh-annually/"
+   ]
+  },
+  {
+   "id": "tesla-solar-manufacturing",
+   "label": "Tesla US solar manufacturing capacity (annual)",
+   "unit": "GW",
+   "current": 0.3,
+   "current_date": "2026",
+   "target": 100,
+   "target_date": "2028",
+   "note": "Buffalo assembles over 0.3 GW/yr of modules. Musk said in Jan 2026 Tesla works toward 100 GW/yr of US solar manufacturing; a Tesla job posting says by end 2028. Analysts (TD Cowen, Electrek, Solar Power World) call it aspirational; Solar Power World estimates about $16B. Project Crystal Sun ($10.1B) has no official GW figure.",
+   "estimate": true,
+   "sources": [
+    "https://www.ctvnews.ca/business/article/tesla-executives-say-company-is-hiring-to-support-musks-expanded-solar-strategy/",
+    "https://www.pv-magazine.com/2026/05/27/assessing-elon-musks-massive-100-gw-solar-ambitions/",
+    "https://pv-magazine-usa.com/2026/01/26/elon-musk-at-wef-spacex-and-tesla-to-produce-100-gw-each-of-pv-per-year-in-the-u-s-this-decade",
+    "https://www.solarpowerworldonline.com/2026/02/imagine-if-teslas-100-gw-solar-factory-gets-built/"
+   ]
+  },
+  {
+   "id": "spacex-solar-cell-capacity",
+   "label": "SpaceX solar-cell manufacturing capacity (annual, Bastrop)",
+   "unit": "GW",
+   "current": null,
+   "current_date": null,
+   "target": 10,
+   "target_date": null,
+   "note": "Permit filings (via Bloomberg): two floors of 5 GW each. Permit stage; equipment orders reported (Singulus). Musk also said SpaceX separately aims for 100 GW/yr of US solar manufacturing.",
+   "estimate": true,
+   "sources": [
+    "https://news.bgov.com/antitrust/spacex-aims-to-build-10-gigawatt-solar-factory-near-austin",
+    "https://pv-magazine-usa.com/2026/01/26/elon-musk-at-wef-spacex-and-tesla-to-produce-100-gw-each-of-pv-per-year-in-the-u-s-this-decade"
+   ]
+  },
+  {
+   "id": "orbital-compute",
+   "label": "SpaceX orbital AI compute launched per year",
+   "unit": "GW/yr",
+   "current": 0,
+   "current_date": "2026-12",
+   "target": 100,
+   "target_date": null,
+   "note": "IPO prospectus (12 June 2026): goal over time of launching 100 GW of compute to space each year; first AI satellites as early as 2028; risk factors say it may not be commercially viable. Near-term Gigasat goal: about 1 GW/yr by end of 2027. One report mentioned a 100 TW executive-award metric that conflicts with this; not used.",
+   "estimate": true,
+   "sources": [
+    "https://thenextweb.com/news/spacex-orbital-data-centres-ipo-risk-disclosure",
+    "https://www.techtarget.com/ai/news/366644478/SpaceX-IPO-aims-for-AI-and-orbital-data-centers",
+    "https://www.tomshardware.com/tech-industry/big-tech/spacex-unveils-11-million-square-foot-gigasat-factory-a-new-manufacturing-facility-for-space-based-data-centers-aims-for-1-gw-year-of-space-ai-compute-by-late-2027"
+   ]
+  }
+ ],
+ "goals": [
+  {
+   "company": "tesla",
+   "date_said": "2026-01-28",
+   "who": "Elon Musk / Tesla (Q4 2025 call; first said at WEF Davos, Jan 2026)",
+   "goal": "Build about 100 GW per year of US solar manufacturing from raw materials, Tesla alone, in addition to a separate SpaceX effort.",
+   "metric": "GW/yr",
+   "target": 100,
+   "target_year": 2028,
+   "progress": "Under 1 GW/yr today (Buffalo). $10.1B Crystal Sun plant proposed; ops 2029. Aspirational per analysts.",
+   "sources": [
+    "https://pv-magazine-usa.com/2026/01/26/elon-musk-at-wef-spacex-and-tesla-to-produce-100-gw-each-of-pv-per-year-in-the-u-s-this-decade",
+    "https://www.ctvnews.ca/business/article/tesla-executives-say-company-is-hiring-to-support-musks-expanded-solar-strategy/",
+    "https://www.pv-magazine.com/2026/05/27/assessing-elon-musks-massive-100-gw-solar-ambitions/",
+    "https://www.solarpowerworldonline.com/2026/02/imagine-if-teslas-100-gw-solar-factory-gets-built/"
+   ]
+  },
+  {
+   "company": "spacex",
+   "date_said": "2026-01-22",
+   "who": "Elon Musk (WEF Davos)",
+   "goal": "SpaceX to build its own 100 GW per year of US solar manufacturing, separate from Tesla's.",
+   "metric": "GW/yr",
+   "target": 100,
+   "target_year": null,
+   "progress": "Bastrop permit filings show 10 GW/yr of cells at full build; no date for 100 GW.",
+   "sources": [
+    "https://pv-magazine-usa.com/2026/01/26/elon-musk-at-wef-spacex-and-tesla-to-produce-100-gw-each-of-pv-per-year-in-the-u-s-this-decade",
+    "https://taiyangnews.info/amp/story/business/elon-musk-says-spacex-tesla-eye-100-gw-per-year-us-solar-manufacturing",
+    "https://news.bgov.com/antitrust/spacex-aims-to-build-10-gigawatt-solar-factory-near-austin"
+   ]
+  },
+  {
+   "company": "spacex",
+   "date_said": "2026-06-12",
+   "who": "SpaceX (IPO prospectus)",
+   "goal": "Launch 100 GW of AI compute to orbit each year over time, with first satellites as early as 2028; company warns the plan may not prove viable.",
+   "metric": "GW/yr",
+   "target": 100,
+   "target_year": null,
+   "progress": "No orbital compute yet; FCC filing for up to one million satellites.",
+   "sources": [
+    "https://thenextweb.com/news/spacex-orbital-data-centres-ipo-risk-disclosure",
+    "https://www.techtarget.com/ai/news/366644478/SpaceX-IPO-aims-for-AI-and-orbital-data-centers"
+   ]
+  },
+  {
+   "company": "spacex",
+   "date_said": "2026-06",
+   "who": "SpaceX (Gigasat factory announcement)",
+   "goal": "Reach about 1 GW per year of orbital AI compute manufactured and launched by end of 2027, then scale about tenfold a year.",
+   "metric": "GW/yr",
+   "target": 1,
+   "target_year": 2027,
+   "progress": "Bastrop campus under construction; solar production first.",
+   "sources": [
+    "https://www.tomshardware.com/tech-industry/big-tech/spacex-unveils-11-million-square-foot-gigasat-factory-a-new-manufacturing-facility-for-space-based-data-centers-aims-for-1-gw-year-of-space-ai-compute-by-late-2027"
+   ]
+  },
+  {
+   "company": "spacex",
+   "date_said": "2026-08-04",
+   "who": "Elon Musk (SpaceX Q2 call)",
+   "goal": "End 2026 with more than 2 GW of compute, and end 2027 closer to 10 GW than 5 GW.",
+   "metric": "GW",
+   "target": 10,
+   "target_year": 2027,
+   "progress": "1.4 GW at Q2 and 1.7 GW at Q3 2026 (nameplate compute).",
+   "sources": [
+    "https://www.datacenterdynamics.com/en/news/spacex-earnings-2gw-of-compute-by-year-end-aiming-for-10-20gw-by-end-of-2027/",
+    "https://www.fool.com/investing/2026/08/13/spacex-expects-to-soon-have-the-same-amount-of-art/",
+    "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/"
+   ]
+  },
+  {
+   "company": "spacex",
+   "date_said": "2026-08-04",
+   "who": "Elon Musk (SpaceX Q2 call)",
+   "goal": "Line up projects totalling about 20 GW of AI power and cooling capacity by end 2027; expects to land near 15 GW.",
+   "metric": "GW",
+   "target": 15,
+   "target_year": 2027,
+   "progress": "No current plant-level figure published. 1.2 GW Southaven plant permitted, 0.75 GW Starbase turbines permitted.",
+   "sources": [
+    "https://www.datacenterdynamics.com/en/news/spacex-earnings-2gw-of-compute-by-year-end-aiming-for-10-20gw-by-end-of-2027/",
+    "https://baxtel.com/news/spacex-s-first-earnings-call-was-mostly-a-data-center-call",
+    "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/08/spacex-postq-ai-growth-drives-earnings-beat-as-capex-expectations-surge"
+   ]
+  },
+  {
+   "company": "spacex",
+   "date_said": "2025-07-22",
+   "who": "Elon Musk (as xAI)",
+   "goal": "Bring 50 million H100-equivalents of AI compute online within five years, with much better power efficiency per unit.",
+   "metric": "H100-equivalents",
+   "target": 50000000,
+   "target_year": 2030,
+   "progress": "Over 1 million H100-equivalents reported across Colossus 1 and 2 by early 2026.",
+   "sources": [
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/elon-musk-says-xai-is-targeting-50-million-h100-equivalent-ai-gpus-in-five-years-230k-gpus-including-30k-gb200s-already-reportedly-operational-for-training-grok",
+    "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexai-to-add-another-660-000-ai-gpus-this-year-nearing-a-total-of-1-44-million-in-operation-firm-is-building-1-2-gigawatt-power-plant-to-bring-systems-fully-online"
+   ]
+  },
+  {
+   "company": "tesla",
+   "date_said": "2026-10-21",
+   "who": "Tesla (Q3 2026 update)",
+   "goal": "Reach 400 MW of AI training compute at Giga Texas by end of 2026.",
+   "metric": "MW",
+   "target": 400,
+   "target_year": 2026,
+   "progress": "About 265 MW at Q3 2026 (Cortex 1 + 2 + other); Cortex 2 design ceiling 500 MW.",
+   "sources": [
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://fourweekmba.com/ai-tesla-plans-400-mw-of-ai-training-compute-from-over-225-mw/"
+   ]
+  },
+  {
+   "company": "tesla",
+   "date_said": "2026-10-21",
+   "who": "Tesla (Q3 2026 update)",
+   "goal": "Ramp Megafactory Texas to 50 GWh/yr of Megapack 3 and Megablock, lifting listed Megapack capacity to about 110 GWh/yr.",
+   "metric": "GWh/yr",
+   "target": 110,
+   "target_year": null,
+   "progress": "Texas started Sept 2026; Megapacks almost sold out for 2027.",
+   "sources": [
+    "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+    "https://www.energy-storage.news/tesla-q3-2026-energy-storage-revenues-fall-despite-second-highest-quarterly-deployments/",
+    "https://driveteslacanada.ca/news/tesla-megapack-almost-sold-out-q3-2026/"
+   ]
+  },
+  {
+   "company": "tesla",
+   "date_said": "2026-05-13",
+   "who": "Tesla (Giga Berlin)",
+   "goal": "Build 18 GWh/yr of 4680 cell capacity in Grünheide, up from the 8 GWh plan.",
+   "metric": "GWh/yr",
+   "target": 18,
+   "target_year": 2027,
+   "progress": "Permit filing expected end 2026; first cells in 2027.",
+   "sources": [
+    "https://www.electrive.com/2026/05/13/tesla-expands-grunheide-battery-cell-plans-to-18-gwh-annually/"
+   ]
+  },
+  {
+   "company": "spacex",
+   "date_said": "2026-08-06",
+   "who": "Elon Musk / Tesla / SpaceX (Terafab announcement)",
+   "goal": "Terafab to supply chips for over 1 TW of compute per year (chip output, not plant power); about 75% for orbital AI and 25% for Optimus per Musk's rough split.",
+   "metric": "TW compute/yr",
+   "target": 1,
+   "target_year": null,
+   "progress": "Grimes County site work from Dec 2026; initial phase $16.8B. Bernstein: about $5T for the goal.",
+   "sources": [
+    "https://www.techradar.com/pro/we-are-going-to-push-the-limits-of-physics-in-compute-elon-musk-wants-texas-terafab-plant-to-produce-one-terawatt-of-computing-power-each-year-and-build-a-global-robot-population-using-tesla-and-spacex-tech",
+    "https://electrek.co/2026/08/06/tesla-spacex-terafab-grimes-county-16-8-billion/"
+   ]
+  },
+  {
+   "company": "spacex",
+   "date_said": "2026-07-31",
+   "who": "SpaceXAI under MDEQ agreed order",
+   "goal": "Retire all 69 temporary Southaven turbines between Aug 2026 and Jul 2027, replaced by the permitted 1.2 GW permanent plant.",
+   "metric": "units",
+   "target": 69,
+   "target_year": 2027,
+   "progress": "Removal began from Aug 2026; NAACP/SELC/Earthjustice suit pending.",
+   "sources": [
+    "https://mississippitoday.org/2026/07/31/southaven-xai-turbines-deadline/",
+    "https://mississippitoday.org/2026/03/10/xai-permit-approved-southaven/"
+   ]
+  },
+  {
+   "company": "spacex",
+   "date_said": "2025-11-19",
+   "who": "Elon Musk (xAI, with HUMAIN)",
+   "goal": "Build a 500 MW data centre in Saudi Arabia, xAI's largest outside the US.",
+   "metric": "MW",
+   "target": 500,
+   "target_year": null,
+   "progress": "No site, schedule or power plan disclosed; US chip export approval a stated obstacle.",
+   "sources": [
+    "https://www.nbcnews.com/tech/tech-news/elon-musk-announces-massive-xai-data-center-saudi-arabia-x-rcna244804",
+    "https://news.bloomberglaw.com/tech-and-telecom-law/musks-xai-to-build-500-megawatt-data-center-in-saudi-arabia"
+   ]
+  }
+ ],
+ "history": [
+  {
+   "metric": "Tesla energy storage deployed",
+   "unit": "GWh",
+   "period": "2018",
+   "value": 1.041,
+   "source": "https://digitalassets.tesla.com/tesla-contents/image/upload/IR/TSLA-Q4-2022-Update"
+  },
+  {
+   "metric": "Tesla energy storage deployed",
+   "unit": "GWh",
+   "period": "2019",
+   "value": 1.651,
+   "source": "https://digitalassets.tesla.com/tesla-contents/image/upload/IR/TSLA-Q4-2022-Update",
+   "note": "One trade-press table shows 1.165; Tesla's own update lists 1,651 MWh."
+  },
+  {
+   "metric": "Tesla energy storage deployed",
+   "unit": "GWh",
+   "period": "2020",
+   "value": 3.022,
+   "source": "https://digitalassets.tesla.com/tesla-contents/image/upload/IR/TSLA-Q4-2022-Update"
+  },
+  {
+   "metric": "Tesla energy storage deployed",
+   "unit": "GWh",
+   "period": "2021",
+   "value": 3.992,
+   "source": "https://www.energy-storage.news/tesla-deployed-nearly-4gwh-of-energy-storage-in-2021/"
+  },
+  {
+   "metric": "Tesla energy storage deployed",
+   "unit": "GWh",
+   "period": "2022",
+   "value": 6.541,
+   "source": "https://digitalassets.tesla.com/tesla-contents/image/upload/IR/TSLA-Q4-2022-Update"
+  },
+  {
+   "metric": "Tesla energy storage deployed",
+   "unit": "GWh",
+   "period": "2023",
+   "value": 14.724,
+   "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+  },
+  {
+   "metric": "Tesla energy storage deployed",
+   "unit": "GWh",
+   "period": "2024",
+   "value": 31.4,
+   "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+  },
+  {
+   "metric": "Tesla energy storage deployed",
+   "unit": "GWh",
+   "period": "2025",
+   "value": 46.7,
+   "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+  },
+  {
+   "metric": "Tesla energy storage deployed",
+   "unit": "GWh",
+   "period": "2026 YTD (Q1-Q3)",
+   "value": 36.0,
+   "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+  },
+  {
+   "metric": "SpaceXAI nameplate compute",
+   "unit": "GW",
+   "period": "2025-Q2",
+   "value": 0.4,
+   "source": "https://www.datacenterdynamics.com/en/news/spacex-earnings-2gw-of-compute-by-year-end-aiming-for-10-20gw-by-end-of-2027/",
+   "note": "'A year earlier' than Q2 2026 per call coverage."
+  },
+  {
+   "metric": "SpaceXAI nameplate compute",
+   "unit": "GW",
+   "period": "2025-Q3",
+   "value": 0.6,
+   "source": "https://fourweekmba.com/ai-how-spacexs-ai-compute-strategy-works-from-1-7-gw-to-orbit/",
+   "note": "'A year earlier' than Q3 2026 per analysis of the 10-Q."
+  },
+  {
+   "metric": "SpaceXAI nameplate compute",
+   "unit": "GW",
+   "period": "2026-Q1",
+   "value": 1.0,
+   "source": "https://www.datacenterdynamics.com/en/news/spacex-earnings-2gw-of-compute-by-year-end-aiming-for-10-20gw-by-end-of-2027/"
+  },
+  {
+   "metric": "SpaceXAI nameplate compute",
+   "unit": "GW",
+   "period": "2026-Q2",
+   "value": 1.4,
+   "source": "https://www.datacenterdynamics.com/en/news/spacex-earnings-2gw-of-compute-by-year-end-aiming-for-10-20gw-by-end-of-2027/"
+  },
+  {
+   "metric": "SpaceXAI nameplate compute",
+   "unit": "GW",
+   "period": "2026-Q3",
+   "value": 1.7,
+   "source": "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/"
+  },
+  {
+   "metric": "Tesla AI training compute (Texas)",
+   "unit": "MW",
+   "period": "2026-Q3",
+   "value": 265,
+   "source": "https://teslanorth.com/2026/10/21/tesla-q3-2026-deck-6-things/",
+   "note": "Cortex 1 >105 + Cortex 2 >120 + about 40 elsewhere; earlier quarters conflict across sources."
+  }
+ ]
+}
