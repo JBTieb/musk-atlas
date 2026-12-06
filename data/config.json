@@ -1,0 +1,17 @@
+{
+  "site_files": [
+    "sites/spacex.json",
+    "sites/tesla.json",
+    "sites/others.json"
+  ],
+  "tickers": [
+    {
+      "company": "spacex",
+      "symbol": "SPCX"
+    },
+    {
+      "company": "tesla",
+      "symbol": "TSLA"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Live feeds are fetched at deploy time (GitHub Actions); never commit them.
+data/live/
+_site/
+node_modules/

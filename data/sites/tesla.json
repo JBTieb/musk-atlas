@@ -1,0 +1,1880 @@
+{
+ "updated": "2026-12-06",
+ "sites": [
+  {
+   "id": "tesla-giga-texas",
+   "name": "Gigafactory Texas (Austin)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 30.2219,
+   "lon": -97.6188,
+   "precision": "exact",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2020,
+   "opened": 2022,
+   "expected": null,
+   "summary": "Tesla's largest factory and corporate headquarters, building Model Y, Cybertruck and the Cybercab robotaxi, plus 4680 cells, cathode material and the Cortex AI training clusters on the same campus. Musk said in November 2026 that Cybertruck output here will wind down around mid-2027 to free space for more Cybercab production.",
+   "stats": [
+    {
+     "label": "Model Y capacity",
+     "value": ">375,000 vehicles/yr"
+    },
+    {
+     "label": "Cybertruck capacity",
+     "value": ">125,000 vehicles/yr"
+    },
+    {
+     "label": "Cybercab capacity",
+     "value": ">125,000 vehicles/yr"
+    },
+    {
+     "label": "4680 cell capacity",
+     "value": ">40 GWh/yr"
+    },
+    {
+     "label": "Floor area",
+     "value": "~10 million sq ft"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-06",
+     "title": "Musk Says Cybertruck Production Winds Down Mid-2027 for Cybercab",
+     "url": "https://teslanorth.com/2026/11/06/tesla-cybertruck-wind-down-cybercab-2027/"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://www.openstreetmap.org/way/990257143"
+   ]
+  },
+  {
+   "id": "tesla-hq-austin",
+   "name": "Tesla Corporate Headquarters (Giga Texas)",
+   "company": "tesla",
+   "category": "hq",
+   "status": "operational",
+   "lat": 30.2219,
+   "lon": -97.6188,
+   "precision": "exact",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2021,
+   "opened": 2021,
+   "expected": null,
+   "summary": "Tesla's official corporate headquarters since the move from Palo Alto announced in October 2021, housed at Gigafactory Texas. The 2026 annual shareholder meeting was held here.",
+   "stats": [],
+   "news": [
+    {
+     "date": "2026-12-03",
+     "title": "Tesla completes Optimus production line at Fremont as Musk outlines availability timeline",
+     "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"
+    }
+   ],
+   "sources": [
+    "https://www.paloaltoonline.com/news/2021/10/15/tesla-to-move-headquarters-from-palo-alto-to-austin-2/",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories"
+   ],
+   "parent": "tesla-giga-texas"
+  },
+  {
+   "id": "tesla-giga-texas-cybercab",
+   "name": "Cybercab production line (Giga Texas)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 30.2219,
+   "lon": -97.6188,
+   "precision": "approx",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2024,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Production line for the two-seat, steering-wheel-free Cybercab robotaxi at Gigafactory Texas. Production started in early 2026; Cybercabs began carrying Robotaxi passengers in Austin on 3 September 2026 and in Dallas in November 2026.",
+   "stats": [
+    {
+     "label": "Installed capacity",
+     "value": ">125,000 vehicles/yr"
+    },
+    {
+     "label": "Status (Tesla, Q3 2026)",
+     "value": "Production"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-06",
+     "title": "Musk Says Cybertruck Production Winds Down Mid-2027 for Cybercab",
+     "url": "https://teslanorth.com/2026/11/06/tesla-cybertruck-wind-down-cybercab-2027/"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026026551/exhibit991.htm",
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi"
+   ],
+   "parent": "tesla-giga-texas"
+  },
+  {
+   "id": "tesla-giga-texas-4680",
+   "name": "4680 battery cell lines (Giga Texas)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 30.2219,
+   "lon": -97.6188,
+   "precision": "approx",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2020,
+   "opened": 2022,
+   "expected": null,
+   "summary": "Tesla's in-house 4680 cylindrical cell production at Gigafactory Texas. Tesla says battery supply is the main constraint on vehicle volumes and it is raising 4680 output to support the Cybercab and Semi ramps.",
+   "stats": [
+    {
+     "label": "Installed capacity",
+     "value": ">40 GWh/yr"
+    },
+    {
+     "label": "Status (Tesla, Q3 2026)",
+     "value": "Production"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+   ],
+   "parent": "tesla-giga-texas"
+  },
+  {
+   "id": "tesla-giga-texas-cathode",
+   "name": "Cathode materials plant (Giga Texas)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 30.2286,
+   "lon": -97.6073,
+   "precision": "exact",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2023,
+   "opened": 2025,
+   "expected": null,
+   "summary": "Tesla's battery cathode active-material plant on the Giga Texas campus, part of its push to localise the battery supply chain alongside the Robstown lithium refinery. Tesla lists it as in early ramp.",
+   "stats": [
+    {
+     "label": "Installed capacity",
+     "value": "10 GWh/yr"
+    },
+    {
+     "label": "Status (Tesla, Q3 2026)",
+     "value": "Early ramp"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+    "https://www.openstreetmap.org/way/1167460907"
+   ],
+   "parent": "tesla-giga-texas"
+  },
+  {
+   "id": "tesla-giga-texas-optimus-factory",
+   "name": "Optimus robot factory (Giga Texas, under construction)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "construction",
+   "lat": 30.2305,
+   "lon": -97.6139,
+   "precision": "approx",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2025,
+   "opened": null,
+   "expected": "2027",
+   "summary": "Dedicated factory for the second-generation Optimus humanoid robot line on the east side of the Giga Texas campus; ground was broken in November 2025. Tesla says the line is designed for a long-term capacity of 10 million robots per year.",
+   "stats": [
+    {
+     "label": "Designed long-term capacity",
+     "value": "10 million robots/yr"
+    },
+    {
+     "label": "Status (Tesla, Q3 2026)",
+     "value": "Construction"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-03",
+     "title": "Tesla completes Optimus production line at Fremont as Musk outlines availability timeline",
+     "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"
+    },
+    {
+     "date": "2025-11-11",
+     "title": "Tesla Breaks Ground on Optimus Factory Beside Giga Texas",
+     "url": "https://driveteslacanada.ca/news/tesla-breaks-ground-on-optimus-factory-beside-giga-texas/"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026026551/exhibit991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://driveteslacanada.ca/news/tesla-breaks-ground-on-optimus-factory-beside-giga-texas/"
+   ],
+   "parent": "tesla-giga-texas"
+  },
+  {
+   "id": "tesla-cortex-1",
+   "name": "Cortex 1 AI training cluster (Giga Texas)",
+   "company": "tesla",
+   "category": "data-center",
+   "status": "operational",
+   "lat": 30.2156,
+   "lon": -97.6189,
+   "precision": "exact",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2024,
+   "opened": 2024,
+   "expected": null,
+   "summary": "Tesla's first large water-cooled AI training supercomputer, built at the south end of the Giga Texas main building to train FSD and Optimus neural networks.",
+   "stats": [
+    {
+     "label": "Power (Tesla, Q3 2026)",
+     "value": ">105 MW"
+    },
+    {
+     "label": "Compute (Tesla, Q1 2026)",
+     "value": ">100k H100-equivalent"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026026551/exhibit991.htm",
+    "https://www.openstreetmap.org/way/1221574918"
+   ],
+   "parent": "tesla-giga-texas"
+  },
+  {
+   "id": "tesla-cortex-2",
+   "name": "Cortex 2 AI training cluster (Giga Texas)",
+   "company": "tesla",
+   "category": "data-center",
+   "status": "operational",
+   "lat": 30.2298,
+   "lon": -97.6098,
+   "precision": "exact",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2025,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Second AI training data center at Giga Texas, supporting vehicle and humanoid-robot autonomy software; it moved from construction (Q4 2025) to production in 2026. Tesla targets 400 MW of total training compute by the end of 2026.",
+   "stats": [
+    {
+     "label": "Power (Tesla, Q3 2026)",
+     "value": ">120 MW"
+    },
+    {
+     "label": "Compute (Tesla, Q1 2026)",
+     "value": ">130k H100-equivalent"
+    },
+    {
+     "label": "Company target",
+     "value": "400 MW total training compute by end-2026"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026049213/exhibit991.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026026551/exhibit991.htm",
+    "https://www.openstreetmap.org/way/1560044042"
+   ],
+   "parent": "tesla-giga-texas"
+  },
+  {
+   "id": "tesla-terafab-austin-research-fab",
+   "name": "Austin research chip fab (Terafab precursor, Giga Texas North Campus)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "construction",
+   "lat": 30.2305,
+   "lon": -97.6139,
+   "precision": "approx",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": "2027",
+   "summary": "Tesla-owned research semiconductor fab (about $3B) under construction on the North Campus of Giga Texas, described by Tesla as the precursor to the Terafab chip megaproject with SpaceX. Tesla plans to start commissioning equipment in 2027.",
+   "stats": [
+    {
+     "label": "Investment (reported)",
+     "value": "~$3B"
+    },
+    {
+     "label": "Planned output (reported)",
+     "value": "a few thousand wafers/month"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    },
+    {
+     "date": "2026-03-22",
+     "title": "Tesla and SpaceX announce $25B 'Terafab' chip factory",
+     "url": "https://electrek.co/2026/03/22/tesla-spacex-terafab-chip-factory-ai-desperation/"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026026551/exhibit991.htm",
+    "https://en.wikipedia.org/wiki/Terafab"
+   ],
+   "parent": "tesla-giga-texas"
+  },
+  {
+   "id": "tesla-megafactory-texas",
+   "name": "Megafactory Texas (Brookshire, Houston area)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 29.7803,
+   "lon": -95.9265,
+   "precision": "exact",
+   "city": "Brookshire",
+   "region": "Texas",
+   "country": "United States",
+   "announced": null,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Tesla's newest and largest Megapack plant, west of Houston, building Megapack 3 (about 5 MWh each) and the 20 MWh Megablock. Production started in 2026 after a roughly 16-month build; Tesla lists it in production.",
+   "stats": [
+    {
+     "label": "Installed capacity",
+     "value": "50 GWh/yr"
+    },
+    {
+     "label": "Design rate",
+     "value": "200 Megapack 3 units/week"
+    },
+    {
+     "label": "Floor area",
+     "value": "~1.6 million sq ft"
+    },
+    {
+     "label": "Jobs (reported)",
+     "value": "~1,500"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-01",
+     "title": "Tesla Shows How Megapack 3 Is Built at Its New Texas Factory",
+     "url": "https://teslanorth.com/2026/12/01/tesla-megapack-3-brookshire-factory-200-week/"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    },
+    {
+     "date": "2026-08-06",
+     "title": "Tesla Megapack 3 production starts in Texas",
+     "url": "https://electrek.co/2026/08/06/tesla-megapack-3-production-starts-texas/"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://teslanorth.com/2026/12/01/tesla-megapack-3-brookshire-factory-200-week/"
+   ]
+  },
+  {
+   "id": "tesla-lithium-refinery-robstown",
+   "name": "Tesla lithium hydroxide refinery (Robstown, near Corpus Christi)",
+   "company": "tesla",
+   "category": "mine-refinery",
+   "status": "operational",
+   "lat": 27.7099,
+   "lon": -97.7291,
+   "precision": "exact",
+   "city": "Robstown",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2023,
+   "opened": 2025,
+   "expected": null,
+   "summary": "North America's largest lithium refinery, turning spodumene concentrate into battery-grade lithium hydroxide with an acid-free process and shipping it to Giga Texas for cathode and 4680 cell production. Ground was broken in May 2023 and Musk declared it operational in January 2025.",
+   "stats": [
+    {
+     "label": "Capacity (Tesla, Q3 2026)",
+     "value": "30 GWh/yr of batteries"
+    },
+    {
+     "label": "Output (2025 Impact Report)",
+     "value": "~20,000 t lithium hydroxide/yr"
+    },
+    {
+     "label": "Status (Tesla, Q3 2026)",
+     "value": "Early ramp"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://www.industrialinfo.com/news/article/tesla-starts-up-us-first-large-scale-lithium-refinery-in-texas--337356",
+    "https://www.openstreetmap.org/way/1289400398"
+   ]
+  },
+  {
+   "id": "tesla-polysilicon-plant-nueces",
+   "name": "Polysilicon refinery (Nueces County, proposed)",
+   "company": "tesla",
+   "category": "mine-refinery",
+   "status": "planned",
+   "lat": 27.7903,
+   "lon": -97.6689,
+   "precision": "city",
+   "city": "Robstown",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": "2030",
+   "summary": "Proposed $3.1B plant near Robstown (Tuloso-Midway school district) to make solar-grade polysilicon from trichlorosilane for Tesla's own N-type solar cells. Tesla filed for a Texas JETI tax incentive in November 2026; nothing is approved yet and Tesla says it is weighing other locations.",
+   "stats": [
+    {
+     "label": "Investment (filing)",
+     "value": "$3.1B"
+    },
+    {
+     "label": "Jobs (filing)",
+     "value": "515 by 2032"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-23",
+     "title": "Tesla plans $3.1 billion polysilicon refinery in Texas",
+     "url": "https://evertiq.com/news/2026-11-23-tesla-plans-31-billion-polysilicon-refinery-in-texas"
+    },
+    {
+     "date": "2026-11-20",
+     "title": "Tesla proposes $3.1 billion Texas polysilicon plant for solar manufacturing",
+     "url": "https://gvwire.com/2026/11/20/tesla-proposes-3-1-billion-texas-polysilicon-plant-for-solar-manufacturing/"
+    }
+   ],
+   "sources": [
+    "https://www.pv-tech.org/tesla-3-1-billion-polysilicon-facility-texas-2030/",
+    "https://gvwire.com/2026/11/20/tesla-proposes-3-1-billion-texas-polysilicon-plant-for-solar-manufacturing/",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories"
+   ]
+  },
+  {
+   "id": "tesla-project-crystal-sun",
+   "name": "Project Crystal Sun solar cell factory (Fort Bend County)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "construction",
+   "lat": 29.5822,
+   "lon": -95.7608,
+   "precision": "city",
+   "city": "Richmond",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": "2029",
+   "summary": "Proposed $10.1B integrated solar factory (ingots, wafers, cells and modules) on about 3,050 acres near Richmond, disclosed through a Texas tax-incentive filing in August 2026. Fort Bend County approved the incentive agreements and site groundwork has begun, though Tesla has not formally announced the project.",
+   "stats": [
+    {
+     "label": "Investment (filing)",
+     "value": "$10.1B"
+    },
+    {
+     "label": "Jobs (filing)",
+     "value": "9,712"
+    },
+    {
+     "label": "Site",
+     "value": "~3,050 acres"
+    },
+    {
+     "label": "Commercial production (filing)",
+     "value": "Q1 2029"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-08-11",
+     "title": "Tesla files for $10.1B 'Project Crystal Sun' solar factory in Texas",
+     "url": "https://electrek.co/2026/08/11/tesla-solar-cell-factory-texas-project-crystal-sun/"
+    }
+   ],
+   "sources": [
+    "https://electrek.co/2026/08/11/tesla-solar-cell-factory-texas-project-crystal-sun/",
+    "https://www.teslarati.com/tesla-begins-10b-project-solar-panel-manufacturing-project/",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories"
+   ]
+  },
+  {
+   "id": "tesla-samsung-taylor-ai-chips",
+   "name": "Samsung Taylor fab — Tesla AI5/AI6 chip supply",
+   "company": "tesla",
+   "category": "other",
+   "status": "construction",
+   "lat": 30.5374,
+   "lon": -97.4526,
+   "precision": "exact",
+   "city": "Taylor",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2025,
+   "opened": null,
+   "expected": "H2 2027",
+   "summary": "Samsung-owned fab that will make Tesla's AI5 and AI6 self-driving/AI chips under a multi-year supply deal; it is not a Tesla facility. AI5 reportedly taped out on Samsung's 2 nm process for Taylor in mid-2026, with Samsung guiding to volume production of Tesla chips in the second half of 2027.",
+   "stats": [
+    {
+     "label": "Process (reported)",
+     "value": "2 nm"
+    },
+    {
+     "label": "Volume production (Samsung guidance)",
+     "value": "H2 2027"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-07-13",
+     "title": "Samsung Taylor fab enters production phase for Tesla's AI5 chip",
+     "url": "https://www.koreatimes.co.kr/business/tech-science/20260713/samsung-taylor-fab-enters-production-phase-for-teslas-ai5-chip"
+    },
+    {
+     "date": "2026-07-13",
+     "title": "Samsung Taylor fab to make Tesla AI5 chip on 2nm",
+     "url": "https://electrek.co/2026/07/13/samsung-taylor-fab-tesla-ai5-chip-2nm/"
+    }
+   ],
+   "sources": [
+    "https://electrek.co/2026/07/13/samsung-taylor-fab-tesla-ai5-chip-2nm/",
+    "https://www.tomshardware.com/tech-industry/semiconductors/musk-confirms-tesla-ai5-and-ai6-will-be-made-at-samsung-and-tsmc",
+    "https://www.openstreetmap.org/way/1454508020"
+   ]
+  },
+  {
+   "id": "tesla-fremont-factory",
+   "name": "Fremont Factory",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 37.4927,
+   "lon": -121.9415,
+   "precision": "exact",
+   "city": "Fremont",
+   "region": "California",
+   "country": "United States",
+   "announced": 2010,
+   "opened": 2012,
+   "expected": null,
+   "summary": "Tesla's original car plant (former GM/Toyota NUMMI), building Model 3 and Model Y. Model S and Model X production ended on 10 May 2026 and that space now houses the first high-volume Optimus robot line.",
+   "stats": [
+    {
+     "label": "Model 3/Y capacity",
+     "value": ">550,000 vehicles/yr"
+    },
+    {
+     "label": "Floor area",
+     "value": "~5.5 million sq ft"
+    },
+    {
+     "label": "Employees",
+     "value": "~22,000"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-03",
+     "title": "Tesla completes Optimus production line at Fremont as Musk outlines availability timeline",
+     "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Starts Building Production-Quality Optimus Bots in Fremont",
+     "url": "https://teslanorth.com/2026/10/21/tesla-optimus-production-quality-fremont/"
+    },
+    {
+     "date": "2026-05-11",
+     "title": "Final Tesla Model S rolls off the production line",
+     "url": "https://electrive.com/2026/05/11/final-tesla-model-s-rolls-off-the-production-line"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://electrive.com/2026/05/11/final-tesla-model-s-rolls-off-the-production-line"
+   ]
+  },
+  {
+   "id": "tesla-fremont-optimus-line",
+   "name": "Optimus production line (Fremont)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 37.4927,
+   "lon": -121.9415,
+   "precision": "approx",
+   "city": "Fremont",
+   "region": "California",
+   "country": "United States",
+   "announced": 2026,
+   "opened": 2026,
+   "expected": null,
+   "summary": "First high-volume Optimus humanoid robot line, built in the former Model S/X space at Fremont. Production of the first production-quality robots began in Q3 2026 (early ramp) and Tesla said at its December 2026 shareholder meeting that the line is fully commissioned; Musk puts public availability about a year away.",
+   "stats": [
+    {
+     "label": "Designed capacity",
+     "value": "1 million robots/yr"
+    },
+    {
+     "label": "Status (Tesla, Q3 2026)",
+     "value": "Early ramp"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-03",
+     "title": "Tesla completes Optimus production line at Fremont as Musk outlines availability timeline",
+     "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Starts Building Production-Quality Optimus Bots in Fremont",
+     "url": "https://teslanorth.com/2026/10/21/tesla-optimus-production-quality-fremont/"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026026551/exhibit991.htm",
+    "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"
+   ],
+   "parent": "tesla-fremont-factory"
+  },
+  {
+   "id": "tesla-kato-road",
+   "name": "Kato Road facility (4680 pilot line, Fremont)",
+   "company": "tesla",
+   "category": "r-and-d",
+   "status": "operational",
+   "lat": 37.4787,
+   "lon": -121.9314,
+   "precision": "approx",
+   "city": "Fremont",
+   "region": "California",
+   "country": "United States",
+   "announced": 2015,
+   "opened": 2015,
+   "expected": null,
+   "summary": "Former SolarCity site near the Fremont Factory that hosts Tesla's 4680 cell pilot line and pilot production of new products.",
+   "stats": [
+    {
+     "label": "Pilot cell capacity",
+     "value": "~10 GWh/yr"
+    },
+    {
+     "label": "Floor area",
+     "value": "~506,000 sq ft"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://nominatim.openstreetmap.org/ui/search.html?q=47400+Kato+Road+Fremont"
+   ]
+  },
+  {
+   "id": "tesla-megafactory-lathrop",
+   "name": "Megafactory Lathrop",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 37.7999,
+   "lon": -121.2872,
+   "precision": "exact",
+   "city": "Lathrop",
+   "region": "California",
+   "country": "United States",
+   "announced": 2021,
+   "opened": 2022,
+   "expected": null,
+   "summary": "Tesla's first dedicated Megapack utility-scale battery factory, in a former distribution center in California's Central Valley.",
+   "stats": [
+    {
+     "label": "Installed capacity",
+     "value": "40 GWh/yr"
+    },
+    {
+     "label": "Floor area",
+     "value": "~440,000 sq ft"
+    },
+    {
+     "label": "Employees",
+     "value": "~1,000"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories"
+   ]
+  },
+  {
+   "id": "tesla-engineering-hq-palo-alto",
+   "name": "Global Engineering Headquarters (Palo Alto)",
+   "company": "tesla",
+   "category": "hq",
+   "status": "operational",
+   "lat": 37.4117,
+   "lon": -122.1469,
+   "precision": "exact",
+   "city": "Palo Alto",
+   "region": "California",
+   "country": "United States",
+   "announced": 2023,
+   "opened": 2023,
+   "expected": null,
+   "summary": "Tesla's global engineering headquarters on the former Hewlett-Packard campus at 1501 Page Mill Road, home to much of its vehicle, AI and software engineering. Musk called Tesla 'kind of a dual-headquartered company' when it opened.",
+   "stats": [
+    {
+     "label": "Lease (reported)",
+     "value": "~325,000 sq ft"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://localnewsmatters.org/2023/02/25/tesla-returns-to-silicon-valley-with-launch-of-engineering-headquarters-at-former-hp-site/",
+    "https://www.foxla.com/news/tesla-moves-global-engineering-headquarters-to-palo-alto"
+   ]
+  },
+  {
+   "id": "tesla-design-studio-hawthorne",
+   "name": "Tesla Design Studio (Hawthorne)",
+   "company": "tesla",
+   "category": "r-and-d",
+   "status": "operational",
+   "lat": 33.9214,
+   "lon": -118.3299,
+   "precision": "exact",
+   "city": "Hawthorne",
+   "region": "California",
+   "country": "United States",
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "summary": "Tesla's vehicle design studio in Hawthorne, in the business park next to SpaceX headquarters in the Los Angeles area, where new vehicle designs are developed.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://www.teslarati.com/tesla-model-3-spotted-testing-outside-spacex",
+    "https://nominatim.openstreetmap.org/ui/search.html?q=Tesla+Design+Studio+Hawthorne"
+   ]
+  },
+  {
+   "id": "tesla-diner-hollywood",
+   "name": "Tesla Diner & Supercharger (Hollywood)",
+   "company": "tesla",
+   "category": "retail",
+   "status": "operational",
+   "lat": 34.0909,
+   "lon": -118.3419,
+   "precision": "exact",
+   "city": "West Hollywood",
+   "region": "California",
+   "country": "United States",
+   "announced": 2018,
+   "opened": 2025,
+   "expected": null,
+   "summary": "Retro-futuristic 24-hour drive-in diner with a large V4 Supercharger station and outdoor movie screens at 7001 Santa Monica Boulevard; Tesla's first diner, opened 21 July 2025.",
+   "stats": [
+    {
+     "label": "Seating",
+     "value": ">250"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://www.foxbusiness.com/economy/first-ever-tesla-diner-opens-hollywood",
+    "https://www.timeout.com/los-angeles/news/elon-musks-long-awaited-drive-in-diner-in-hollywood-has-finally-opened-072125"
+   ]
+  },
+  {
+   "id": "tesla-giga-nevada",
+   "name": "Gigafactory Nevada (Reno / Storey County)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 39.5404,
+   "lon": -119.4391,
+   "precision": "exact",
+   "city": "Sparks",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": 2014,
+   "opened": 2016,
+   "expected": null,
+   "summary": "Tesla's first Gigafactory, making battery cells (with Panasonic), drive units, battery packs and Powerwall. The campus now also hosts Tesla's own LFP cell lines for energy storage and the new Tesla Semi factory, which entered volume production in 2026.",
+   "stats": [
+    {
+     "label": "Powerwall capacity",
+     "value": ">6 GWh/yr"
+    },
+    {
+     "label": "LFP cell capacity",
+     "value": "7 GWh/yr (early ramp)"
+    },
+    {
+     "label": "Floor area",
+     "value": "~5.4 million sq ft"
+    },
+    {
+     "label": "Employees",
+     "value": "~7,000"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    },
+    {
+     "date": "2026-09-28",
+     "title": "Tesla launches high-volume Semi production",
+     "url": "https://www.ttnews.com/articles/tesla-semi-high-volume"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://www.openstreetmap.org/way/422015619"
+   ]
+  },
+  {
+   "id": "tesla-semi-factory-nevada",
+   "name": "Tesla Semi factory (Nevada)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 39.5469,
+   "lon": -119.4453,
+   "precision": "exact",
+   "city": "Sparks",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": 2023,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Dedicated high-volume factory for the Class 8 electric Semi truck next to Gigafactory Nevada. The first production Semi came off the line in late April 2026 and high-volume production launched on 24 September 2026, with customers including PepsiCo, DHL and US Foods.",
+   "stats": [
+    {
+     "label": "Installed capacity (Tesla, Q3 2026)",
+     "value": "25,000 trucks/yr"
+    },
+    {
+     "label": "Design capacity (Tesla)",
+     "value": "50,000 trucks/yr"
+    },
+    {
+     "label": "Weekly target (Tesla)",
+     "value": "1,000 trucks"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    },
+    {
+     "date": "2026-09-28",
+     "title": "Tesla launches high-volume Semi production",
+     "url": "https://www.ttnews.com/articles/tesla-semi-high-volume"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.ttnews.com/articles/tesla-semi-high-volume",
+    "https://nominatim.openstreetmap.org/ui/search.html?q=Tesla+Semi+Factory+Milan+Drive"
+   ],
+   "parent": "tesla-giga-nevada"
+  },
+  {
+   "id": "tesla-giga-nevada-lfp",
+   "name": "LFP cell lines (Gigafactory Nevada)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 39.5404,
+   "lon": -119.4391,
+   "precision": "approx",
+   "city": "Sparks",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": 2024,
+   "opened": 2025,
+   "expected": null,
+   "summary": "Tesla's first in-house lithium iron phosphate (LFP) cell production, for Megapack and Powerwall, reducing reliance on imported Chinese cells. In Q3 2026 Tesla shipped its first Megapacks using its own Nevada-made LFP cells.",
+   "stats": [
+    {
+     "label": "Installed capacity",
+     "value": "7 GWh/yr"
+    },
+    {
+     "label": "Status (Tesla, Q3 2026)",
+     "value": "Early ramp"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+    "https://electrek.co/2025/07/01/tesla-unveils-lfp-battery-factory-claims-almost-ready/"
+   ],
+   "parent": "tesla-giga-nevada"
+  },
+  {
+   "id": "tesla-giga-new-york",
+   "name": "Gigafactory New York (Buffalo)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 42.8592,
+   "lon": -78.8401,
+   "precision": "exact",
+   "city": "Buffalo",
+   "region": "New York",
+   "country": "United States",
+   "announced": 2014,
+   "opened": 2017,
+   "expected": null,
+   "summary": "Former SolarCity plant that now makes V4 Supercharger cabinets and Tesla's first in-house designed residential solar panel (TSP-420, production started late 2025), and houses Autopilot data-labelling teams.",
+   "stats": [
+    {
+     "label": "Floor area",
+     "value": "~1.2 million sq ft"
+    },
+    {
+     "label": "Employees",
+     "value": "~1,500"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-01-12",
+     "title": "Tesla launches US-made solar panel, a rare sign of life for its solar business",
+     "url": "https://electrek.co/2026/01/12/tesla-launches-us-made-solar-panel-solar-business/"
+    },
+    {
+     "date": "2025-10-23",
+     "title": "Tesla announces production of a new solar panel in the US",
+     "url": "https://electrek.co/2025/10/23/tesla-production-new-solar-panel-us/"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026026551/exhibit991.htm",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://electrek.co/2026/01/12/tesla-launches-us-made-solar-panel-solar-business/"
+   ]
+  },
+  {
+   "id": "tesla-dojo-buffalo",
+   "name": "Dojo supercomputer (Buffalo commitment, program wound down)",
+   "company": "tesla",
+   "category": "data-center",
+   "status": "closed",
+   "lat": 42.8592,
+   "lon": -78.8401,
+   "precision": "approx",
+   "city": "Buffalo",
+   "region": "New York",
+   "country": "United States",
+   "announced": 2024,
+   "opened": null,
+   "expected": null,
+   "summary": "In January 2024 Tesla committed $500M to a Dojo training supercomputer at Giga New York; Musk shut the Dojo program down in August 2025, calling Dojo 2 an 'evolutionary dead end', and Tesla now trains on Nvidia-based Cortex clusters. Musk restarted 'Dojo3' design work in January 2026, but as a space-based compute concept with no announced ground site.",
+   "stats": [
+    {
+     "label": "Original commitment",
+     "value": "$500M (2024)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-01-20",
+     "title": "Elon Musk says Tesla's restarted Dojo3 will be for space-based AI compute",
+     "url": "https://techcrunch.com/2026/01/20/elon-musk-says-teslas-restarted-dojo3-will-be-for-space-based-ai-compute"
+    },
+    {
+     "date": "2025-08-11",
+     "title": "Elon Musk confirms shutdown of Tesla Dojo, 'an evolutionary dead end'",
+     "url": "https://techcrunch.com/2025/08/11/elon-musk-confirms-shutdown-of-tesla-dojo-an-evolutionary-dead-end"
+    }
+   ],
+   "sources": [
+    "https://electrek.co/2024/01/26/tesla-announces-dojo-supercomputer-new-york",
+    "https://techcrunch.com/2025/08/11/elon-musk-confirms-shutdown-of-tesla-dojo-an-evolutionary-dead-end",
+    "https://techcrunch.com/2026/01/20/elon-musk-says-teslas-restarted-dojo3-will-be-for-space-based-ai-compute"
+   ],
+   "parent": "tesla-giga-new-york"
+  },
+  {
+   "id": "tesla-tsmc-arizona-ai-chips",
+   "name": "TSMC Arizona — Tesla AI5/AI6 chip supply",
+   "company": "tesla",
+   "category": "other",
+   "status": "planned",
+   "lat": 33.7779,
+   "lon": -112.1622,
+   "precision": "approx",
+   "city": "Phoenix",
+   "region": "Arizona",
+   "country": "United States",
+   "announced": 2025,
+   "opened": null,
+   "expected": null,
+   "summary": "TSMC's Fab 21 complex in north Phoenix, named by Musk as one of two foundries (with Samsung Taylor) that will make Tesla's AI5 and AI6 chips; it is not a Tesla facility, it already runs for other customers, and no Tesla volume-production date has been confirmed for this site.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://www.tomshardware.com/tech-industry/semiconductors/musk-confirms-tesla-ai5-and-ai6-will-be-made-at-samsung-and-tsmc",
+    "https://nominatim.openstreetmap.org/ui/search.html?q=TSMC+Arizona+Fab+21"
+   ]
+  },
+  {
+   "id": "tesla-giga-berlin",
+   "name": "Gigafactory Berlin-Brandenburg (Grünheide)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 52.3972,
+   "lon": 13.7948,
+   "precision": "exact",
+   "city": "Grünheide",
+   "region": "Brandenburg",
+   "country": "Germany",
+   "announced": 2019,
+   "opened": 2022,
+   "expected": null,
+   "summary": "Tesla's only European car plant, building Model Y for Europe at close to its technical limit of about 7,500 cars a week. Tesla is adding in-house battery cell production and in November 2026 announced a roughly €3B expansion with a new hall for the Cybercab from 2029.",
+   "stats": [
+    {
+     "label": "Model Y capacity",
+     "value": ">375,000 vehicles/yr"
+    },
+    {
+     "label": "2025 output",
+     "value": "~200,000 Model Y"
+    },
+    {
+     "label": "Employees",
+     "value": "~12,600"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-16",
+     "title": "Tesla announces multi-billion-euro expansion of Gigafactory Grünheide",
+     "url": "https://electrive.com/2026/11/16/tesla-announces-multi-billion-euro-expansion-of-gigafactory-grunheide"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://electrive.com/2026/11/16/tesla-announces-multi-billion-euro-expansion-of-gigafactory-grunheide",
+    "https://www.openstreetmap.org/way/775978799"
+   ]
+  },
+  {
+   "id": "tesla-giga-berlin-cells",
+   "name": "Battery cell factory (Giga Berlin)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "construction",
+   "lat": 52.3972,
+   "lon": 13.7948,
+   "precision": "approx",
+   "city": "Grünheide",
+   "region": "Brandenburg",
+   "country": "Germany",
+   "announced": 2020,
+   "opened": null,
+   "expected": "mid-2027",
+   "summary": "In-house 4680 cell production at Grünheide, listed by Tesla as under construction. Tesla raised the target from 8 to 18 GWh in 2026 (about €1B invested) and expects full capacity by mid-2027.",
+   "stats": [
+    {
+     "label": "Target capacity",
+     "value": "18 GWh/yr"
+    },
+    {
+     "label": "Investment (reported)",
+     "value": "~€1B"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-16",
+     "title": "Tesla announces multi-billion-euro expansion of Gigafactory Grünheide",
+     "url": "https://electrive.com/2026/11/16/tesla-announces-multi-billion-euro-expansion-of-gigafactory-grunheide"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://electrive.com/2026/11/16/tesla-announces-multi-billion-euro-expansion-of-gigafactory-grunheide",
+    "https://www.gtai.de/en/invest/industries/mobility/automotive-industry/carmaker-dramatically-ups-german-battery-production-2000452"
+   ],
+   "parent": "tesla-giga-berlin"
+  },
+  {
+   "id": "tesla-giga-berlin-cybercab-hall",
+   "name": "Cybercab production hall (Giga Berlin expansion, planned)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "planned",
+   "lat": 52.402,
+   "lon": 13.7966,
+   "precision": "approx",
+   "city": "Grünheide",
+   "region": "Brandenburg",
+   "country": "Germany",
+   "announced": 2026,
+   "opened": null,
+   "expected": "2029",
+   "summary": "Planned new production hall on about 70 hectares in the northern part of the Grünheide site for the Cybercab robotaxi, part of a roughly €3B expansion. Tesla plans to file the permit in late 2026, start construction in H1 2027 and begin production in 2029.",
+   "stats": [
+    {
+     "label": "Investment",
+     "value": "~€3B"
+    },
+    {
+     "label": "Planned capacity",
+     "value": "up to 1 million Cybercabs/yr"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-16",
+     "title": "Tesla announces multi-billion-euro expansion of Gigafactory Grünheide",
+     "url": "https://electrive.com/2026/11/16/tesla-announces-multi-billion-euro-expansion-of-gigafactory-grunheide"
+    }
+   ],
+   "sources": [
+    "https://electrive.com/2026/11/16/tesla-announces-multi-billion-euro-expansion-of-gigafactory-grunheide",
+    "https://www.just-auto.com/newsletters/tesla-3-30bn-german-gigafactory-cybercab",
+    "https://www.openstreetmap.org/relation/19654763"
+   ],
+   "parent": "tesla-giga-berlin"
+  },
+  {
+   "id": "tesla-automation-prum",
+   "name": "Tesla Automation (Prüm)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 50.2146,
+   "lon": 6.4486,
+   "precision": "exact",
+   "city": "Prüm",
+   "region": "Rhineland-Palatinate",
+   "country": "Germany",
+   "announced": 2016,
+   "opened": 2017,
+   "expected": null,
+   "summary": "Former Grohmann Engineering, acquired in 2017; designs and builds factory automation equipment for Tesla's production lines.",
+   "stats": [
+    {
+     "label": "Employees",
+     "value": "~800"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://nominatim.openstreetmap.org/ui/search.html?q=Tesla+Automation+GmbH+Pr%C3%BCm"
+   ]
+  },
+  {
+   "id": "tesla-automation-neuwied",
+   "name": "Tesla Automation (Neuwied)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 50.4461,
+   "lon": 7.4979,
+   "precision": "exact",
+   "city": "Neuwied",
+   "region": "Rhineland-Palatinate",
+   "country": "Germany",
+   "announced": 2020,
+   "opened": 2020,
+   "expected": null,
+   "summary": "Former ATW Assembly & Test Europe plant that builds battery and drivetrain assembly lines for Tesla factories.",
+   "stats": [
+    {
+     "label": "Employees",
+     "value": "~210"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://nominatim.openstreetmap.org/ui/search.html?q=Tesla+Automation+GmbH+Neuwied"
+   ]
+  },
+  {
+   "id": "tesla-tilburg",
+   "name": "Tesla Tilburg facilities",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 51.606,
+   "lon": 5.003,
+   "precision": "approx",
+   "city": "Tilburg",
+   "region": "North Brabant",
+   "country": "Netherlands",
+   "announced": 2012,
+   "opened": 2013,
+   "expected": null,
+   "summary": "Tesla's first site outside California: Model S/X final assembly for Europe until 2021, now automotive parts production and the European parts distribution centre.",
+   "stats": [
+    {
+     "label": "Floor area",
+     "value": "~1.69 million sq ft"
+    },
+    {
+     "label": "Employees",
+     "value": "~540"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_facilities_in_Tilburg",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories"
+   ]
+  },
+  {
+   "id": "tesla-giga-shanghai",
+   "name": "Gigafactory Shanghai (Lingang)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 30.8736,
+   "lon": 121.7685,
+   "precision": "exact",
+   "city": "Shanghai",
+   "region": "Shanghai",
+   "country": "China",
+   "announced": 2018,
+   "opened": 2019,
+   "expected": null,
+   "summary": "Tesla's highest-volume plant, building Model 3 and Model Y for China, Asia-Pacific and export; it supplied about 52% of Tesla's global deliveries in 2025.",
+   "stats": [
+    {
+     "label": "Model 3/Y capacity",
+     "value": ">950,000 vehicles/yr"
+    },
+    {
+     "label": "2025 deliveries",
+     "value": "~851,000"
+    },
+    {
+     "label": "Employees",
+     "value": "~20,000"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-08-18",
+     "title": "Tesla's Giga Shanghai rolls out 6 millionth battery pack",
+     "url": "https://cnevpost.com/2026/08/18/tesla-giga-shanghai-6-millionth-battery-pack/"
+    },
+    {
+     "date": "2026-01-07",
+     "title": "Tesla's Shanghai plant powers 52% of automaker's global 2025 deliveries",
+     "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260107/4c2060e1dc874d40b56a3a8fa8baedf5.html"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://www.openstreetmap.org/way/635670279"
+   ]
+  },
+  {
+   "id": "tesla-megafactory-shanghai",
+   "name": "Megafactory Shanghai",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 30.8736,
+   "lon": 121.7685,
+   "precision": "approx",
+   "city": "Shanghai",
+   "region": "Shanghai",
+   "country": "China",
+   "announced": 2023,
+   "opened": 2025,
+   "expected": null,
+   "summary": "Tesla's first Megapack factory outside the US, across the road from Giga Shanghai in Lingang; in production since February 2025. Tesla cut its listed installed capacity here from 40 GWh (Q4 2025) to 20 GWh in 2026.",
+   "stats": [
+    {
+     "label": "Installed capacity (Tesla, Q3 2026)",
+     "value": "20 GWh/yr"
+    },
+    {
+     "label": "Design capacity",
+     "value": "10,000 Megapacks/yr (~40 GWh)"
+    },
+    {
+     "label": "Site",
+     "value": "~200,000 m²"
+    }
+   ],
+   "news": [
+    {
+     "date": "2025-02-14",
+     "title": "Tesla Shanghai Megafactory officially goes into operation",
+     "url": "https://english.shanghai.gov.cn/en-BusinessEnvironmentInvestorVoices/20250214/063799e08f6248e699c3e9ebca5fb930.html"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+    "https://english.shanghai.gov.cn/en-BusinessEnvironmentInvestorVoices/20250214/063799e08f6248e699c3e9ebca5fb930.html",
+    "https://m.thepaper.cn/newsDetail_forward_30127289"
+   ],
+   "parent": "tesla-giga-shanghai"
+  },
+  {
+   "id": "tesla-shanghai-rd-data-center",
+   "name": "Shanghai R&D Innovation Center & China data center",
+   "company": "tesla",
+   "category": "r-and-d",
+   "status": "operational",
+   "lat": 30.8736,
+   "lon": 121.7685,
+   "precision": "approx",
+   "city": "Shanghai",
+   "region": "Shanghai",
+   "country": "China",
+   "announced": 2021,
+   "opened": 2021,
+   "expected": null,
+   "summary": "Tesla's first vehicle R&D centre outside the US and its China data centre (which keeps China-generated vehicle data in-country), both completed in October 2021 in Lingang near Giga Shanghai.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://electrive.com/2021/10/26/tesla-opens-first-rd-centre-outside-the-usa-in-shanghai",
+    "https://cnevpost.com/2021/10/25/tesla-completes-data-center-in-china-to-store-local-data-builds-shanghai-rd-center"
+   ],
+   "parent": "tesla-giga-shanghai"
+  },
+  {
+   "id": "tesla-giga-mexico",
+   "name": "Gigafactory Mexico (Santa Catarina, Nuevo León)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "paused",
+   "lat": 25.7027,
+   "lon": -100.574,
+   "precision": "approx",
+   "city": "Santa Catarina",
+   "region": "Nuevo León",
+   "country": "Mexico",
+   "announced": 2023,
+   "opened": null,
+   "expected": null,
+   "summary": "Announced in March 2023 as the plant for Tesla's next-generation vehicle, but put on indefinite hold; no factory construction has started. Nuevo León officials said in March 2026 that Tesla's plans had not changed and incentive talks continue.",
+   "stats": [
+    {
+     "label": "Planned jobs",
+     "value": "~10,000"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://en.wikipedia.org/wiki/Gigafactory_Mexico",
+    "https://mexiconewsdaily.com/business/tesla-gigafactory-in-mexico"
+   ]
+  },
+  {
+   "id": "tesla-india-mumbai-experience-center",
+   "name": "Tesla Experience Center Mumbai (India market entry)",
+   "company": "tesla",
+   "category": "retail",
+   "status": "operational",
+   "lat": 19.0541,
+   "lon": 72.8502,
+   "precision": "exact",
+   "city": "Mumbai",
+   "region": "Maharashtra",
+   "country": "India",
+   "announced": 2025,
+   "opened": 2025,
+   "expected": null,
+   "summary": "Tesla's first showroom in India (Bandra Kurla Complex), opened July 2025 and selling imported Model Y; Delhi, Gurugram and Bengaluru followed. India's government confirmed in May 2026 that Tesla will not build a factory in India.",
+   "stats": [
+    {
+     "label": "India sales through Apr 2026 (reported)",
+     "value": "~383 vehicles"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-05-20",
+     "title": "Tesla officially abandons India factory plans after years of broken promises",
+     "url": "https://electrek.co/2026/05/20/tesla-officially-abandons-india-factory-plans-after-years-of-broken-promises/"
+    },
+    {
+     "date": "2025-07-14",
+     "title": "Tesla finally enters India nine years after Elon Musk first teased its debut",
+     "url": "https://techcrunch.com/2025/07/14/tesla-finally-enters-india-nine-years-after-elon-musk-first-teased-its-debut"
+    }
+   ],
+   "sources": [
+    "https://techcrunch.com/2025/07/14/tesla-finally-enters-india-nine-years-after-elon-musk-first-teased-its-debut",
+    "https://electrek.co/2026/05/20/tesla-officially-abandons-india-factory-plans-after-years-of-broken-promises/"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-austin",
+   "name": "Robotaxi service — Austin",
+   "company": "tesla",
+   "category": "other",
+   "status": "operational",
+   "lat": 30.2649,
+   "lon": -97.7474,
+   "precision": "city",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2025,
+   "opened": 2025,
+   "expected": null,
+   "summary": "Tesla's first Robotaxi market, launched 22 June 2025 with safety monitors; driverless rides followed in January 2026 and purpose-built Cybercabs joined the fleet on 3 September 2026. All Tesla markets moved to 24-hour operation on 12 November 2026.",
+   "stats": [
+    {
+     "label": "Service area",
+     "value": "~690 sq mi"
+    },
+    {
+     "label": "Texas fleet (4 Dec 2026)",
+     "value": "1,958 registered: 1,224 Cybercabs, 734 Model Y"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-10-21",
+     "title": "Tesla Q3 2026 Update (earnings deck)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-bay-area",
+   "name": "Robotaxi service — San Francisco Bay Area",
+   "company": "tesla",
+   "category": "other",
+   "status": "operational",
+   "lat": 37.7879,
+   "lon": -122.4075,
+   "precision": "city",
+   "city": "San Francisco Bay Area",
+   "region": "California",
+   "country": "United States",
+   "announced": 2025,
+   "opened": 2025,
+   "expected": null,
+   "summary": "Ride-hailing service launched 30 July 2025 across a large Bay Area zone; unlike Tesla's other markets it still runs with a safety driver in every car.",
+   "stats": [
+    {
+     "label": "Service area",
+     "value": "~1,096 sq mi"
+    },
+    {
+     "label": "Supervision",
+     "value": "Safety driver"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026049213/exhibit991.htm"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-dallas",
+   "name": "Robotaxi service — Dallas",
+   "company": "tesla",
+   "category": "other",
+   "status": "operational",
+   "lat": 32.7763,
+   "lon": -96.7969,
+   "precision": "city",
+   "city": "Dallas",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Unsupervised Robotaxi service launched 18 April 2026; Dallas became the second city with public Cybercab rides on 19 November 2026.",
+   "stats": [
+    {
+     "label": "Service area",
+     "value": "~150 sq mi"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-04-19",
+     "title": "Tesla Launches Unsupervised Robotaxi Service in Dallas and Houston",
+     "url": "https://teslanorth.com/2026/04/19/tesla-launches-unsupervised-robotaxi-service-in-dallas-and-houston/"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://teslanorth.com/2026/04/19/tesla-launches-unsupervised-robotaxi-service-in-dallas-and-houston/"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-houston",
+   "name": "Robotaxi service — Houston",
+   "company": "tesla",
+   "category": "other",
+   "status": "operational",
+   "lat": 29.7589,
+   "lon": -95.3677,
+   "precision": "city",
+   "city": "Houston",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Unsupervised Robotaxi service launched 18 April 2026 alongside Dallas, using Model Y without a safety monitor.",
+   "stats": [
+    {
+     "label": "Service area",
+     "value": "~254 sq mi"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-04-19",
+     "title": "Tesla Launches Unsupervised Robotaxi Service in Dallas and Houston",
+     "url": "https://teslanorth.com/2026/04/19/tesla-launches-unsupervised-robotaxi-service-in-dallas-and-houston/"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://teslanorth.com/2026/04/19/tesla-launches-unsupervised-robotaxi-service-in-dallas-and-houston/"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-miami",
+   "name": "Robotaxi service — Miami",
+   "company": "tesla",
+   "category": "other",
+   "status": "operational",
+   "lat": 25.7742,
+   "lon": -80.1936,
+   "precision": "city",
+   "city": "Miami",
+   "region": "Florida",
+   "country": "United States",
+   "announced": 2026,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Unsupervised Robotaxi service launched 3 July 2026, Tesla's first Florida market.",
+   "stats": [
+    {
+     "label": "Service area",
+     "value": "~59 sq mi"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026049213/exhibit991.htm"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-orlando",
+   "name": "Robotaxi service — Orlando",
+   "company": "tesla",
+   "category": "other",
+   "status": "operational",
+   "lat": 28.5421,
+   "lon": -81.379,
+   "precision": "city",
+   "city": "Orlando",
+   "region": "Florida",
+   "country": "United States",
+   "announced": 2026,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Unsupervised Robotaxi service launched 21 July 2026 in a small initial zone.",
+   "stats": [
+    {
+     "label": "Service area",
+     "value": "~26 sq mi"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026049213/exhibit991.htm"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-tampa",
+   "name": "Robotaxi service — Tampa Bay",
+   "company": "tesla",
+   "category": "other",
+   "status": "operational",
+   "lat": 27.945,
+   "lon": -82.4583,
+   "precision": "city",
+   "city": "Tampa Bay",
+   "region": "Florida",
+   "country": "United States",
+   "announced": 2026,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Unsupervised Robotaxi service launched 21 July 2026 in a small initial zone.",
+   "stats": [
+    {
+     "label": "Service area",
+     "value": "~24 sq mi"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026049213/exhibit991.htm"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-fort-worth",
+   "name": "Robotaxi service — Fort Worth",
+   "company": "tesla",
+   "category": "other",
+   "status": "operational",
+   "lat": 32.7532,
+   "lon": -97.3327,
+   "precision": "city",
+   "city": "Fort Worth",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Unsupervised Robotaxi service launched 2 November 2026, Tesla's seventh driverless market.",
+   "stats": [
+    {
+     "label": "Service area",
+     "value": "~144 sq mi"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-02",
+     "title": "Tesla Expands Robotaxi Service, Launches Unsupervised Rides in Fort Worth",
+     "url": "https://www.notateslaapp.com/news/4932/tesla-expands-robotaxi-service-launches-unsupervised-rides-in-fort-worth"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://www.notateslaapp.com/news/4932/tesla-expands-robotaxi-service-launches-unsupervised-rides-in-fort-worth"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-san-antonio",
+   "name": "Robotaxi service — San Antonio",
+   "company": "tesla",
+   "category": "other",
+   "status": "operational",
+   "lat": 29.4246,
+   "lon": -98.4951,
+   "precision": "city",
+   "city": "San Antonio",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Unsupervised Robotaxi service launched 9 November 2026, Tesla's eighth driverless market.",
+   "stats": [
+    {
+     "label": "Service area",
+     "value": "~274 sq mi"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-09",
+     "title": "Tesla launches unsupervised robotaxi service in San Antonio, its 8th city",
+     "url": "https://gcn.com/tesla-launches-unsupervised-robotaxi-service-san/23199"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://gcn.com/tesla-launches-unsupervised-robotaxi-service-san/23199"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-las-vegas",
+   "name": "Robotaxi service — Las Vegas",
+   "company": "tesla",
+   "category": "other",
+   "status": "planned",
+   "lat": 36.1674,
+   "lon": -115.1484,
+   "precision": "city",
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "summary": "Announced Robotaxi market; regulatory approval obtained but service not launched as of early December 2026.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026026551/exhibit991.htm"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-phoenix",
+   "name": "Robotaxi service — Phoenix",
+   "company": "tesla",
+   "category": "other",
+   "status": "planned",
+   "lat": 33.4484,
+   "lon": -112.0741,
+   "precision": "city",
+   "city": "Phoenix",
+   "region": "Arizona",
+   "country": "United States",
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "summary": "Announced Robotaxi market with preparations under way since early 2026; not launched as of early December 2026.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026026551/exhibit991.htm"
+   ]
+  },
+  {
+   "id": "tesla-robotaxi-jacksonville",
+   "name": "Robotaxi service — Jacksonville",
+   "company": "tesla",
+   "category": "other",
+   "status": "planned",
+   "lat": 30.3262,
+   "lon": -81.6579,
+   "precision": "city",
+   "city": "Jacksonville",
+   "region": "Florida",
+   "country": "United States",
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "summary": "Announced Robotaxi market; not launched as of early December 2026.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi"
+   ]
+  }
+ ]
+}

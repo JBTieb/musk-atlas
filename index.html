@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Musk Atlas — infrastructure map</title>
+  <meta name="description" content="Independent world map of SpaceX, Starlink, Tesla, xAI, X, Neuralink and Boring Company infrastructure: built, under construction and planned, with live launches, satellites and financials.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" rel="stylesheet">
+  <link href="css/app.css" rel="stylesheet">
+</head>
+<body>
+  <div id="map" aria-label="World map"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <div class="brand-name">MUSK ATLAS</div>
+        <div class="brand-sub">Independent infrastructure tracker</div>
+      </div>
+    </div>
+    <div class="search">
+      <input id="search" type="search" placeholder="Search sites, cities, countries…" autocomplete="off" aria-label="Search sites">
+      <div id="search-results" class="search-results" role="listbox" hidden></div>
+    </div>
+    <div id="ticker" class="ticker" aria-label="Key figures"></div>
+  </header>
+
+  <aside id="layers" class="panel layers-panel" aria-label="Layers">
+    <div class="panel-head">
+      <h2>Layers</h2>
+      <button class="icon-btn" id="layers-toggle" aria-label="Collapse layers" title="Collapse">‹</button>
+    </div>
+    <div class="panel-body">
+      <section>
+        <h3>Companies</h3>
+        <div id="f-companies" class="toggle-list"></div>
+      </section>
+      <section>
+        <h3>Status</h3>
+        <div id="f-status" class="toggle-list"></div>
+      </section>
+      <section>
+        <h3>Type <button class="link-btn" id="cat-all">all</button> · <button class="link-btn" id="cat-none">none</button></h3>
+        <div id="f-categories" class="chip-list"></div>
+      </section>
+      <section>
+        <h3>Live layers</h3>
+        <div id="f-live" class="toggle-list"></div>
+      </section>
+      <section>
+        <h3>Base map</h3>
+        <div id="f-base" class="segmented" role="radiogroup"></div>
+      </section>
+    </div>
+  </aside>
+  <button id="layers-open" class="panel-reopen" aria-label="Open layers" hidden>Layers ›</button>
+
+  <aside id="side" class="panel side-panel" aria-label="Details">
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="site">Site</button>
+      <button role="tab" data-tab="markets">Markets</button>
+      <button role="tab" data-tab="launches">Launches</button>
+      <button role="tab" data-tab="portfolio">Portfolio</button>
+      <button role="tab" data-tab="news">What's new</button>
+      <button class="icon-btn tabs-close" id="side-toggle" aria-label="Collapse panel" title="Collapse">›</button>
+    </nav>
+    <div class="side-body">
+      <div class="tab-pane" data-pane="site" id="pane-site"></div>
+      <div class="tab-pane" data-pane="markets" id="pane-markets"></div>
+      <div class="tab-pane" data-pane="launches" id="pane-launches"></div>
+      <div class="tab-pane" data-pane="portfolio" id="pane-portfolio"></div>
+      <div class="tab-pane" data-pane="news" id="pane-news"></div>
+    </div>
+  </aside>
+  <button id="side-open" class="panel-reopen right" aria-label="Open panel" hidden>‹ Panel</button>
+
+  <footer class="timeline" aria-label="Timeline">
+    <button id="tl-play" class="icon-btn" aria-label="Play timeline" title="Play">▶</button>
+    <div class="tl-track">
+      <input id="tl-year" type="range" min="2002" max="2034" step="1" aria-label="Year">
+      <div id="tl-ticks" class="tl-ticks"></div>
+    </div>
+    <div class="tl-readout">
+      <div id="tl-label" class="tl-year"></div>
+      <div id="tl-sub" class="tl-sub"></div>
+    </div>
+    <button id="tl-now" class="btn-ghost">Today</button>
+  </footer>
+
+  <div id="freshness" class="freshness"></div>
+  <div id="tooltip" class="chart-tooltip" hidden></div>
+
+  <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3301 @@
+{
+ "updated": "2026-12-06",
+ "sites": [
+  {
+   "id": "xai-colossus-1",
+   "name": "Colossus 1 (Paul R. Lowry Rd, Memphis)",
+   "company": "xai",
+   "category": "data-center",
+   "status": "operational",
+   "lat": 35.0599,
+   "lon": -90.1563,
+   "precision": "exact",
+   "city": "Memphis",
+   "region": "Tennessee",
+   "country": "United States",
+   "announced": 2024,
+   "opened": 2024,
+   "expected": null,
+   "summary": "xAI's first supercomputer, built in 122 days inside a former Electrolux factory and used to train Grok. In May 2026 Anthropic agreed to use all of its compute capacity under a deal with SpaceX. Since SpaceX acquired xAI on 2 Feb 2026, the site belongs to SpaceXAI, SpaceX's AI division.",
+   "stats": [
+    {
+     "label": "GPUs",
+     "value": "200,000 (May 2025); ~230,000 incl. 30k B200 (Epoch AI)"
+    },
+    {
+     "label": "IT power",
+     "value": "340 MW (Epoch AI estimate)"
+    },
+    {
+     "label": "Grid supply",
+     "value": "150 MW from MLGW, +150 MW requested (May 2025)"
+    },
+    {
+     "label": "Battery backup",
+     "value": "150 MW Tesla Megapacks (2025)"
+    },
+    {
+     "label": "Est. cost",
+     "value": "$12.9B (Epoch AI)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2025-05-13",
+     "title": "Colossus AI hits 200,000 GPUs as Musk ramps up AI ambitions",
+     "url": "https://www.hpcwire.com/2025/05/13/colossus-ai-hits-200000-gpus-as-musk-ramps-up-ai-ambitions/"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/way/1381264361",
+    "https://epoch.ai/data/ai-data-centers/directory/colossus-1",
+    "https://x.ai/memphis",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/musks-colossus-is-fully-operational-with-200-000-gpus-backed-by-tesla-batteries-phase-2-to-consume-300-mw-enough-to-power-300-000-homes",
+    "https://en.wikipedia.org/wiki/XAI_(company)"
+   ]
+  },
+  {
+   "id": "xai-colossus-1-power",
+   "name": "Colossus 1 on-site power (turbines + Megapacks)",
+   "company": "xai",
+   "category": "power",
+   "status": "operational",
+   "lat": 35.0602,
+   "lon": -90.1581,
+   "precision": "exact",
+   "city": "Memphis",
+   "region": "Tennessee",
+   "country": "United States",
+   "announced": 2024,
+   "opened": 2024,
+   "expected": null,
+   "summary": "Gas turbines and Tesla Megapack batteries beside Colossus 1. xAI first ran mobile generators here without permits (thermal imaging showed at least 33 in May 2025); the Shelby County Health Department granted an air permit in July 2025 and some temporary units were later removed as grid supply grew.",
+   "stats": [
+    {
+     "label": "Turbines",
+     "value": "12 SMT-130 (Tom's Hardware)"
+    },
+    {
+     "label": "Megapacks",
+     "value": "~150 MW announced 2025; 119 units / ~120 MW (Cleanview)"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://www.openstreetmap.org/way/1576913689",
+    "https://en.wikipedia.org/wiki/XAI_(company)",
+    "https://www.datacenterdynamics.com/en/news/xai-removes-some-of-controversial-gas-turbines-from-memphis-data-center/",
+    "https://www.tomshardware.com/uk/tech-industry/xai-pushes-power-strategy-towards-1gw-ai-factory",
+    "https://cleanview.co/reports/behind-the-meter-data-centers/full-report/colossus"
+   ],
+   "parent": "xai-colossus-1"
+  },
+  {
+   "id": "xai-colossus-1-solar",
+   "name": "Colossus 1 solar farm",
+   "company": "xai",
+   "category": "power",
+   "status": "construction",
+   "lat": 35.0598,
+   "lon": -90.1577,
+   "precision": "approx",
+   "city": "Memphis",
+   "region": "Tennessee",
+   "country": "United States",
+   "announced": 2025,
+   "opened": null,
+   "expected": null,
+   "summary": "A solar array beside Colossus 1, announced in November 2025 at about 30 MW (roughly 10% of the site's power use). Satellite imagery from June 2026 shows panels being placed next to the building.",
+   "stats": [
+    {
+     "label": "Planned output",
+     "value": "~30 MW"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XAI_(company)",
+    "https://epoch.ai/data/ai-data-centers/directory/colossus-1"
+   ],
+   "parent": "xai-colossus-1"
+  },
+  {
+   "id": "xai-colossus-water-recycling-plant",
+   "name": "Colossus Water Recycling Plant",
+   "company": "xai",
+   "category": "other",
+   "status": "paused",
+   "lat": 35.1495,
+   "lon": -90.049,
+   "precision": "city",
+   "city": "Memphis",
+   "region": "Tennessee",
+   "country": "United States",
+   "announced": 2025,
+   "opened": null,
+   "expected": "Work to resume Q1 2027",
+   "summary": "An ~$80M plant to treat municipal wastewater for data-center cooling so the Colossus sites stop using drinking water from the Memphis Sand aquifer. Ground was broken in October 2025, work stalled in April 2026, and SpaceXAI has committed to restart construction by Q1 2027. Exact site not mapped; point is Memphis city centre.",
+   "stats": [
+    {
+     "label": "Cost",
+     "value": "~$80M"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-04-09",
+     "title": "'Alarming:' xAI is 'prioritizing other projects'; water plant is still planned",
+     "url": "https://www.wsmv.com/2026/04/09/alarming-xai-is-prioritizing-other-projects-water-plant-is-still-planned/"
+    }
+   ],
+   "sources": [
+    "https://www.datacenterdynamics.com/en/news/spacexai-to-restart-work-on-wastewater-treatment-facility-to-serve-memphis-data-centers-by-q1-2027/",
+    "https://dailymemphian.com/article/56043/xai-groundbreaking",
+    "https://www.eenews.net/articles/xai-says-it-will-resume-work-on-its-water-reuse-facility-in-2027/"
+   ]
+  },
+  {
+   "id": "xai-colossus-2",
+   "name": "Colossus 2 / Macrohard (5420 Tulane Rd, Whitehaven)",
+   "company": "xai",
+   "category": "data-center",
+   "status": "operational",
+   "lat": 34.998,
+   "lon": -90.0349,
+   "precision": "exact",
+   "city": "Memphis",
+   "region": "Tennessee",
+   "country": "United States",
+   "announced": 2025,
+   "opened": 2026,
+   "expected": null,
+   "summary": "xAI's gigawatt-class training campus in a ~1 million sq ft warehouse in Whitehaven, bought in March 2025 and online since January 2026. It ran mostly on gas turbines across the state line in Southaven until it connected to the TVA grid on 29 Nov 2026. Since SpaceX acquired xAI on 2 Feb 2026, the site belongs to SpaceXAI, SpaceX's AI division.",
+   "stats": [
+    {
+     "label": "Building",
+     "value": "~1,000,000 sq ft"
+    },
+    {
+     "label": "IT power",
+     "value": "~946 MW (Epoch AI estimate)"
+    },
+    {
+     "label": "Campus GPU target",
+     "value": "~1.2M Nvidia Blackwell by end-2026 (Musk)"
+    },
+    {
+     "label": "TVA grid approvals",
+     "value": "300 MW cumulative (Feb 2026)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-30",
+     "title": "Elon Musk's mega data center in West Tennessee connects to TVA power grid",
+     "url": "https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/"
+    },
+    {
+     "date": "2026-11-06",
+     "title": "SpaceXAI to build 2 more AI data centers in Southaven",
+     "url": "https://www.wsmv.com/2026/11/06/spacexai-build-2-more-ai-data-centers-southaven/"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/way/1386926534",
+    "https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/",
+    "https://www.nextbigfuture.com/2025/09/xai-colossus-2-first-gigawatt-ai-training-data-center.html",
+    "https://newsletter.semianalysis.com/p/xais-colossus-2-first-gigawatt-datacenter",
+    "https://kiankyars.github.io/datacenter-atlas/projects/xai-colossus-2-memphis/"
+   ]
+  },
+  {
+   "id": "xai-minihard",
+   "name": "Minihard (5414 Tulane Rd)",
+   "company": "xai",
+   "category": "data-center",
+   "status": "construction",
+   "lat": 34.9995,
+   "lon": -90.0429,
+   "precision": "approx",
+   "city": "Memphis",
+   "region": "Tennessee",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": "2026",
+   "summary": "A four-story, ~312,000 sq ft building on vacant land just west of Colossus 2, permitted in March 2026 (about $659M) and confirmed by Musk as a data center in July 2026. Musk described it as 220k GB300s in a much denser layout. Point is the address location on Tulane Road.",
+   "stats": [
+    {
+     "label": "Building",
+     "value": "~312,000 sq ft, 4 stories"
+    },
+    {
+     "label": "Permit value",
+     "value": "~$659M"
+    },
+    {
+     "label": "GPUs (planned)",
+     "value": "~220,000 GB300 (Musk)"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://www.openstreetmap.org/way/635784727",
+    "https://www.datacenterdynamics.com/en/news/musk-confirms-fourth-spacexai-data-center-in-memphis-company-starts-removing-illegal-gas-turbines/",
+    "https://wreg.com/news/local/xai-memphis/xai-files-permit-for-four-story-building-in-whitehaven/amp/",
+    "https://baxtel.com/data-center/xai-minihard"
+   ],
+   "parent": "xai-colossus-2"
+  },
+  {
+   "id": "xai-macrohardrr",
+   "name": "MACROHARDRR (2400 Stateline Rd W, Southaven)",
+   "company": "xai",
+   "category": "data-center",
+   "status": "operational",
+   "lat": 34.9935,
+   "lon": -90.0342,
+   "precision": "exact",
+   "city": "Southaven",
+   "region": "Mississippi",
+   "country": "United States",
+   "announced": 2025,
+   "opened": 2026,
+   "expected": null,
+   "summary": "A former GXO Logistics warehouse just over the state line, bought in December 2025 to push xAI's training compute toward ~2 GW. Mississippi's governor tied it to a $20B investment commitment; it sits next to the Southaven power plant.",
+   "stats": [
+    {
+     "label": "Investment commitment",
+     "value": "$20B (State of Mississippi)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2025-12-30",
+     "title": "Musk's xAI buys building to expand 'Colossus' data center",
+     "url": "https://www.bloomberg.com/news/articles/2025-12-30/musk-s-xai-to-expand-colossus-data-center-information-reports"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/way/1077131079",
+    "https://dailymemphian.com/article/58548/elon-musk-xai-memphis-data-center-southaven-building",
+    "https://www.datacenterdynamics.com/en/news/xai-confirms-new-data-center-in-mississippi-elon-musk-pledges-20bn-investment-in-state/",
+    "https://baxtel.com/data-center/xai-macrohardrr"
+   ]
+  },
+  {
+   "id": "xai-southaven-power-plant",
+   "name": "Southaven power plant (2875 Stanton Rd) - temporary turbines",
+   "company": "xai",
+   "category": "power",
+   "status": "operational",
+   "lat": 34.9844,
+   "lon": -90.0433,
+   "precision": "approx",
+   "city": "Southaven",
+   "region": "Mississippi",
+   "country": "United States",
+   "announced": 2025,
+   "opened": 2025,
+   "expected": null,
+   "summary": "Former Duke Energy site and 114 acres bought by xAI affiliate MZX Tech in July 2025; its mobile gas turbines feed Colossus 2 by medium-voltage lines. Under a July 2026 agreed order with MDEQ all 69 temporary turbines are to be retired between August 2026 and July 2027. A Clean Air Act lawsuit by the NAACP, SELC and Earthjustice is pending.",
+   "stats": [
+    {
+     "label": "Temporary turbines",
+     "value": "69 (to be removed Aug 2026 - Jul 2027)"
+    },
+    {
+     "label": "Output",
+     "value": "estimates vary: ~495 MW (46 units, May 2026) to ~1.3 GW"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-07-31",
+     "title": "SpaceXAI announces removal of temporary turbines from Southaven data center",
+     "url": "https://www.wlox.com/2026/07/31/spacexai-announces-removal-temporary-turbines-southaven-data-center/"
+    },
+    {
+     "date": "2026-07-31",
+     "title": "MDEQ sets schedule to retire xAI's temporary turbines in Southaven",
+     "url": "https://mississippitoday.org/2026/07/31/southaven-xai-turbines-deadline/"
+    }
+   ],
+   "sources": [
+    "https://nominatim.openstreetmap.org/search?q=2875+Stanton+Road,+Southaven&format=json",
+    "https://www.wlox.com/2026/07/31/spacexai-announces-removal-temporary-turbines-southaven-data-center/",
+    "https://www.datacenterdynamics.com/en/news/musks-xai-gets-go-ahead-for-41-natural-gas-turbines-in-mississippi-to-power-colossus-data-centers/",
+    "https://www.gem.wiki/Colossus_2_power_station"
+   ]
+  },
+  {
+   "id": "xai-southaven-permanent-plant",
+   "name": "Southaven permanent 1.2 GW gas plant",
+   "company": "xai",
+   "category": "power",
+   "status": "construction",
+   "lat": 34.9844,
+   "lon": -90.0433,
+   "precision": "approx",
+   "city": "Southaven",
+   "region": "Mississippi",
+   "country": "United States",
+   "announced": 2025,
+   "opened": null,
+   "expected": "2027",
+   "summary": "A permanent behind-the-meter plant of 41 gas turbines (~1.2 GW) that replaces the temporary units; MDEQ issued the Clean Air Act permit on 10 March 2026. A permit-based tracker puts permanent plant work at July 2027, matching the turbine-removal deadline.",
+   "stats": [
+    {
+     "label": "Capacity",
+     "value": "~1.2 GW"
+    },
+    {
+     "label": "Turbines",
+     "value": "41 permanent (permit March 2026)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-03-10",
+     "title": "NAACP and SELC condemn Mississippi approval of xAI power plant",
+     "url": "https://naacp.org/articles/naacp-selc-condemns-mississippi-approval-xai-power-plant-regulators-ignore-public"
+    }
+   ],
+   "sources": [
+    "https://www.datacenterdynamics.com/en/news/musks-xai-gets-go-ahead-for-41-natural-gas-turbines-in-mississippi-to-power-colossus-data-centers/",
+    "https://naacp.org/articles/naacp-selc-condemns-mississippi-approval-xai-power-plant-regulators-ignore-public",
+    "https://www.eenews.net/articles/xai-gets-air-permit-for-unauthorized-gas-turbines/",
+    "https://kiankyars.github.io/datacenter-atlas/projects/xai-colossus-2-memphis/"
+   ],
+   "parent": "xai-southaven-power-plant"
+  },
+  {
+   "id": "xai-gun-range",
+   "name": "Gun Range data center (Tulane Rd, Southaven)",
+   "company": "xai",
+   "category": "data-center",
+   "status": "construction",
+   "lat": 34.9874,
+   "lon": -90.0035,
+   "precision": "city",
+   "city": "Southaven",
+   "region": "Mississippi",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": "End Nov 2026 (Musk)",
+   "summary": "A 660,000 sq ft training data center on Southaven's former 51-acre police and fire training site on Tulane Road, obtained in a land swap plus $40M for a new city facility; approved in September 2026. Musk said it was tracking to run by end of November 2026; no confirmation of start yet. Exact parcel not mapped; point is Southaven city centre.",
+   "stats": [
+    {
+     "label": "Building",
+     "value": "660,000 sq ft"
+    },
+    {
+     "label": "GPUs (planned)",
+     "value": "~220,000 GB300 (DeSoto County News)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-04",
+     "title": "Musk says SpaceXAI's two newest Southaven data centers, 'Gun Range' and 'Spam,' will be running by December",
+     "url": "https://memphisreport.com/2026/11/04/spacexai-gun-range-spam-southaven-data-centers/"
+    },
+    {
+     "date": "2026-09-02",
+     "title": "Southaven approves new SpaceXAI data center, fifth location in area",
+     "url": "https://www.actionnews5.com/2026/09/02/southaven-approves-new-spacexai-data-center-fifth-location-area/"
+    }
+   ],
+   "sources": [
+    "https://www.actionnews5.com/2026/09/02/southaven-approves-new-spacexai-data-center-fifth-location-area/",
+    "https://memphisreport.com/2026/11/04/spacexai-gun-range-spam-southaven-data-centers/",
+    "https://desotocountynews.com/desoto-county-news/southaven-to-relocate-police-fire-training-center-in-land-swap-deal/",
+    "https://www.openstreetmap.org/relation/1832801"
+   ]
+  },
+  {
+   "id": "xai-spam",
+   "name": "Spam data center (former Hormel building, Southaven)",
+   "company": "xai",
+   "category": "data-center",
+   "status": "construction",
+   "lat": 34.9918,
+   "lon": -90.043,
+   "precision": "approx",
+   "city": "Southaven",
+   "region": "Mississippi",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": "Dec 2026",
+   "summary": "A former Hormel Foods warehouse on 53 acres at the southeast corner of Tulane and Stateline roads being converted into an inference data center, the sixth SpaceXAI site in the Memphis area. Point is the Tulane/Stateline intersection.",
+   "stats": [
+    {
+     "label": "Site",
+     "value": "53 acres"
+    },
+    {
+     "label": "GPUs (planned)",
+     "value": "~200,000 GB300 (DeSoto County News)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-04",
+     "title": "Musk says SpaceXAI's two newest Southaven data centers, 'Gun Range' and 'Spam,' will be running by December",
+     "url": "https://memphisreport.com/2026/11/04/spacexai-gun-range-spam-southaven-data-centers/"
+    },
+    {
+     "date": "2026-11-06",
+     "title": "SpaceXAI to build 2 more AI data centers in Southaven",
+     "url": "https://www.wsmv.com/2026/11/06/spacexai-build-2-more-ai-data-centers-southaven/"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/node/125015541",
+    "https://memphisreport.com/2026/11/04/spacexai-gun-range-spam-southaven-data-centers/",
+    "https://desotocountynews.com/desoto-county-news/southaven-data-center-traffic-noise",
+    "https://www.compute-atlas.com/facilities/xai-spam-hormel-tulane-road-southaven-ms"
+   ]
+  },
+  {
+   "id": "xai-atlanta-qts",
+   "name": "Atlanta GPU cluster (QTS Atlanta DC2, shared with X)",
+   "company": "xai",
+   "category": "data-center",
+   "status": "operational",
+   "lat": 33.7772,
+   "lon": -84.4195,
+   "precision": "exact",
+   "city": "Atlanta",
+   "region": "Georgia",
+   "country": "United States",
+   "announced": 2024,
+   "opened": 2025,
+   "expected": null,
+   "summary": "A ~12,000-GPU cluster in QTS's leased data center at 1025 Jefferson St NW, set up under a Fulton County tax-break deal with xAI and X; X supplied about 90% of the hardware. Small next to Memphis, but it also serves X.",
+   "stats": [
+    {
+     "label": "GPUs",
+     "value": "~12,448 (11,000 H100 + 1,448 A100)"
+    },
+    {
+     "label": "IT power",
+     "value": "17 MW (Epoch AI)"
+    },
+    {
+     "label": "Equipment value",
+     "value": "$700M"
+    }
+   ],
+   "news": [
+    {
+     "date": "2025-01-24",
+     "title": "Elon Musk's xAI is buying equipment and getting a tax break for an X data center in Atlanta",
+     "url": "https://fortune.com/2025/01/24/elon-musk-xai-sharing-x-equipment-gpus-datacenter-georgia-tax-breaks-documents/"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/way/1007825570",
+    "https://epoch.ai/data/ai-data-centers/directory/xai-qts-atlanta",
+    "https://baxtel.com/data-center/xai-atlanta-qts-atlanta-1"
+   ]
+  },
+  {
+   "id": "xai-saudi-humain",
+   "name": "Saudi Arabia 500 MW data center (with HUMAIN)",
+   "company": "xai",
+   "category": "data-center",
+   "status": "planned",
+   "lat": 24.6389,
+   "lon": 46.716,
+   "precision": "city",
+   "city": "Riyadh",
+   "region": "Riyadh Province",
+   "country": "Saudi Arabia",
+   "announced": 2025,
+   "opened": null,
+   "expected": null,
+   "summary": "Framework agreement announced on 19 Nov 2025 with PIF-owned HUMAIN to build and run a 500 MW+ GPU data center in Saudi Arabia and roll out Grok nationwide; it would be xAI's largest site outside the US. No site, construction start or date has been disclosed; point is Riyadh city centre.",
+   "stats": [
+    {
+     "label": "Capacity",
+     "value": "500 MW+ (announced)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2025-11-19",
+     "title": "Elon Musk announces massive xAI data center in Saudi Arabia",
+     "url": "https://www.nbcnews.com/tech/tech-news/elon-musk-announces-massive-xai-data-center-saudi-arabia-x-rcna244804"
+    }
+   ],
+   "sources": [
+    "https://x.ai/news/grok-goes-global-with-ksa",
+    "https://news.bloomberglaw.com/tech-and-telecom-law/musks-xai-to-build-500-megawatt-data-center-in-saudi-arabia"
+   ]
+  },
+  {
+   "id": "xai-starbase-data-center",
+   "name": "Starbase AI data center & gas plant (near Port of Brownsville)",
+   "company": "xai",
+   "category": "data-center",
+   "status": "construction",
+   "lat": 25.9358,
+   "lon": -97.3861,
+   "precision": "approx",
+   "city": "Starbase",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": null,
+   "summary": "SpaceX's proposed $24B AI data center and gas-fired power plant on a 444-acre tract beside the Brownsville landfill and ship channel, annexed by the City of Starbase in September 2026. Reports say more than $250M of Megapacks are installed and Bloom fuel cells are planned; tax abatements were pending in December 2026. Point is the adjacent landfill.",
+   "stats": [
+    {
+     "label": "Investment",
+     "value": "$24B (tax abatement notice)"
+    },
+    {
+     "label": "Site",
+     "value": "444 acres"
+    },
+    {
+     "label": "Temporary turbines (filing)",
+     "value": "35, ~748 MW"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-18",
+     "title": "SpaceX details $24B Texas data center after Brownsville land controversy",
+     "url": "https://www.yahoo.com/news/us/articles/spacex-details-24b-texas-data-130200940.html"
+    },
+    {
+     "date": "2026-11-11",
+     "title": "SpaceX planning $24 billion data center on property disannexed by Brownsville",
+     "url": "https://myrgv.com/publications/the-monitor/2026/11/11/spacex-planning-24-billion-data-center-on-property-disannexed-by-brownsville/"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/way/1560417370",
+    "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/",
+    "https://www.datacenterdynamics.com/en/news/spacexai-considers-large-scale-data-center-in-texas-report/"
+   ]
+  },
+  {
+   "id": "xai-austin-hq",
+   "name": "xAI headquarters (Seaholm, 800 W Cesar Chavez St, Austin)",
+   "company": "xai",
+   "category": "hq",
+   "status": "operational",
+   "lat": 30.2663,
+   "lon": -97.7526,
+   "precision": "exact",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": 2026,
+   "expected": null,
+   "summary": "Listed as xAI's headquarters and principal place of business; xAI took over an office sublease in the Seaholm building in April 2026.",
+   "stats": [],
+   "news": [
+    {
+     "date": "2026-04-16",
+     "title": "Musk's xAI takes over Seaholm office sublease in Austin",
+     "url": "https://therealdeal.com/texas/2026/04/16/musks-xai-takes-over-seaholm-office-sublease-in-austin/"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/node/3857696607",
+    "https://en.wikipedia.org/wiki/XAI_(company)"
+   ]
+  },
+  {
+   "id": "xai-palo-alto-office",
+   "name": "Palo Alto office (1450 Page Mill Rd)",
+   "company": "xai",
+   "category": "office",
+   "status": "operational",
+   "lat": 37.4149,
+   "lon": -122.1491,
+   "precision": "exact",
+   "city": "Palo Alto",
+   "region": "California",
+   "country": "United States",
+   "announced": 2025,
+   "opened": 2025,
+   "expected": null,
+   "summary": "xAI's main engineering office in Stanford Research Park, moved here in October 2025 across the road from Tesla's engineering HQ; a second lease followed in January 2026. X engineers have shared space with xAI in Palo Alto since 2024.",
+   "stats": [],
+   "news": [
+    {
+     "date": "2026-01-05",
+     "title": "Elon Musk grows xAI offices in Palo Alto",
+     "url": "https://therealdeal.com/san-francisco/2026/01/05/elon-musk-grows-xai-offices-in-palo-alto"
+    },
+    {
+     "date": "2025-10-30",
+     "title": "Elon Musk's xAI expands in Palo Alto with big office lease",
+     "url": "https://therealdeal.com/san-francisco/2025/10/30/elon-musks-xai-expands-in-palo-alto-with-big-office-lease"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/way/396664264",
+    "https://en.wikipedia.org/wiki/XAI_(company)"
+   ]
+  },
+  {
+   "id": "xai-bellevue-office",
+   "name": "Bellevue office (Lincoln Square South)",
+   "company": "xai",
+   "category": "office",
+   "status": "operational",
+   "lat": 47.6148,
+   "lon": -122.2008,
+   "precision": "exact",
+   "city": "Bellevue",
+   "region": "Washington",
+   "country": "United States",
+   "announced": 2025,
+   "opened": null,
+   "expected": null,
+   "summary": "Seattle-area engineering office announced in September 2025; xAI leased a ~25,000 sq ft floor in Lincoln Square South (reported February 2026). xAI's careers page lists Seattle among its hiring offices.",
+   "stats": [
+    {
+     "label": "Space",
+     "value": "~25,000 sq ft"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-02",
+     "title": "Elon Musk's xAI lands in Bellevue, joining OpenAI in growing Eastside AI corridor",
+     "url": "https://www.geekwire.com/2026/elon-musks-xai-lands-in-bellevue-joining-openai-in-growing-eastside-ai-corridor/"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/way/1326151868",
+    "https://www.kiro7.com/news/local/elon-musks-ai-company-xai-expands-bellevue-with-new-office-lease/OAIRK5HPRNGBZACEKJDOWQRHKM/",
+    "https://x.ai/careers"
+   ]
+  },
+  {
+   "id": "xai-london-office",
+   "name": "London office (20 Air Street)",
+   "company": "xai",
+   "category": "office",
+   "status": "operational",
+   "lat": 51.5105,
+   "lon": -0.1365,
+   "precision": "exact",
+   "city": "London",
+   "region": "England",
+   "country": "United Kingdom",
+   "announced": 2025,
+   "opened": 2025,
+   "expected": null,
+   "summary": "xAI's first office outside the US, opened in Soho in January 2025.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://www.openstreetmap.org/node/3075916027",
+    "https://en.wikipedia.org/wiki/XAI_(company)"
+   ]
+  },
+  {
+   "id": "xai-san-francisco-office",
+   "name": "Former San Francisco office (Pioneer Building, 3180 18th St)",
+   "company": "xai",
+   "category": "office",
+   "status": "closed",
+   "lat": 37.7623,
+   "lon": -122.4147,
+   "precision": "exact",
+   "city": "San Francisco",
+   "region": "California",
+   "country": "United States",
+   "announced": 2024,
+   "opened": 2024,
+   "expected": null,
+   "summary": "OpenAI's former headquarters, leased by xAI in October 2024 (~37,000 sq ft). AI startup Exa took over the space from xAI in August 2026 (per a brokerage deal record).",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://www.openstreetmap.org/way/242973692",
+    "https://traded.co/deals/california/office/lease/exa-leases-40000-square-feet-at-pioneer-building-in-san-francisco-s-mission-district/",
+    "https://www.aol.com/elon-musks-xai-moved-openais-151337894.html"
+   ]
+  },
+  {
+   "id": "x-bastrop-hq",
+   "name": "X headquarters (Bastrop, Texas)",
+   "company": "x",
+   "category": "hq",
+   "status": "operational",
+   "lat": 30.1545,
+   "lon": -97.4053,
+   "precision": "approx",
+   "city": "Bastrop",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2024,
+   "opened": null,
+   "expected": null,
+   "summary": "X's official headquarters since 2024, in a warehouse on Musk's corporate compound off FM 1209 near The Boring Company and Starlink sites; directory listings give 865 FM 1209, Building 2 (not confirmed by X). X has been part of SpaceX since xAI (which bought X in March 2025) was acquired in February 2026.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://www.openstreetmap.org/way/733278986",
+    "https://www.fox7austin.com/news/elon-musk-x-headquarters-move-bastrop-texas",
+    "https://www.kut.org/austin/2025-02-12/elon-musk-doge-texas-business-x-spacex-boring-snailbrook-grow-expand",
+    "https://www.clay.com/dossier/x-headquarters-office-locations"
+   ]
+  },
+  {
+   "id": "x-san-jose-office",
+   "name": "San Jose office",
+   "company": "x",
+   "category": "office",
+   "status": "operational",
+   "lat": 37.3362,
+   "lon": -121.8906,
+   "precision": "city",
+   "city": "San Jose",
+   "region": "California",
+   "country": "United States",
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "summary": "Existing Bay Area office that took part of X's San Francisco staff in 2024 (about 120 people moved to San Jose or Palo Alto). Street address not published; point is San Jose city centre.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://fortune.com/2024/08/05/x-closing-san-francisco-hq-relocating-staffers-san-jose-palo-alto-shared-space-with-x-ai-linda-yaccarino-leaked-email/",
+    "https://www.openstreetmap.org/relation/112143"
+   ]
+  },
+  {
+   "id": "x-san-francisco-former-hq",
+   "name": "Former Twitter HQ (1355 Market St, San Francisco)",
+   "company": "x",
+   "category": "hq",
+   "status": "closed",
+   "lat": 37.7767,
+   "lon": -122.4166,
+   "precision": "exact",
+   "city": "San Francisco",
+   "region": "California",
+   "country": "United States",
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "summary": "Twitter's long-time headquarters in the Market Square building; X vacated it in 2024 and moved staff to San Jose and Palo Alto.",
+   "stats": [],
+   "news": [
+    {
+     "date": "2024-08-05",
+     "title": "X closing San Francisco HQ, relocating staffers to San Jose and Palo Alto",
+     "url": "https://fortune.com/2024/08/05/x-closing-san-francisco-hq-relocating-staffers-san-jose-palo-alto-shared-space-with-x-ai-linda-yaccarino-leaked-email/"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/way/35111960",
+    "https://www.costar.com/article/226804927/elon-musk-says-no-choice-but-to-close-xs-longtime-san-francisco-headquarters"
+   ]
+  },
+  {
+   "id": "x-hillsboro-data-center",
+   "name": "Hillsboro (Portland) data center",
+   "company": "x",
+   "category": "data-center",
+   "status": "operational",
+   "lat": 45.5684,
+   "lon": -122.9199,
+   "precision": "approx",
+   "city": "Hillsboro",
+   "region": "Oregon",
+   "country": "United States",
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "summary": "One of X's two main US data centers (with Atlanta) after the 2022 consolidation, in a facility next to Digital Realty's PDX11. A fire in the power room on 22 May 2025 caused a multi-day X outage. Point is the adjoining PDX11 building.",
+   "stats": [],
+   "news": [
+    {
+     "date": "2025-05-23",
+     "title": "Fire at Hillsboro data center burns for 5 hours",
+     "url": "https://www.kptv.com/2025/05/23/fire-hillsboro-data-center-burns-5-hours/"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/way/1153935548",
+    "https://storagewiki.epri.com/index.php/Failure_Event_-_US,_OR,_Hillsboro_-_22_May_2025",
+    "https://datacenterdynamics.com/en/news/report-twitter-is-shutting-down-sacramento-data-center-downsizing-atlanta-facility"
+   ]
+  },
+  {
+   "id": "x-sacramento-data-center",
+   "name": "Sacramento data center (shut down)",
+   "company": "x",
+   "category": "data-center",
+   "status": "closed",
+   "lat": 38.5811,
+   "lon": -121.4939,
+   "precision": "city",
+   "city": "Sacramento",
+   "region": "California",
+   "country": "United States",
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "summary": "Twitter's Sacramento data center, knocked out by a heat wave in September 2022 and shut by Musk in December 2022; X claimed about $100M a year in savings and Tesla later leased the building. Point is Sacramento city centre.",
+   "stats": [
+    {
+     "label": "Capacity freed",
+     "value": "48 MW"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://datacenterdynamics.com/en/news/xtwitter-claims-100m-in-annual-savings-after-exiting-sacramento-data-center",
+    "https://siliconangle.com/2022/12/30/twitter-reportedly-closes-sacramento-data-center-part-cost-cutting-initiative/"
+   ]
+  },
+  {
+   "id": "x-dublin-office",
+   "name": "X international office (One Cumberland Place, Dublin)",
+   "company": "x",
+   "category": "office",
+   "status": "operational",
+   "lat": 53.3421,
+   "lon": -6.2481,
+   "precision": "exact",
+   "city": "Dublin",
+   "region": "Leinster",
+   "country": "Ireland",
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "summary": "Registered address of X Internet Unlimited Company, the entity serving EU, EFTA and UK users. Staff fell from 375 (2022) to 187 (2023) and the company booked EUR 13.8M for discontinued office space, so the office footprint here is much reduced.",
+   "stats": [
+    {
+     "label": "Irish staff",
+     "value": "187 (2023 accounts)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-05-19",
+     "title": "Results of Irish arm of Elon Musk's X",
+     "url": "https://www.rte.ie/news/business/2026/0519/1574095-results-of-irish-arm-of-elon-musks-x/"
+    }
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/way/57375226",
+    "https://www.lilachbullock.com/x-headquarters/",
+    "https://www.bisnow.com/dublin/news/commercial-real-estate/after-the-tech-crunch-what-the-digital-giants-really-did-next-in-dublin-124504"
+   ]
+  },
+  {
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "stats": [
+    {
+     "label": "People implanted (company figure)",
+     "value": "30+ (Nov 2026)"
+    },
+    {
+     "label": "Trial participants (official count)",
+     "value": "21 (Jan 2026)"
+    },
+    {
+     "label": "Registered implant studies",
+     "value": "6 in the US, Canada, UK and UAE"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-27",
+     "title": "Neuralink FDA approval: ALS-only pivotal trial leaves enrollment, endpoints, sites undisclosed",
+     "url": "https://www.techtimes.com/articles/331660/20261127/neuralink-fda-approval-als-only-pivotal-trial-leaves-enrollment-endpoints-sites-undisclosed.htm"
+    },
+    {
+     "date": "2026-11-25",
+     "title": "Neuralink gets FDA approval for LINK, its first pivotal trial",
+     "url": "https://www.neurapod.com/blog/neuralink-fda-approval-link-pivotal-trial"
+    },
+    {
+     "date": "2026-01-29",
+     "title": "Elon Musk's Neuralink says it has 21 participants enrolled in trials",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/01/29/elon-musk039s-neuralink-says-it-has-21-participants-enrolled-in-trials"
+    }
+   ],
+   "id": "neuralink-fremont-hq",
+   "name": "Neuralink Headquarters (Fremont)",
+   "company": "neuralink",
+   "category": "hq",
+   "status": "operational",
+   "lat": 37.5474,
+   "lon": -122.0687,
+   "precision": "exact",
+   "city": "Fremont",
+   "region": "California",
+   "country": "United States",
+   "summary": "Neuralink's headquarters and main R&D site, where the N1 brain implant and R1 surgical robot are developed; it also houses the company's AAALAC-accredited animal research facility. It runs the human trials program, which got FDA approval for its first pivotal study (LINK, for people with ALS) on 25 November 2026.",
+   "sources": [
+    "https://www.cbinsights.com/company/neuralink",
+    "https://www.openstreetmap.org/way/682011393",
+    "https://arlo.riseforanimals.org/entity/neuralink-4487",
+    "https://www.neurapod.com/blog/neuralink-fda-approval-link-pivotal-trial"
+   ]
+  },
+  {
+   "announced": 2024,
+   "opened": null,
+   "expected": null,
+   "stats": [
+    {
+     "label": "Building",
+     "value": "112,000 sq ft on 37 acres"
+    },
+    {
+     "label": "Permitted projects since Apr 2024",
+     "value": "~$26.7M across 5 projects"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-01",
+     "title": "Neuralink's Austin factory is now building brain implants at scale",
+     "url": "https://www.basenor.com/blogs/news/neuralinks-austin-factory-is-now-building-brain-implants-at-scale"
+    }
+   ],
+   "id": "neuralink-del-valle-campus",
+   "name": "Neuralink Austin Campus (Del Valle)",
+   "company": "neuralink",
+   "category": "factory",
+   "status": "operational",
+   "lat": 30.2151,
+   "lon": -97.5392,
+   "precision": "approx",
+   "city": "Del Valle",
+   "region": "Texas",
+   "country": "United States",
+   "summary": "A 37-acre campus at 2200 Caldwell Lane, southeast of Austin, with a three-story 112,000 sq ft building that has offices, a machine shop and cleanroom space for making N1 implants. It is also registered with the USDA as a Neuralink animal research site.",
+   "sources": [
+    "https://www.teslarati.com/elon-musk-neuralink-site-14-7-million-texas",
+    "https://www.tdlr.texas.gov/TABS/Projects/TABS2024022676",
+    "https://arlo.riseforanimals.org/entity/neuralink-del-valle-tx-5236",
+    "https://www.openstreetmap.org/node/3893827411",
+    "https://www.basenor.com/blogs/news/neuralinks-austin-factory-is-now-building-brain-implants-at-scale"
+   ]
+  },
+  {
+   "announced": 2026,
+   "opened": null,
+   "expected": "May 2027",
+   "stats": [
+    {
+     "label": "Estimated cost",
+     "value": "$2.7M"
+    },
+    {
+     "label": "Vivarium size (reported)",
+     "value": "7,900 sq ft"
+    }
+   ],
+   "news": [],
+   "id": "neuralink-del-valle-vivarium",
+   "name": "Neuralink Vivarium Research Facility (Del Valle)",
+   "company": "neuralink",
+   "category": "r-and-d",
+   "status": "construction",
+   "lat": 30.2151,
+   "lon": -97.5392,
+   "precision": "approx",
+   "city": "Del Valle",
+   "region": "Texas",
+   "country": "United States",
+   "parent": "neuralink-del-valle-campus",
+   "summary": "A new animal research building (vivarium) at the Del Valle campus, filed with Texas regulators in October 2026. The filing schedules construction from November 2026 to May 2027.",
+   "sources": [
+    "https://www.tdlr.texas.gov/TABS/Projects/TABS2027004654",
+    "https://www.basenor.com/blogs/news/neuralinks-austin-factory-is-now-building-brain-implants-at-scale"
+   ]
+  },
+  {
+   "announced": 2025,
+   "opened": null,
+   "expected": null,
+   "stats": [
+    {
+     "label": "Size",
+     "value": "~144,000 sq ft"
+    }
+   ],
+   "news": [
+    {
+     "date": "2025-10-13",
+     "title": "Elon Musk's Neuralink leases South San Francisco office building",
+     "url": "https://therealdeal.com/san-francisco/2025/10/13/elon-musks-neuralink-leases-san-francisco-office-building"
+    }
+   ],
+   "id": "neuralink-south-san-francisco",
+   "name": "Neuralink South San Francisco Lab (499 Forbes Blvd)",
+   "company": "neuralink",
+   "category": "r-and-d",
+   "status": "operational",
+   "lat": 37.6568,
+   "lon": -122.3938,
+   "precision": "exact",
+   "city": "South San Francisco",
+   "region": "California",
+   "country": "United States",
+   "summary": "A five-story, roughly 144,000 sq ft life-science building that Neuralink leased in full in October 2025, for labs, clean rooms, precision manufacturing and engineering. Neuralink job ads in 2026 list it as an active lab site.",
+   "sources": [
+    "https://therealdeal.com/san-francisco/2025/10/13/elon-musks-neuralink-leases-san-francisco-office-building",
+    "https://www.costar.com/article/1866667945/elon-musks-biotech-expansion-marks-vote-of-confidence-for-san-francisco-life-science-hub",
+    "https://www.openstreetmap.org/way/397156570"
+   ]
+  },
+  {
+   "announced": 2024,
+   "opened": 2024,
+   "expected": null,
+   "stats": [
+    {
+     "label": "PRIME planned enrollment",
+     "value": "15 (US, active, not recruiting)"
+    },
+    {
+     "label": "CONVOY planned enrollment",
+     "value": "3 (by invitation)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2024-05-08",
+     "title": "PRIME Study Progress Update — User Experience",
+     "url": "https://neuralink.com/blog/prime-study-progress-update-user-experience/"
+    }
+   ],
+   "id": "neuralink-clinical-barrow-phoenix",
+   "name": "Barrow Neurological Institute (PRIME / CONVOY trial site)",
+   "company": "neuralink",
+   "category": "clinical",
+   "status": "operational",
+   "lat": 33.4808,
+   "lon": -112.0788,
+   "precision": "exact",
+   "city": "Phoenix",
+   "region": "Arizona",
+   "country": "United States",
+   "summary": "Neuralink's first trial site, where the first human N1 implant (Noland Arbaugh) was done in January 2024. It runs the PRIME study, now closed to new patients, and the CONVOY robotic-arm study.",
+   "sources": [
+    "https://clinicaltrials.gov/study/NCT06429735",
+    "https://clinicaltrials.gov/study/NCT06710626",
+    "https://www.barrowneuro.org/about/news-and-articles/press-releases/prime-study-site-announcement/",
+    "https://www.openstreetmap.org/node/10196951517"
+   ]
+  },
+  {
+   "announced": 2025,
+   "opened": 2025,
+   "expected": null,
+   "stats": [
+    {
+     "label": "PRIME2 planned enrollment",
+     "value": "10 (recruiting, start Nov 2026)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2025-06-27",
+     "title": "Paralyzed veteran surgically implanted with Neuralink device at The Miami Project to Cure Paralysis",
+     "url": "https://news.med.miami.edu/?p=27993"
+    }
+   ],
+   "id": "neuralink-clinical-miami",
+   "name": "University of Miami / Miami Project to Cure Paralysis (PRIME, PRIME2)",
+   "company": "neuralink",
+   "category": "clinical",
+   "status": "operational",
+   "lat": 25.7884,
+   "lon": -80.2163,
+   "precision": "exact",
+   "city": "Miami",
+   "region": "Florida",
+   "country": "United States",
+   "summary": "The second US PRIME site: implants are done at UHealth Tower with the Miami Project to Cure Paralysis, starting in April 2025. It is also the first site for PRIME2, a new feasibility study for spinal cord injury, ALS and stroke that started in November 2026.",
+   "sources": [
+    "https://clinicaltrials.gov/study/NCT06429735",
+    "https://clinicaltrials.gov/study/NCT07929792",
+    "https://news.med.miami.edu/the-miami-project-to-cure-paralysis-selected-as-site-for-neuralink-clinical-trial/",
+    "https://www.openstreetmap.org/way/503565123"
+   ]
+  },
+  {
+   "announced": 2025,
+   "opened": 2025,
+   "expected": null,
+   "stats": [
+    {
+     "label": "VOICE planned enrollment",
+     "value": "6 (recruiting)"
+    }
+   ],
+   "news": [],
+   "id": "neuralink-clinical-utsw-dallas",
+   "name": "UT Southwestern Medical Center (VOICE speech trial)",
+   "company": "neuralink",
+   "category": "clinical",
+   "status": "operational",
+   "lat": 32.8194,
+   "lon": -96.8492,
+   "precision": "approx",
+   "city": "Dallas",
+   "region": "Texas",
+   "country": "United States",
+   "summary": "The only site for VOICE, Neuralink's study of restoring speech in people with ALS, stroke or spinal cord injury. Implants there began in January 2026. The point marks UTSW's Clements University Hospital on the medical centre campus.",
+   "sources": [
+    "https://clinicaltrials.gov/study/NCT07224256",
+    "https://www.neurapod.com/how-many-people-have-neuralink",
+    "https://www.openstreetmap.org/relation/16736110"
+   ]
+  },
+  {
+   "announced": 2026,
+   "opened": 2026,
+   "expected": null,
+   "stats": [
+    {
+     "label": "Planned enrollment",
+     "value": "60 (recruiting)"
+    }
+   ],
+   "news": [],
+   "id": "neuralink-clinical-shirley-ryan-chicago",
+   "name": "Shirley Ryan AbilityLab (assessment study)",
+   "company": "neuralink",
+   "category": "clinical",
+   "status": "operational",
+   "lat": 41.8939,
+   "lon": -87.6184,
+   "precision": "exact",
+   "city": "Chicago",
+   "region": "Illinois",
+   "country": "United States",
+   "summary": "A Neuralink-sponsored study, with no implants, that develops ways to measure outcomes for assistive technology and brain-computer interfaces. Recruiting started in January 2026.",
+   "sources": [
+    "https://clinicaltrials.gov/study/NCT07407725",
+    "https://www.openstreetmap.org/way/312634710"
+   ]
+  },
+  {
+   "announced": 2024,
+   "opened": 2025,
+   "expected": null,
+   "stats": [
+    {
+     "label": "CAN-PRIME planned enrollment",
+     "value": "6 (recruiting)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2025-09-04",
+     "title": "UHN performs first Neuralink implant surgeries outside the US",
+     "url": "https://uhn.ca/corporate/News/PressReleases/Pages/uhn-performs-first-neuralink-implant-surgeries-outside-the-us.aspx"
+    }
+   ],
+   "id": "neuralink-clinical-toronto-western",
+   "name": "Toronto Western Hospital, UHN (CAN-PRIME)",
+   "company": "neuralink",
+   "category": "clinical",
+   "status": "operational",
+   "lat": 43.6536,
+   "lon": -79.4055,
+   "precision": "exact",
+   "city": "Toronto",
+   "region": "Ontario",
+   "country": "Canada",
+   "summary": "The only Canadian site for the CAN-PRIME study, and the first place outside the US to do Neuralink implants (27 August and 3 September 2025). Another patient was implanted in May 2026.",
+   "sources": [
+    "https://clinicaltrials.gov/study/NCT06700304",
+    "https://uhn.ca/corporate/News/PressReleases/Pages/uhn-performs-first-neuralink-implant-surgeries-outside-the-us.aspx",
+    "https://www.openstreetmap.org/way/43805626"
+   ]
+  },
+  {
+   "announced": 2025,
+   "opened": 2025,
+   "expected": null,
+   "stats": [
+    {
+     "label": "Patients implanted",
+     "value": "7 (Oct–Dec 2025)"
+    },
+    {
+     "label": "GB-PRIME planned enrollment",
+     "value": "7"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-01-29",
+     "title": "Seven patients now participating in Neuralink trial",
+     "url": "https://www.uclhospitals.brc.nihr.ac.uk/news/seven-patients-now-participating-neuralink-trial"
+    }
+   ],
+   "id": "neuralink-clinical-uclh-london",
+   "name": "National Hospital for Neurology and Neurosurgery, UCLH (GB-PRIME)",
+   "company": "neuralink",
+   "category": "clinical",
+   "status": "operational",
+   "lat": 51.5222,
+   "lon": -0.1219,
+   "precision": "exact",
+   "city": "London",
+   "region": "England",
+   "country": "United Kingdom",
+   "summary": "The main UK site for GB-PRIME. Seven patients had Neuralink implants at UCLH's Queen Square neurosurgery hospital between October and December 2025.",
+   "sources": [
+    "https://clinicaltrials.gov/study/NCT07127172",
+    "https://www.uclhospitals.brc.nihr.ac.uk/news/seven-patients-now-participating-neuralink-trial",
+    "https://www.openstreetmap.org/relation/21745109"
+   ]
+  },
+  {
+   "announced": 2025,
+   "opened": 2025,
+   "expected": null,
+   "stats": [],
+   "news": [],
+   "id": "neuralink-clinical-newcastle",
+   "name": "Newcastle upon Tyne Hospitals NHS Trust (GB-PRIME)",
+   "company": "neuralink",
+   "category": "clinical",
+   "status": "operational",
+   "lat": 54.9733,
+   "lon": -1.614,
+   "precision": "city",
+   "city": "Newcastle upon Tyne",
+   "region": "England",
+   "country": "United Kingdom",
+   "summary": "The second UK site listed for GB-PRIME, shown as recruiting. No implants there have been reported publicly. Location is the city centre because the registry names only the NHS trust.",
+   "sources": [
+    "https://clinicaltrials.gov/study/NCT07127172"
+   ]
+  },
+  {
+   "announced": 2025,
+   "opened": 2025,
+   "expected": null,
+   "stats": [
+    {
+     "label": "UAE-PRIME planned enrollment",
+     "value": "10 (recruiting)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2025-05-15",
+     "title": "Elon Musk's Neuralink to test brain chip in UAE",
+     "url": "https://www.thenationalnews.com/news/uae/2025/05/15/elon-musks-neuralink-to-test-brain-chip-in-uae"
+    }
+   ],
+   "id": "neuralink-clinical-cleveland-clinic-abu-dhabi",
+   "name": "Cleveland Clinic Abu Dhabi (UAE-PRIME)",
+   "company": "neuralink",
+   "category": "clinical",
+   "status": "operational",
+   "lat": 24.4971,
+   "lon": 54.3879,
+   "precision": "exact",
+   "city": "Abu Dhabi",
+   "region": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "summary": "Neuralink's first Middle East trial site, launched in May 2025 with the Abu Dhabi Department of Health for people with motor and speech impairment. The registry lists it as recruiting, but no implant there had been confirmed publicly as of late 2026.",
+   "sources": [
+    "https://clinicaltrials.gov/study/NCT06992596",
+    "https://www.thenationalnews.com/news/uae/2025/05/15/elon-musks-neuralink-to-test-brain-chip-in-uae",
+    "https://www.openstreetmap.org/way/219107792"
+   ]
+  },
+  {
+   "id": "boring-vegas-loop",
+   "name": "Vegas Loop (network)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "operational",
+   "lat": 36.131343,
+   "lon": -115.152974,
+   "precision": "exact",
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": 2019,
+   "opened": 2021,
+   "expected": null,
+   "summary": "The Boring Company's only public transit system: human-driven Teslas in single-lane tunnels linking the convention center, Strip resorts and the airport. Clark County and the City of Las Vegas have approved a 68-mile, 123-station network; the company says it has carried more than 4 million passengers. Network path shows the trunk Resorts World - Riviera - LVCC West/Central/South; branches are separate segment sites.",
+   "stats": [
+    {
+     "label": "Active stations (company)",
+     "value": "14"
+    },
+    {
+     "label": "Approved network",
+     "value": "68 mi, 123 stations"
+    },
+    {
+     "label": "Passengers carried",
+     "value": "4M+ (company, 2026)"
+    },
+    {
+     "label": "Capacity",
+     "value": "6,600 passengers/hr (company)"
+    },
+    {
+     "label": "Year-end 2026 target",
+     "value": "28 stations, 15 tunnels (company)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-19",
+     "title": "Vegas Loop Paradise line, 2 new station openings stall during occupancy certificate process",
+     "url": "https://www.reviewjournal.com/local/traffic/boring-co-s-vegas-loop-paradise-line-hits-snag-ahead-of-las-vegas-grand-prix-3916451/"
+    },
+    {
+     "date": "2026-09-14",
+     "title": "Boring Company expansion pushes Vegas Loop toward Paradise Road",
+     "url": "https://www.fox5vegas.com/2026/09/15/boring-company-expansion-pushes-vegas-loop-toward-paradise-road/"
+    },
+    {
+     "date": "2026-07-28",
+     "title": "Vegas Loop to triple ridership as airport connector tunnels near completion",
+     "url": "https://teslanorth.com/2026/07/28/vegas-loop-to-triple-ridership-as-airport-connector-tunnels-near-completion/"
+    }
+   ],
+   "sources": [
+    "https://boringcompany.com/projects/las-vegas-loop",
+    "https://en.wikipedia.org/wiki/Vegas_Loop",
+    "https://www.openstreetmap.org/relation/19430636"
+   ],
+   "path": [
+    [
+     -115.165825,
+     36.133564
+    ],
+    [
+     -115.166635,
+     36.133325
+    ],
+    [
+     -115.166689,
+     36.133312
+    ],
+    [
+     -115.166701,
+     36.133299
+    ],
+    [
+     -115.166703,
+     36.13328
+    ],
+    [
+     -115.166658,
+     36.133168
+    ],
+    [
+     -115.166574,
+     36.133016
+    ],
+    [
+     -115.166363,
+     36.13283
+    ],
+    [
+     -115.166057,
+     36.132732
+    ],
+    [
+     -115.165622,
+     36.132648
+    ],
+    [
+     -115.165306,
+     36.132628
+    ],
+    [
+     -115.165051,
+     36.13265
+    ],
+    [
+     -115.164823,
+     36.13271
+    ],
+    [
+     -115.164606,
+     36.132808
+    ],
+    [
+     -115.164415,
+     36.132929
+    ],
+    [
+     -115.164267,
+     36.133119
+    ],
+    [
+     -115.163204,
+     36.134778
+    ],
+    [
+     -115.162565,
+     36.13571
+    ],
+    [
+     -115.162298,
+     36.135904
+    ],
+    [
+     -115.161949,
+     36.136021
+    ],
+    [
+     -115.161574,
+     36.136076
+    ],
+    [
+     -115.160997,
+     36.136093
+    ],
+    [
+     -115.160334,
+     36.136093
+    ],
+    [
+     -115.160119,
+     36.136072
+    ],
+    [
+     -115.159943,
+     36.136024
+    ],
+    [
+     -115.159796,
+     36.135979
+    ],
+    [
+     -115.159757,
+     36.135958
+    ],
+    [
+     -115.159648,
+     36.135885
+    ],
+    [
+     -115.159994,
+     36.133206
+    ],
+    [
+     -115.159711,
+     36.132617
+    ],
+    [
+     -115.159651,
+     36.132589
+    ],
+    [
+     -115.159532,
+     36.132538
+    ],
+    [
+     -115.159312,
+     36.132459
+    ],
+    [
+     -115.159169,
+     36.132419
+    ],
+    [
+     -115.159012,
+     36.132386
+    ],
+    [
+     -115.158864,
+     36.132366
+    ],
+    [
+     -115.1587,
+     36.13235
+    ],
+    [
+     -115.158339,
+     36.132337
+    ],
+    [
+     -115.156049,
+     36.132336
+    ],
+    [
+     -115.155448,
+     36.132329
+    ],
+    [
+     -115.155145,
+     36.132311
+    ],
+    [
+     -115.15495,
+     36.132285
+    ],
+    [
+     -115.154772,
+     36.132251
+    ],
+    [
+     -115.154604,
+     36.132209
+    ],
+    [
+     -115.154427,
+     36.132155
+    ],
+    [
+     -115.15413,
+     36.132038
+    ],
+    [
+     -115.153918,
+     36.131929
+    ],
+    [
+     -115.153725,
+     36.131811
+    ],
+    [
+     -115.153551,
+     36.131709
+    ],
+    [
+     -115.153418,
+     36.131625
+    ],
+    [
+     -115.153315,
+     36.131573
+    ],
+    [
+     -115.153201,
+     36.131526
+    ],
+    [
+     -115.153133,
+     36.131499
+    ],
+    [
+     -115.153114,
+     36.131496
+    ],
+    [
+     -115.153077,
+     36.131491
+    ],
+    [
+     -115.153057,
+     36.131487
+    ],
+    [
+     -115.152682,
+     36.131337
+    ],
+    [
+     -115.15267,
+     36.131331
+    ],
+    [
+     -115.152651,
+     36.13131
+    ],
+    [
+     -115.15264,
+     36.131302
+    ],
+    [
+     -115.152567,
+     36.131274
+    ],
+    [
+     -115.152667,
+     36.131111
+    ],
+    [
+     -115.152556,
+     36.131067
+    ],
+    [
+     -115.15243,
+     36.131034
+    ],
+    [
+     -115.152238,
+     36.13099
+    ],
+    [
+     -115.15204,
+     36.130955
+    ],
+    [
+     -115.1518,
+     36.130929
+    ],
+    [
+     -115.151593,
+     36.13092
+    ],
+    [
+     -115.151267,
+     36.130923
+    ],
+    [
+     -115.150882,
+     36.130941
+    ],
+    [
+     -115.150066,
+     36.130977
+    ],
+    [
+     -115.148993,
+     36.131016
+    ],
+    [
+     -115.148388,
+     36.131006
+    ],
+    [
+     -115.14787,
+     36.130951
+    ],
+    [
+     -115.147537,
+     36.130847
+    ],
+    [
+     -115.147205,
+     36.130682
+    ],
+    [
+     -115.146935,
+     36.130483
+    ],
+    [
+     -115.146722,
+     36.130261
+    ],
+    [
+     -115.146538,
+     36.129971
+    ],
+    [
+     -115.146435,
+     36.12961
+    ],
+    [
+     -115.146399,
+     36.129289
+    ],
+    [
+     -115.146398,
+     36.129118
+    ],
+    [
+     -115.146397,
+     36.129032
+    ],
+    [
+     -115.146394,
+     36.128941
+    ],
+    [
+     -115.146388,
+     36.1289
+    ],
+    [
+     -115.146379,
+     36.128853
+    ],
+    [
+     -115.146334,
+     36.128692
+    ],
+    [
+     -115.146322,
+     36.128648
+    ],
+    [
+     -115.146559,
+     36.12839
+    ]
+   ]
+  },
+  {
+   "id": "boring-vegas-loop-lvcc",
+   "name": "Vegas Loop — LVCC Loop (South, Central, West, Central Plaza)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "operational",
+   "lat": 36.131343,
+   "lon": -115.152974,
+   "precision": "exact",
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": 2019,
+   "opened": 2021,
+   "expected": null,
+   "summary": "The original 1.7-mile Las Vegas Convention Center Loop, opened June 2021 with South, Central (underground) and West stations; an at-grade Central Plaza station followed in April 2025. Path follows the OSM-mapped tunnel alignment.",
+   "stats": [
+    {
+     "label": "Length",
+     "value": "1.7 mi"
+    },
+    {
+     "label": "Stations",
+     "value": "4 (LVCC South, Central Underground, West, Central Plaza)"
+    },
+    {
+     "label": "Opened",
+     "value": "June 1, 2021"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vegas_Loop",
+    "https://www.openstreetmap.org/way/948544719",
+    "https://www.openstreetmap.org/way/948566157",
+    "https://www.openstreetmap.org/node/7041812971"
+   ],
+   "path": [
+    [
+     -115.146559,
+     36.12839
+    ],
+    [
+     -115.146322,
+     36.128648
+    ],
+    [
+     -115.146334,
+     36.128692
+    ],
+    [
+     -115.146379,
+     36.128853
+    ],
+    [
+     -115.146388,
+     36.1289
+    ],
+    [
+     -115.146394,
+     36.128941
+    ],
+    [
+     -115.146397,
+     36.129032
+    ],
+    [
+     -115.146398,
+     36.129118
+    ],
+    [
+     -115.146399,
+     36.129289
+    ],
+    [
+     -115.146435,
+     36.12961
+    ],
+    [
+     -115.146538,
+     36.129971
+    ],
+    [
+     -115.146722,
+     36.130261
+    ],
+    [
+     -115.146935,
+     36.130483
+    ],
+    [
+     -115.147205,
+     36.130682
+    ],
+    [
+     -115.147537,
+     36.130847
+    ],
+    [
+     -115.14787,
+     36.130951
+    ],
+    [
+     -115.148388,
+     36.131006
+    ],
+    [
+     -115.148993,
+     36.131016
+    ],
+    [
+     -115.150066,
+     36.130977
+    ],
+    [
+     -115.150882,
+     36.130941
+    ],
+    [
+     -115.151267,
+     36.130923
+    ],
+    [
+     -115.151593,
+     36.13092
+    ],
+    [
+     -115.1518,
+     36.130929
+    ],
+    [
+     -115.15204,
+     36.130955
+    ],
+    [
+     -115.152238,
+     36.13099
+    ],
+    [
+     -115.15243,
+     36.131034
+    ],
+    [
+     -115.152556,
+     36.131067
+    ],
+    [
+     -115.152667,
+     36.131111
+    ],
+    [
+     -115.152567,
+     36.131274
+    ],
+    [
+     -115.15264,
+     36.131302
+    ],
+    [
+     -115.152651,
+     36.13131
+    ],
+    [
+     -115.15267,
+     36.131331
+    ],
+    [
+     -115.152682,
+     36.131337
+    ],
+    [
+     -115.153057,
+     36.131487
+    ],
+    [
+     -115.153077,
+     36.131491
+    ],
+    [
+     -115.153114,
+     36.131496
+    ],
+    [
+     -115.153133,
+     36.131499
+    ],
+    [
+     -115.153201,
+     36.131526
+    ],
+    [
+     -115.153315,
+     36.131573
+    ],
+    [
+     -115.153418,
+     36.131625
+    ],
+    [
+     -115.153551,
+     36.131709
+    ],
+    [
+     -115.153725,
+     36.131811
+    ],
+    [
+     -115.153918,
+     36.131929
+    ],
+    [
+     -115.15413,
+     36.132038
+    ],
+    [
+     -115.154427,
+     36.132155
+    ],
+    [
+     -115.154604,
+     36.132209
+    ],
+    [
+     -115.154772,
+     36.132251
+    ],
+    [
+     -115.15495,
+     36.132285
+    ],
+    [
+     -115.155145,
+     36.132311
+    ],
+    [
+     -115.155448,
+     36.132329
+    ],
+    [
+     -115.156049,
+     36.132336
+    ],
+    [
+     -115.158339,
+     36.132337
+    ],
+    [
+     -115.1587,
+     36.13235
+    ],
+    [
+     -115.158864,
+     36.132366
+    ],
+    [
+     -115.159012,
+     36.132386
+    ],
+    [
+     -115.159169,
+     36.132419
+    ],
+    [
+     -115.159312,
+     36.132459
+    ],
+    [
+     -115.159532,
+     36.132538
+    ],
+    [
+     -115.159651,
+     36.132589
+    ],
+    [
+     -115.159711,
+     36.132617
+    ],
+    [
+     -115.159994,
+     36.133206
+    ]
+   ],
+   "parent": "boring-vegas-loop"
+  },
+  {
+   "id": "boring-vegas-loop-resorts-world",
+   "name": "Vegas Loop — Resorts World connector & Riviera station",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "operational",
+   "lat": 36.133564,
+   "lon": -115.165825,
+   "precision": "exact",
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": null,
+   "opened": 2022,
+   "expected": null,
+   "summary": "Tunnel from the LVCC Riviera (West Hall) station west under Las Vegas Boulevard to the Resorts World station, both opened July 2022; the first Loop link to a Strip resort.",
+   "stats": [
+    {
+     "label": "Opened",
+     "value": "July 11, 2022"
+    },
+    {
+     "label": "Stations",
+     "value": "LVCC Riviera, Resorts World"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vegas_Loop",
+    "https://www.openstreetmap.org/way/1423990616",
+    "https://www.openstreetmap.org/node/13056321359"
+   ],
+   "path": [
+    [
+     -115.159648,
+     36.135885
+    ],
+    [
+     -115.159757,
+     36.135958
+    ],
+    [
+     -115.159796,
+     36.135979
+    ],
+    [
+     -115.159943,
+     36.136024
+    ],
+    [
+     -115.160119,
+     36.136072
+    ],
+    [
+     -115.160334,
+     36.136093
+    ],
+    [
+     -115.160997,
+     36.136093
+    ],
+    [
+     -115.161574,
+     36.136076
+    ],
+    [
+     -115.161949,
+     36.136021
+    ],
+    [
+     -115.162298,
+     36.135904
+    ],
+    [
+     -115.162565,
+     36.13571
+    ],
+    [
+     -115.163204,
+     36.134778
+    ],
+    [
+     -115.164267,
+     36.133119
+    ],
+    [
+     -115.164415,
+     36.132929
+    ],
+    [
+     -115.164606,
+     36.132808
+    ],
+    [
+     -115.164823,
+     36.13271
+    ],
+    [
+     -115.165051,
+     36.13265
+    ],
+    [
+     -115.165306,
+     36.132628
+    ],
+    [
+     -115.165622,
+     36.132648
+    ],
+    [
+     -115.166057,
+     36.132732
+    ],
+    [
+     -115.166363,
+     36.13283
+    ],
+    [
+     -115.166574,
+     36.133016
+    ],
+    [
+     -115.166658,
+     36.133168
+    ],
+    [
+     -115.166703,
+     36.13328
+    ],
+    [
+     -115.166701,
+     36.133299
+    ],
+    [
+     -115.166689,
+     36.133312
+    ],
+    [
+     -115.166635,
+     36.133325
+    ],
+    [
+     -115.165825,
+     36.133564
+    ]
+   ],
+   "parent": "boring-vegas-loop"
+  },
+  {
+   "id": "boring-vegas-loop-westgate",
+   "name": "Vegas Loop — Westgate connector",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "operational",
+   "lat": 36.135858,
+   "lon": -115.152686,
+   "precision": "exact",
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": null,
+   "opened": 2025,
+   "expected": null,
+   "summary": "Twin tunnels from the Riviera junction east to the Westgate Las Vegas Resort station, opened January 2025.",
+   "stats": [
+    {
+     "label": "Opened",
+     "value": "January 22, 2025"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vegas_Loop",
+    "https://www.openstreetmap.org/way/1423991983",
+    "https://www.openstreetmap.org/node/13056321361"
+   ],
+   "path": [
+    [
+     -115.159744,
+     36.135455
+    ],
+    [
+     -115.159601,
+     36.13549
+    ],
+    [
+     -115.15953,
+     36.13552
+    ],
+    [
+     -115.159474,
+     36.135568
+    ],
+    [
+     -115.159355,
+     36.135726
+    ],
+    [
+     -115.159231,
+     36.135849
+    ],
+    [
+     -115.159074,
+     36.135933
+    ],
+    [
+     -115.158901,
+     36.135996
+    ],
+    [
+     -115.158618,
+     36.136044
+    ],
+    [
+     -115.157563,
+     36.136131
+    ],
+    [
+     -115.155758,
+     36.136084
+    ],
+    [
+     -115.154947,
+     36.136056
+    ],
+    [
+     -115.154597,
+     36.136001
+    ],
+    [
+     -115.154279,
+     36.135922
+    ],
+    [
+     -115.153952,
+     36.135811
+    ],
+    [
+     -115.153214,
+     36.135582
+    ],
+    [
+     -115.152686,
+     36.135858
+    ]
+   ],
+   "parent": "boring-vegas-loop"
+  },
+  {
+   "id": "boring-vegas-loop-encore",
+   "name": "Vegas Loop — Encore connector",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "operational",
+   "lat": 36.129218,
+   "lon": -115.163208,
+   "precision": "exact",
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": null,
+   "opened": 2025,
+   "expected": null,
+   "summary": "Tunnel from LVCC Central Plaza west to the Encore station at Wynn's Encore resort, opened April 2025.",
+   "stats": [
+    {
+     "label": "Opened",
+     "value": "April 8, 2025"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vegas_Loop",
+    "https://www.openstreetmap.org/way/1423951449",
+    "https://www.openstreetmap.org/node/13077889802"
+   ],
+   "path": [
+    [
+     -115.163208,
+     36.129218
+    ],
+    [
+     -115.160338,
+     36.129298
+    ],
+    [
+     -115.159762,
+     36.129241
+    ],
+    [
+     -115.157651,
+     36.12924
+    ],
+    [
+     -115.156146,
+     36.129231
+    ],
+    [
+     -115.155766,
+     36.129278
+    ],
+    [
+     -115.155312,
+     36.129407
+    ],
+    [
+     -115.154216,
+     36.129898
+    ],
+    [
+     -115.153936,
+     36.130045
+    ],
+    [
+     -115.153696,
+     36.130232
+    ],
+    [
+     -115.153497,
+     36.130439
+    ],
+    [
+     -115.153368,
+     36.130635
+    ],
+    [
+     -115.153227,
+     36.130861
+    ],
+    [
+     -115.153334,
+     36.130831
+    ]
+   ],
+   "parent": "boring-vegas-loop"
+  },
+  {
+   "id": "boring-vegas-loop-north-strip",
+   "name": "Vegas Loop — North Strip (Fontainebleau, Sahara)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "operational",
+   "lat": 36.141944,
+   "lon": -115.155278,
+   "precision": "exact",
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": null,
+   "opened": 2026,
+   "expected": null,
+   "summary": "2026 extension up the North Strip: Fontainebleau station (below grade, opened late January 2026) and Sahara station (opened August 2026). The company also lists Turnberry Towers as active. Path is station-to-station; the tunnel alignment is not mapped.",
+   "stats": [
+    {
+     "label": "Fontainebleau opened",
+     "value": "January 2026"
+    },
+    {
+     "label": "Sahara opened",
+     "value": "August 2026"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-08-07",
+     "title": "Boring Company opens new Vegas Loop station at Sahara",
+     "url": "https://www.allthings-elon.com/articles/boring-company-sahara-vegas-loop-station-2026-08-07"
+    },
+    {
+     "date": "2026-01-27",
+     "title": "Vegas Loop adds stop at Las Vegas Strip casino, hotel with free access to rideshare services",
+     "url": "https://www.fox5vegas.com/2026/01/27/vegas-loop-adds-stop-las-vegas-strip-casino-hotel-with-free-access-rideshare-services/"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vegas_Loop",
+    "https://boringcompany.com/projects/las-vegas-loop",
+    "https://www.openstreetmap.org/node/14305097760",
+    "https://www.openstreetmap.org/node/14305097761",
+    "https://www.travelweekly.com/North-America-Travel/Fontainebleau-becomes-Vegas-Loops-latest-stop"
+   ],
+   "path": [
+    [
+     -115.159648,
+     36.135885
+    ],
+    [
+     -115.157739,
+     36.136629
+    ],
+    [
+     -115.155278,
+     36.141944
+    ]
+   ],
+   "parent": "boring-vegas-loop"
+  },
+  {
+   "id": "boring-vegas-loop-airport-service",
+   "name": "Vegas Loop — Harry Reid Airport T1/T3 service",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "operational",
+   "lat": 36.085477,
+   "lon": -115.149824,
+   "precision": "exact",
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": null,
+   "opened": 2025,
+   "expected": null,
+   "summary": "Limited Loop rides to Harry Reid International Airport Terminals 1 and 3, combining tunnel and surface streets with curbside pick-up and drop-off; there is no in-airport tunnel station yet. Wikipedia dates the start to December 30, 2025; local guides say January 2026.",
+   "stats": [
+    {
+     "label": "Stops",
+     "value": "Airport T1, Airport T3"
+    },
+    {
+     "label": "Fare",
+     "value": "~$12-14 one way (guide)"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vegas_Loop",
+    "https://boringcompany.com/projects/las-vegas-loop",
+    "https://interestingengineering.com/transportation/boring-company-airport-vegas-loop",
+    "https://www.vegas4locals.com/resources/las-vegas-loop/",
+    "https://www.openstreetmap.org/node/14305154724",
+    "https://www.openstreetmap.org/node/14305154723"
+   ],
+   "parent": "boring-vegas-loop"
+  },
+  {
+   "id": "boring-vegas-loop-paradise",
+   "name": "Vegas Loop — Paradise Road line & airport connector tunnels",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "construction",
+   "lat": 36.1096227,
+   "lon": -115.1535362,
+   "precision": "approx",
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": null,
+   "opened": null,
+   "expected": "Late 2026 (awaiting certificate of occupancy)",
+   "summary": "Tunnels south along Paradise Road with stations at Hughes Center, Virgin Hotels and 4744 Paradise (across from UNLV's Thomas & Mack Center), part of the planned full tunnel link to the airport. The line missed its target of opening for the November 2026 Grand Prix while its temporary certificate of occupancy was pending. Path is station-to-station only.",
+   "stats": [
+    {
+     "label": "New stations",
+     "value": "Hughes Center, Virgin Hotels, 4744 Paradise (UNLV)"
+    },
+    {
+     "label": "Airport connector",
+     "value": "2 tunnels, opening 'in a few months' (TBC, Jul 2026)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-19",
+     "title": "Vegas Loop Paradise line, 2 new station openings stall during occupancy certificate process",
+     "url": "https://www.reviewjournal.com/local/traffic/boring-co-s-vegas-loop-paradise-line-hits-snag-ahead-of-las-vegas-grand-prix-3916451/"
+    },
+    {
+     "date": "2026-11-11",
+     "title": "Loop station near UNLV expected to open by start of F1 race week",
+     "url": "https://www.fox5vegas.com/2026/11/11/loop-station-near-unlv-expected-open-by-start-f1-race-week/"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "Boring Company expands Vegas Loop near UNLV",
+     "url": "https://www.fox5vegas.com/2026/10/21/will-new-vegas-loop-stop-near-unlv-open-ahead-f1/"
+    }
+   ],
+   "sources": [
+    "https://boringcompany.com/projects/las-vegas-loop",
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://vegasdailydrop.com/vegas-loop/",
+    "https://www.openstreetmap.org/way/133757429",
+    "https://www.openstreetmap.org/way/601668291",
+    "https://www.openstreetmap.org/way/27525289"
+   ],
+   "path": [
+    [
+     -115.1572694,
+     36.1193605
+    ],
+    [
+     -115.1535362,
+     36.1096227
+    ],
+    [
+     -115.1504737,
+     36.1032833
+    ]
+   ],
+   "parent": "boring-vegas-loop"
+  },
+  {
+   "id": "boring-vegas-loop-downtown",
+   "name": "Vegas Loop — Downtown connector (The Strat to LVCC)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "planned",
+   "lat": 36.1476992,
+   "lon": -115.1561024,
+   "precision": "approx",
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": null,
+   "summary": "The City of Las Vegas issued a permit on January 27, 2026 for two connector tunnels from The Strat toward the convention center, the first step toward extending the Loop into downtown Las Vegas.",
+   "stats": [
+    {
+     "label": "Permit",
+     "value": "January 27, 2026"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://www.lasvegasnevada.gov/News/Blog/Detail/new-step-taken-to-add-transportation-options-between-downtown-and-the-Strip",
+    "https://www.casino.org/news/downtown-vegas-loop-approved-fontainebleau-station-goes-live/",
+    "https://en.wikipedia.org/wiki/Vegas_Loop",
+    "https://www.openstreetmap.org/way/135456188"
+   ],
+   "parent": "boring-vegas-loop"
+  },
+  {
+   "id": "boring-bastrop-hq",
+   "name": "The Boring Company HQ & TBM factory (Bastrop)",
+   "company": "boring",
+   "category": "hq",
+   "status": "operational",
+   "lat": 30.152998,
+   "lon": -97.403497,
+   "precision": "approx",
+   "city": "Bastrop",
+   "region": "Texas",
+   "country": "United States",
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "summary": "Headquarters, engineering, Prufrock tunnel-boring-machine production and R&D test tunnels in the Snailbrook area east of Austin. Since September 2025 it also houses the Global Operations Control Center that remotely runs TBMs in Las Vegas, Nashville and Dubai.",
+   "stats": [
+    {
+     "label": "Global Operations Control Center",
+     "value": "online September 2025"
+    },
+    {
+     "label": "Company valuation",
+     "value": "$23B (Series D, Sept 2026)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-09-10",
+     "title": "Musk's Boring Co. raises funds at valuation of $23 billion",
+     "url": "https://news.bgov.com/private-equity/musks-boring-co-raises-capital-valuing-firm-at-23-billion-1"
+    },
+    {
+     "date": "2025-09-28",
+     "title": "Boring Company launches Global Operations Control Center in Bastrop, Texas",
+     "url": "https://teslanorth.com/2025/09/28/boring-company-launches-global-operations-control-center-in-bastrop-texas"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://www.openstreetmap.org/way/1120074893",
+    "https://teslanorth.com/2025/09/28/boring-company-launches-global-operations-control-center-in-bastrop-texas"
+   ]
+  },
+  {
+   "id": "boring-hawthorne-test-tunnel",
+   "name": "Hawthorne Test Tunnel (Loop Test Track)",
+   "company": "boring",
+   "category": "test-site",
+   "status": "operational",
+   "lat": 33.9222503,
+   "lon": -118.3351898,
+   "precision": "approx",
+   "city": "Hawthorne",
+   "region": "California",
+   "country": "United States",
+   "announced": 2016,
+   "opened": 2018,
+   "expected": null,
+   "summary": "The company's first tunnel, 1.14 miles under 120th Street from SpaceX's Hawthorne headquarters, unveiled December 2018. The company still lists it as an R&D track used for Loop testing; the above-ground entrance tube on Jack Northrop Ave was removed in 2022.",
+   "stats": [
+    {
+     "label": "Length",
+     "value": "1.14 mi (1.83 km)"
+    },
+    {
+     "label": "Cost",
+     "value": "< $10M (company)"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://boringcompany.com/projects/r-d-tunnels",
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://www.openstreetmap.org/way/633116268"
+   ],
+   "path": [
+    [
+     -118.32602,
+     33.92192
+    ],
+    [
+     -118.32811,
+     33.92082
+    ],
+    [
+     -118.32877,
+     33.92105
+    ],
+    [
+     -118.32926,
+     33.9215
+    ],
+    [
+     -118.32951,
+     33.92212
+    ],
+    [
+     -118.32947,
+     33.92255
+    ],
+    [
+     -118.34063,
+     33.92368
+    ],
+    [
+     -118.3433,
+     33.92367
+    ],
+    [
+     -118.34385,
+     33.92359
+    ],
+    [
+     -118.34436,
+     33.92343
+    ]
+   ]
+  },
+  {
+   "id": "boring-giga-texas-cybertunnel",
+   "name": "Cybertunnel at Tesla Giga Texas",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "operational",
+   "lat": 30.21579,
+   "lon": -97.62197,
+   "precision": "approx",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": null,
+   "opened": 2024,
+   "expected": null,
+   "summary": "Short industrial tunnel under State Highway 130 at Tesla's Giga Texas, dug by Prufrock-3 (breakthrough June 2024) to move vehicles between the factory and a logistics lot; the company lists it as complete and operational.",
+   "stats": [
+    {
+     "label": "TBM",
+     "value": "Prufrock-3"
+    },
+    {
+     "label": "Breakthrough",
+     "value": "June 2024"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://boringcompany.com/projects/cybertunnel",
+    "https://driveteslacanada.ca/news/the-boring-company-completes-cybertunnel-at-giga-texas/",
+    "https://www.openstreetmap.org/way/1286460117"
+   ],
+   "path": [
+    [
+     -97.61982,
+     30.21573
+    ],
+    [
+     -97.62412,
+     30.21585
+    ]
+   ]
+  },
+  {
+   "id": "boring-music-city-loop",
+   "name": "Music City Loop (Nashville)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "construction",
+   "lat": 36.156843,
+   "lon": -86.7784512,
+   "precision": "approx",
+   "city": "Nashville",
+   "region": "Tennessee",
+   "country": "United States",
+   "announced": 2025,
+   "opened": null,
+   "expected": "2027",
+   "summary": "Privately funded Loop from downtown Nashville to Nashville International Airport under state highway right-of-way; tunneling began in 2026 after the TDOT permit of February 25, 2026. Point marks the Music City Center downtown station; first segments are now expected in 2027 after a Q4 2026 target slipped.",
+   "stats": [
+    {
+     "label": "TDOT permit",
+     "value": "25 mi of tunnel"
+    },
+    {
+     "label": "Stations planned",
+     "value": "40+ in planning/design"
+    },
+    {
+     "label": "TBMs",
+     "value": "MB1, MB2 mining; MB3 launched late Oct 2026; 4 targeted by year-end"
+    },
+    {
+     "label": "Downtown–airport trip",
+     "value": "< 10 min (company)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-20",
+     "title": "The Boring Company announces 40-year agreement for Music City Loop station at Nashville airport",
+     "url": "https://www.wsmv.com/2026/11/20/boring-company-announces-40-year-agreement-music-city-loop-station-nashville-airport/"
+    },
+    {
+     "date": "2026-10-01",
+     "title": "Music City Loop Blog — October 1, 2026",
+     "url": "https://boringcompany.com/blogoct2026"
+    },
+    {
+     "date": "2026-03-04",
+     "title": "Metro Council narrowly opposes Boring Company's tunnel",
+     "url": "https://nashvillebanner.com/2026/03/04/metro-council-boring-company-east-bank-buchanan-street/"
+    }
+   ],
+   "sources": [
+    "https://boringcompany.com/projects/music-city-loop",
+    "https://boringcompany.com/blogoct2026",
+    "https://en.wikipedia.org/wiki/Music_City_Loop",
+    "https://www.openstreetmap.org/way/107627729"
+   ]
+  },
+  {
+   "id": "boring-music-city-loop-bna-station",
+   "name": "Music City Loop — Nashville Airport (BNA) station",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "planned",
+   "lat": 36.1315146,
+   "lon": -86.669374,
+   "precision": "approx",
+   "city": "Nashville",
+   "region": "Tennessee",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": null,
+   "summary": "Airport terminus of the Music City Loop, about 22 feet from the BNA terminal entrance. The airport authority approved it 8-0 in February 2026 and a 40-year agreement was announced in November 2026; design and permitting are under way.",
+   "stats": [
+    {
+     "label": "Agreement",
+     "value": "40 years + two 5-year options"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-20",
+     "title": "The Boring Company announces 40-year agreement for Music City Loop station at Nashville airport",
+     "url": "https://www.wsmv.com/2026/11/20/boring-company-announces-40-year-agreement-music-city-loop-station-nashville-airport/"
+    },
+    {
+     "date": "2026-02-19",
+     "title": "Music City Loop: BNA, The Boring Company reach an agreement",
+     "url": "https://nashvillebanner.com/2026/02/19/nashville-bna-the-boring-company-music-city-loop/"
+    }
+   ],
+   "sources": [
+    "https://www.wsmv.com/2026/11/20/boring-company-announces-40-year-agreement-music-city-loop-station-nashville-airport/",
+    "https://www.openstreetmap.org/way/131686168"
+   ],
+   "parent": "boring-music-city-loop"
+  },
+  {
+   "id": "boring-dubai-loop-phase-1",
+   "name": "Dubai Loop — Phase 1 (DIFC to Dubai Mall)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "construction",
+   "lat": 25.1970336,
+   "lon": 55.2741329,
+   "precision": "approx",
+   "city": "Dubai",
+   "region": "Dubai",
+   "country": "United Arab Emirates",
+   "announced": 2025,
+   "opened": null,
+   "expected": "2027",
+   "summary": "Pilot Loop agreed with Dubai's RTA in February 2026: 6.4 km and four stations (Burj Khalifa, Zabeel Dubai Mall Parking, DIFC 2, ICD Brookfield Place). Mobilisation, precast segment production and TBM assembly are under way; phase 1 is expected to take about a year once design is complete.",
+   "stats": [
+    {
+     "label": "Length",
+     "value": "6.4 km (4 mi)"
+    },
+    {
+     "label": "Stations",
+     "value": "4"
+    },
+    {
+     "label": "Capacity",
+     "value": "~13,000 passengers/day"
+    },
+    {
+     "label": "Cost",
+     "value": "~$154M (Dh565M)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-09-30",
+     "title": "Dubai Loop project advances as tunnelling work moves ahead",
+     "url": "https://gulfnews.com/business/dubai-loop-project-advances-as-tunnelling-work-moves-ahead-1.500693726"
+    },
+    {
+     "date": "2026-02-04",
+     "title": "Dubai Loop: First four stations revealed for $545 million project",
+     "url": "https://www.thenationalnews.com/news/uae/2026/02/04/dubai-loop-rta-underground-road"
+    },
+    {
+     "date": "2026-02-03",
+     "title": "RTA signs agreement with The Boring Company to commence implementation of Dubai Loop",
+     "url": "https://mediaoffice.ae/en/news/2026/february/03-02/rta-signs-agreement-with-the-boring-company-to-commence-implementation-of-dubai-loop"
+    }
+   ],
+   "sources": [
+    "https://www.boringcompany.com/dubai",
+    "https://www.thenationalnews.com/news/uae/2026/02/04/dubai-loop-rta-underground-road",
+    "https://www.openstreetmap.org/way/446646206"
+   ]
+  },
+  {
+   "id": "boring-dubai-loop-network",
+   "name": "Dubai Loop — full network",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "planned",
+   "lat": 25.197044,
+   "lon": 55.2789516,
+   "precision": "approx",
+   "city": "Dubai",
+   "region": "Dubai",
+   "country": "United Arab Emirates",
+   "announced": 2025,
+   "opened": null,
+   "expected": "~3 years after start",
+   "summary": "Planned full Dubai Loop of about 22.5 km and 19 stations linking Dubai World Trade Centre, DIFC, Downtown and Business Bay, built in phases after the pilot.",
+   "stats": [
+    {
+     "label": "Length",
+     "value": "22.2-22.5 km"
+    },
+    {
+     "label": "Stations",
+     "value": "19"
+    },
+    {
+     "label": "Capacity",
+     "value": "~30,000 passengers/day"
+    },
+    {
+     "label": "Cost",
+     "value": "~$545M"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://www.boringcompany.com/dubai",
+    "https://www.thenationalnews.com/news/uae/2026/02/04/dubai-loop-rta-underground-road",
+    "https://www.openstreetmap.org/relation/18195959"
+   ],
+   "parent": "boring-dubai-loop-phase-1"
+  },
+  {
+   "id": "boring-universal-orlando-loop",
+   "name": "Universal Orlando Loop (Shingle Creek district)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "planned",
+   "lat": 28.4437046,
+   "lon": -81.4477664,
+   "precision": "approx",
+   "city": "Orlando",
+   "region": "Florida",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": null,
+   "summary": "The Shingle Creek Transit and Utility Community Development District voted on February 11, 2026 to negotiate with The Boring Company on a 25-year deal for tunnels linking Universal's existing parks and CityWalk with Epic Universe. No signed contract has been reported.",
+   "stats": [
+    {
+     "label": "Term",
+     "value": "25-year agreement (proposed)"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://attractionsmagazine.com/epic-universe-tunnel-boring-company-orlando/",
+    "https://fox35orlando.com/news/orlando-area-transit-district-selects-boring-company-potential-universal-tunnel",
+    "https://www.openstreetmap.org/way/1372221500"
+   ]
+  },
+  {
+   "id": "boring-dallas-university-hills-loop",
+   "name": "University Hills Loop (Dallas)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "planned",
+   "lat": 32.6543937,
+   "lon": -96.8019611,
+   "precision": "approx",
+   "city": "Dallas",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": null,
+   "summary": "Tunnel Vision Challenge winner (March 24, 2026): a free tunnel of up to one mile linking the UNT Dallas DART station with the planned University Hills development, subject to a feasibility review.",
+   "stats": [
+    {
+     "label": "Length",
+     "value": "up to 1 mi"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://www.texastribune.org/2026/03/24/dallas-boring-company-tunnel-underground-transit-elon-musk/",
+    "https://www.openstreetmap.org/way/744108708"
+   ]
+  },
+  {
+   "id": "boring-nola-loop",
+   "name": "NOLA Loop (New Orleans)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "planned",
+   "lat": 29.9395386,
+   "lon": -90.0631825,
+   "precision": "approx",
+   "city": "New Orleans",
+   "region": "Louisiana",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": null,
+   "summary": "Tunnel Vision Challenge winner (March 2026): a free tunnel of about one mile serving the Ernest N. Morial Convention Center and Central Business District, pending feasibility studies in flood-prone delta soil.",
+   "stats": [
+    {
+     "label": "Length",
+     "value": "up to 1 mi"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://www.audacy.com/wwl/news/local/musk-s-boring-company-releases-more-details-on-nola-loop-proposal",
+    "https://driveteslacanada.ca/news/the-boring-company-selects-three-winners-for-tunnel-vision-challenge-plans-multiple-free-tunnel-projects/",
+    "https://www.openstreetmap.org/way/758091670"
+   ]
+  },
+  {
+   "id": "boring-baltimore-ravens-loop",
+   "name": "Ravens Loop (Baltimore)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "closed",
+   "lat": 39.2908816,
+   "lon": -76.610759,
+   "precision": "city",
+   "city": "Baltimore",
+   "region": "Maryland",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": null,
+   "summary": "Named a Tunnel Vision Challenge winner on March 24, 2026, then dropped after early discussions with Baltimore officials.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://www.foxbusiness.com/fox-news-tech/elon-musks-boring-company-eyes-underground-tunnel-projects-two-major-us-cities",
+    "https://www.openstreetmap.org/relation/133345"
+   ]
+  },
+  {
+   "id": "boring-austin-san-antonio-tunnel",
+   "name": "Austin–San Antonio high-speed tunnel (concept)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "planned",
+   "lat": 30.2649261,
+   "lon": -97.7474086,
+   "precision": "city",
+   "city": "Austin",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": null,
+   "summary": "Musk said on September 20, 2026 that the company is working on a 200+ mph 'precursor Hyperloop' tunnel between Austin and San Antonio. No route, funding, permits or schedule have been announced, and local officials say they have not been contacted.",
+   "stats": [
+    {
+     "label": "Claimed speed",
+     "value": "200+ mph, < 30 min trip"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-09-22",
+     "title": "Elon Musk is proposing a high-speed tunnel between San Antonio and Austin for a second time",
+     "url": "https://www.tpr.org/economy-and-labor/2026-09-22/elon-musk-is-proposing-a-high-speed-tunnel-between-san-antonio-and-austin-for-a-second-time"
+    }
+   ],
+   "sources": [
+    "https://www.tpr.org/economy-and-labor/2026-09-22/elon-musk-is-proposing-a-high-speed-tunnel-between-san-antonio-and-austin-for-a-second-time",
+    "https://electrek.co/2026/09/21/musk-boring-company-austin-san-antonio-hyperloop-tunnel/",
+    "https://www.openstreetmap.org/relation/113314"
+   ]
+  },
+  {
+   "id": "boring-san-antonio-airport-loop",
+   "name": "San Antonio airport–downtown Loop",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "paused",
+   "lat": 29.5334021,
+   "lon": -98.4692144,
+   "precision": "approx",
+   "city": "San Antonio",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2022,
+   "opened": null,
+   "expected": null,
+   "summary": "Bexar County selected The Boring Company in March 2022 for an airport-to-downtown tunnel, but the project has been inactive since. A separate Morgan's Wonderland tunnel idea from the 2026 Tunnel Vision Challenge remains under consideration.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://driveteslacanada.ca/news/the-boring-company-selects-three-winners-for-tunnel-vision-challenge-plans-multiple-free-tunnel-projects/",
+    "https://www.openstreetmap.org/relation/3226906"
+   ]
+  },
+  {
+   "id": "boring-fort-lauderdale-las-olas-loop",
+   "name": "Las Olas Loop (Fort Lauderdale)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "paused",
+   "lat": 26.1223084,
+   "lon": -80.1433786,
+   "precision": "city",
+   "city": "Fort Lauderdale",
+   "region": "Florida",
+   "country": "United States",
+   "announced": 2021,
+   "opened": null,
+   "expected": null,
+   "summary": "Downtown-to-beach Loop proposal accepted by Fort Lauderdale in July 2021 (about $90-100M for a 5-mile round trip); feasibility work stalled and the project has been suspended since late 2022.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://miaminewtimes.com/news/are-elon-musks-tunnel-projects-in-florida-still-moving-forward-15799474",
+    "https://www.openstreetmap.org/relation/117955"
+   ]
+  },
+  {
+   "id": "boring-miami-river-tunnel",
+   "name": "Miami River tunnel (proposal)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "paused",
+   "lat": 25.7741566,
+   "lon": -80.1935973,
+   "precision": "city",
+   "city": "Miami",
+   "region": "Florida",
+   "country": "United States",
+   "announced": 2021,
+   "opened": null,
+   "expected": null,
+   "summary": "Two-mile tunnel proposed in February 2021 for about $30M; as of late 2023 the city was still waiting on a Miami-Dade TPO analysis and no progress has been reported since.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://www.openstreetmap.org/relation/1216769"
+   ]
+  },
+  {
+   "id": "boring-ontario-airport-loop",
+   "name": "Ontario Airport Loop (San Bernardino County)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "closed",
+   "lat": 34.0555978,
+   "lon": -117.601371,
+   "precision": "approx",
+   "city": "Ontario",
+   "region": "California",
+   "country": "United States",
+   "announced": 2021,
+   "opened": null,
+   "expected": null,
+   "summary": "Nearly 4-mile tunnel to Ontario International Airport; SBCTA began negotiations in February 2021 but the company never submitted a proposal and the agency moved on with another firm.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://www.openstreetmap.org/way/321769511"
+   ]
+  },
+  {
+   "id": "boring-chicago-express-loop",
+   "name": "Chicago Express Loop (O'Hare–downtown)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "closed",
+   "lat": 41.8755616,
+   "lon": -87.6244212,
+   "precision": "city",
+   "city": "Chicago",
+   "region": "Illinois",
+   "country": "United States",
+   "announced": 2018,
+   "opened": null,
+   "expected": null,
+   "summary": "Downtown-to-O'Hare express tunnel bid won in June 2018; talks stalled after Mayor Rahm Emanuel left office and the plan was dropped by 2021.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://www.openstreetmap.org/relation/122604"
+   ]
+  },
+  {
+   "id": "boring-la-dugout-loop",
+   "name": "Dugout Loop (Los Angeles)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "closed",
+   "lat": 34.0736255,
+   "lon": -118.2398452,
+   "precision": "approx",
+   "city": "Los Angeles",
+   "region": "California",
+   "country": "United States",
+   "announced": 2018,
+   "opened": null,
+   "expected": null,
+   "summary": "Proposed 3.6-mile tunnel from the Vermont Avenue area to Dodger Stadium (point); removed from the company website by 2021.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://www.openstreetmap.org/way/1353249584"
+   ]
+  },
+  {
+   "id": "boring-la-westside-test-tunnel",
+   "name": "LA Westside (Sepulveda) test tunnel",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "closed",
+   "lat": 34.0536923,
+   "lon": -118.2427676,
+   "precision": "city",
+   "city": "Los Angeles",
+   "region": "California",
+   "country": "United States",
+   "announced": 2018,
+   "opened": null,
+   "expected": null,
+   "summary": "Proposed 2.7-mile test tunnel on LA's Westside, abandoned in November 2018 after public opposition and lawsuits.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://www.openstreetmap.org/relation/207359"
+   ]
+  },
+  {
+   "id": "boring-dc-baltimore-loop",
+   "name": "DC–Baltimore Loop",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "closed",
+   "lat": 38.8950982,
+   "lon": -77.0363849,
+   "precision": "city",
+   "city": "Washington",
+   "region": "District of Columbia",
+   "country": "United States",
+   "announced": 2017,
+   "opened": null,
+   "expected": null,
+   "summary": "Washington-Baltimore tunnel along the Baltimore-Washington Parkway (draft environmental assessment 2019); removed from the company website by 2021.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://www.openstreetmap.org/relation/5396194"
+   ]
+  },
+  {
+   "id": "boring-san-jose-airport-connector",
+   "name": "San Jose airport connector",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "closed",
+   "lat": 37.3361663,
+   "lon": -121.890591,
+   "precision": "city",
+   "city": "San Jose",
+   "region": "California",
+   "country": "United States",
+   "announced": 2019,
+   "opened": null,
+   "expected": null,
+   "summary": "Airport connector talks began in 2019; in December 2022 the city disqualified The Boring Company's bid as non-responsive.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Boring_Company",
+    "https://www.openstreetmap.org/relation/112143"
+   ]
+  },
+  {
+   "id": "boring-hendersonville-utility-tunnel",
+   "name": "Hendersonville utility tunnel (under consideration)",
+   "company": "boring",
+   "category": "tunnel",
+   "status": "planned",
+   "lat": 36.3049177,
+   "lon": -86.621443,
+   "precision": "city",
+   "city": "Hendersonville",
+   "region": "Tennessee",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": null,
+   "summary": "Tunnel Vision Challenge entry the company said in March 2026 it would keep exploring; not confirmed for construction.",
+   "stats": [],
+   "news": [],
+   "sources": [
+    "https://driveteslacanada.ca/news/the-boring-company-selects-three-winners-for-tunnel-vision-challenge-plans-multiple-free-tunnel-projects/",
+    "https://www.openstreetmap.org/relation/197390"
+   ]
+  }
+ ]
+}

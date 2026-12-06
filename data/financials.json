@@ -1,0 +1,1721 @@
+{
+ "updated": "2026-12-06",
+ "companies": [
+  {
+   "id": "spacex",
+   "name": "SpaceX",
+   "public": true,
+   "ticker": "SPCX",
+   "exchange": "NASDAQ",
+   "status_note": "Listed on Nasdaq as SPCX since 2026-06-12 (IPO priced at $135 on 2026-06-11, ~$75B base deal / ~$86B with greenshoe); acquired xAI (which already owned X) on 2026-02-02, so 2023+ financials are consolidated with xAI and X.",
+   "valuation": {
+    "value": 1792000000000,
+    "currency": "USD",
+    "date": "2026-12-04",
+    "basis": "market cap",
+    "source": "https://companiesmarketcap.com/spacex/marketcap/"
+   },
+   "valuation_history": [
+    {
+     "date": "2020-03",
+     "value": 36000000000,
+     "basis": "funding round",
+     "source": "https://en.wikipedia.org/wiki/SpaceX"
+    },
+    {
+     "date": "2020-08",
+     "value": 46000000000,
+     "basis": "funding round",
+     "source": "https://fortune.com/2020/08/18/elon-musk-spacex-valuation-latest-funding/"
+    },
+    {
+     "date": "2021-02",
+     "value": 74000000000,
+     "basis": "funding round",
+     "source": "https://en.wikipedia.org/wiki/SpaceX"
+    },
+    {
+     "date": "2021-10",
+     "value": 100300000000,
+     "basis": "tender offer",
+     "source": "https://www.streetinsider.com/Private+Company+News/SpaceX+Now+Reportedly+Valued+at+Over+%24100+Billion+Following+Secondary+Share+Sale+This+Week%2C+Elon+Musk%27s+Stake+Likely+Worth+Over+%2443+Billion/19041254.html"
+    },
+    {
+     "date": "2022-05",
+     "value": 125000000000,
+     "basis": "tender offer",
+     "source": "https://fortune.com/2022/05/17/spacex-employees-selling-shares-125-billion-valuation-elon-musk/"
+    },
+    {
+     "date": "2022-06",
+     "value": 127000000000,
+     "basis": "funding round",
+     "source": "https://techstartups.com/2022/06/13/spacex-raises-1-68-billion-equity-financing-pushing-valuation-127-billion/"
+    },
+    {
+     "date": "2022-12",
+     "value": 140000000000,
+     "basis": "tender offer",
+     "source": "https://www.bloomberg.com/news/articles/2022-12-13/spacex-tender-offer-is-said-to-value-company-at-140-billion-lblj2e1f"
+    },
+    {
+     "date": "2023-06",
+     "value": 150000000000,
+     "basis": "tender offer",
+     "source": "https://www.bloomberg.com/news/articles/2023-06-23/spacex-tender-offer-said-to-value-company-at-about-150-billion"
+    },
+    {
+     "date": "2023-12",
+     "value": 180000000000,
+     "basis": "tender offer",
+     "source": "https://www.bloomberg.com/news/articles/2023-12-13/spacex-value-jumps-closer-to-180-billion-in-tender-offer"
+    },
+    {
+     "date": "2024-06",
+     "value": 210000000000,
+     "basis": "tender offer",
+     "source": "https://www.bloomberg.com/news/articles/2024-06-27/spacex-tender-offer-said-to-value-company-at-record-210-billion"
+    },
+    {
+     "date": "2024-12",
+     "value": 350000000000,
+     "basis": "tender offer",
+     "source": "https://www.bloomberg.com/news/articles/2024-12-10/spacex-share-sale-is-said-to-value-company-at-about-350-billion"
+    },
+    {
+     "date": "2025-07",
+     "value": 400000000000,
+     "basis": "tender offer",
+     "source": "https://www.bloomberg.com/news/articles/2025-07-15/musk-spacex-share-sale-to-value-company-at-about-400-billion"
+    },
+    {
+     "date": "2025-12",
+     "value": 800000000000,
+     "basis": "tender offer",
+     "source": "https://fortune.com/2025/12/13/spacex-ipo-plan-2026-secondary-offering-insider-share-sale-800-billion-valuation/"
+    },
+    {
+     "date": "2026-02",
+     "value": 1000000000000,
+     "basis": "xAI merger (SpaceX standalone; combined $1.25T)",
+     "source": "https://finance.yahoo.com/news/elon-musk-merges-spacex-artificial-233427458.html"
+    },
+    {
+     "date": "2026-06",
+     "value": 1770000000000,
+     "basis": "IPO price ($135)",
+     "source": "https://www.cnbc.com/2026/06/12/spacex-ipo-spcx-live-updates.html"
+    },
+    {
+     "date": "2026-06",
+     "value": 2100000000000,
+     "basis": "market cap (first-day close $160.95)",
+     "source": "https://www.cnbc.com/2026/06/12/spacex-ipo-spcx-live-updates.html"
+    },
+    {
+     "date": "2026-12",
+     "value": 1792000000000,
+     "basis": "market cap (2026-12-04 close $132.01)",
+     "source": "https://companiesmarketcap.com/spacex/marketcap/"
+    }
+   ],
+   "annual": [
+    {
+     "year": 2019,
+     "revenue": 1450000000,
+     "net_income": -501000000,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": null,
+     "cash": null,
+     "estimate": true,
+     "source": "https://techcrunch.com/2024/04/11/internal-pre-starlink-spacex-financials-show-big-spending-on-moonshot-bets"
+    },
+    {
+     "year": 2021,
+     "revenue": 2300000000,
+     "net_income": -968000000,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": null,
+     "cash": null,
+     "estimate": true,
+     "source": "https://www.fool.com/investing/2023/08/27/despite-rare-profit-spacex-still-mostly-loses-cash"
+    },
+    {
+     "year": 2022,
+     "revenue": 4600000000,
+     "net_income": -559000000,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": null,
+     "cash": null,
+     "estimate": true,
+     "source": "https://www.fool.com/investing/2023/08/27/despite-rare-profit-spacex-still-mostly-loses-cash"
+    },
+    {
+     "year": 2023,
+     "revenue": 10387000000,
+     "net_income": -4628000000,
+     "free_cash_flow": 105000000,
+     "operating_cash_flow": 4520000000,
+     "capex": 4415000000,
+     "cash": null,
+     "estimate": false,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "year": 2024,
+     "revenue": 14015000000,
+     "net_income": 791000000,
+     "free_cash_flow": -5387000000,
+     "operating_cash_flow": 5776000000,
+     "capex": 11163000000,
+     "cash": 11385000000,
+     "estimate": false,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "year": 2025,
+     "revenue": 18674000000,
+     "net_income": -4937000000,
+     "free_cash_flow": -13952000000,
+     "operating_cash_flow": 6785000000,
+     "capex": 20737000000,
+     "cash": 24747000000,
+     "estimate": false,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "year": 2026,
+     "revenue": 49100000000,
+     "net_income": null,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": null,
+     "cash": null,
+     "estimate": true,
+     "source": "https://www.tikr.com/blog/spacex-is-building-3gw-on-if-you-build-it-they-will-come-gpu-rents-just-eased-10-per-semianalysis"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "revenue": 5576000000,
+     "net_income": -1054000000,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": 6880000000,
+     "cash": null,
+     "gross_margin": 0.515,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    },
+    {
+     "period": "2026-Q1",
+     "revenue": 4694000000,
+     "net_income": -4276000000,
+     "free_cash_flow": -9060000000,
+     "operating_cash_flow": 1047000000,
+     "capex": 10107000000,
+     "cash": 15852000000,
+     "gross_margin": 0.491,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "period": "2026-Q2",
+     "revenue": 7814000000,
+     "net_income": -541000000,
+     "free_cash_flow": -15950000000,
+     "operating_cash_flow": 2419000000,
+     "capex": 18369000000,
+     "cash": 100009000000,
+     "gross_margin": 0.553,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/earningsreleaseq22608042.htm"
+    },
+    {
+     "period": "2026-Q3",
+     "revenue": 14575000000,
+     "net_income": 4404000000,
+     "free_cash_flow": -9962000000,
+     "operating_cash_flow": 9631000000,
+     "capex": 19593000000,
+     "cash": 89855000000,
+     "gross_margin": 0.624,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    }
+   ],
+   "kpis": [
+    {
+     "label": "Starlink subscribers",
+     "value": 10000,
+     "unit": "subscribers",
+     "date": "2021-02",
+     "source": "https://en.wikipedia.org/wiki/Starlink"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 100000,
+     "unit": "subscribers",
+     "date": "2021-06",
+     "source": "https://en.wikipedia.org/wiki/Starlink"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 1000000,
+     "unit": "subscribers",
+     "date": "2022-12",
+     "source": "https://en.wikipedia.org/wiki/Starlink"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 2000000,
+     "unit": "subscribers",
+     "date": "2023-09",
+     "source": "https://en.wikipedia.org/wiki/Starlink"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 2300000,
+     "unit": "subscribers",
+     "date": "2023-12",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 3000000,
+     "unit": "subscribers",
+     "date": "2024-05",
+     "source": "https://en.wikipedia.org/wiki/Starlink"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 4000000,
+     "unit": "subscribers",
+     "date": "2024-09",
+     "source": "https://en.wikipedia.org/wiki/Starlink"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 4400000,
+     "unit": "subscribers",
+     "date": "2024-12",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 5000000,
+     "unit": "subscribers",
+     "date": "2025-03",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 6000000,
+     "unit": "subscribers",
+     "date": "2025-06",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 7200000,
+     "unit": "subscribers",
+     "date": "2025-09",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 8900000,
+     "unit": "subscribers",
+     "date": "2025-12",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 10300000,
+     "unit": "subscribers",
+     "date": "2026-03",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 12000000,
+     "unit": "subscribers",
+     "date": "2026-06",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/earningsreleaseq22608042.htm"
+    },
+    {
+     "label": "Starlink subscribers",
+     "value": 13600000,
+     "unit": "subscribers",
+     "date": "2026-09",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink share of revenue (consolidated incl. xAI/X)",
+     "value": 0.372,
+     "unit": "ratio",
+     "date": "2023",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink share of revenue (consolidated incl. xAI/X)",
+     "value": 0.542,
+     "unit": "ratio",
+     "date": "2024",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink share of revenue (consolidated incl. xAI/X)",
+     "value": 0.61,
+     "unit": "ratio",
+     "date": "2025",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink share of revenue (consolidated incl. xAI/X)",
+     "value": 0.472,
+     "unit": "ratio",
+     "date": "2026-09 (9M)",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink share of revenue (space + Starlink only, excl. AI)",
+     "value": 0.736,
+     "unit": "ratio",
+     "date": "2025",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink (Connectivity) revenue",
+     "value": 11387000000,
+     "unit": "USD",
+     "date": "2025",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink (Connectivity) revenue",
+     "value": 5248000000,
+     "unit": "USD",
+     "date": "2026-Q3",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink ARPU",
+     "value": 69,
+     "unit": "USD/month",
+     "date": "2026-09",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Starlink satellites in orbit",
+     "value": 11150,
+     "unit": "satellites",
+     "date": "2026-10",
+     "source": "https://en.wikipedia.org/wiki/Starlink"
+    },
+    {
+     "label": "Starship flights to date",
+     "value": 15,
+     "unit": "flights",
+     "date": "2026-11-13",
+     "source": "https://en.wikipedia.org/wiki/Starship_flight_15"
+    },
+    {
+     "label": "Falcon booster reuse record (B1067)",
+     "value": 37,
+     "unit": "flights",
+     "date": "2026-08-25",
+     "source": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+    },
+    {
+     "label": "Falcon 9 launches cumulative",
+     "value": 723,
+     "unit": "launches",
+     "date": "2026-12-05",
+     "source": "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches"
+    },
+    {
+     "label": "Backlog",
+     "value": 47500000000,
+     "unit": "USD",
+     "date": "2026-06-30",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/earningsreleaseq22608042.htm"
+    },
+    {
+     "label": "AI compute capacity (nameplate)",
+     "value": 1.7,
+     "unit": "GW",
+     "date": "2026-09-30",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Shares outstanding (Class A + B)",
+     "value": 13581063709,
+     "unit": "shares",
+     "date": "2026-10-15",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+     "label": "Share price (close)",
+     "value": 132.01,
+     "unit": "USD",
+     "date": "2026-12-04",
+     "source": "https://companiesmarketcap.com/spacex/marketcap/"
+    },
+    {
+     "label": "IPO price",
+     "value": 135,
+     "unit": "USD",
+     "date": "2026-06-11",
+     "source": "https://www.cnbc.com/2026/06/12/spacex-ipo-spcx-live-updates.html"
+    },
+    {
+     "label": "IPO gross proceeds incl. greenshoe (638.9M shares)",
+     "value": 86250000000,
+     "unit": "USD",
+     "date": "2026-06",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/earningsreleaseq22608042.htm"
+    },
+    {
+     "label": "Total debt and finance leases",
+     "value": 38844000000,
+     "unit": "USD",
+     "date": "2026-09-30",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    }
+   ],
+   "production": [
+    {
+     "period": "2020",
+     "metric": "Launches (Falcon + Starship)",
+     "value": 26,
+     "source": "https://www.space.com/spacex-astronaut-starship-launches-2020-milestones"
+    },
+    {
+     "period": "2021",
+     "metric": "Launches (Falcon + Starship)",
+     "value": 31,
+     "source": "https://www.space.com/spacex-record-breaking-2021-year"
+    },
+    {
+     "period": "2022",
+     "metric": "Launches (Falcon + Starship)",
+     "value": 61,
+     "source": "https://en.wikipedia.org/wiki/SpaceX"
+    },
+    {
+     "period": "2023",
+     "metric": "Launches (Falcon + Starship)",
+     "value": 98,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "period": "2024",
+     "metric": "Launches (Falcon + Starship)",
+     "value": 138,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "period": "2025",
+     "metric": "Launches (Falcon + Starship)",
+     "value": 170,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "period": "2026",
+     "metric": "Launches (Falcon + Starship)",
+     "value": 134,
+     "note": "year to date, 2026-12-06",
+     "source": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__id=121"
+    },
+    {
+     "period": "2023",
+     "metric": "Starship flights",
+     "value": 2,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "period": "2024",
+     "metric": "Starship flights",
+     "value": 4,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "period": "2025",
+     "metric": "Starship flights",
+     "value": 5,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "period": "2026",
+     "metric": "Starship flights",
+     "value": 4,
+     "note": "year to date (flights 12-15)",
+     "source": "https://en.wikipedia.org/wiki/SpaceX"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-01",
+     "title": "SpaceX signs definitive Apollo GPU finance lease of up to $51.3B",
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
+    },
+    {
+     "date": "2026-11-25",
+     "title": "FCC authorizes SpaceX Starmind orbital data-center constellation",
+     "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
+    },
+    {
+     "date": "2026-11-23",
+     "title": "Final IPO lock-up tranche (up to ~798M shares) becomes sellable on Dec 8",
+     "url": "https://www.fool.com/investing/2026/11/23/hundreds-of-millions-of-spacex-shares-become-eligible-for-sale-on-dec-8-should-you-buy-before-then/"
+    },
+    {
+     "date": "2026-11-14",
+     "title": "Starship Flight 15 reaches orbit; ship caught by tower, booster catch aborted",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-says-starship-flight-15-booster-aborted-chopsticks-landing-catch-after-launch-due-to-guidance-issue-video"
+    },
+    {
+     "date": "2026-11-12",
+     "title": "SpaceX, Tesla merger talks advance toward record deal (Bloomberg)",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-12/spacex-and-tesla-talks-on-record-merger-are-said-to-progress"
+    },
+    {
+     "date": "2026-10-20",
+     "title": "Q3 2026 results: revenue $14.6B, net income $4.4B, SI revenue passes Starlink",
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    }
+   ],
+   "shares_outstanding": 13581063709,
+   "shares_outstanding_date": "2026-10-15"
+  },
+  {
+   "id": "tesla",
+   "name": "Tesla",
+   "public": true,
+   "ticker": "TSLA",
+   "exchange": "NASDAQ",
+   "status_note": "Publicly listed on Nasdaq since 2010; special committees of Tesla and SpaceX have been negotiating an all-stock merger since Oct 2026, but no agreement had been signed as of Dec 5, 2026.",
+   "valuation": {
+    "value": 1622000000000,
+    "currency": "USD",
+    "date": "2026-12-05",
+    "basis": "market cap",
+    "source": "https://companiesmarketcap.com/tesla/marketcap/"
+   },
+   "valuation_history": [
+    {
+     "date": "2023-12",
+     "value": 789890000000,
+     "basis": "market cap (year-end)",
+     "source": "https://companiesmarketcap.com/tesla/marketcap/"
+    },
+    {
+     "date": "2024-12",
+     "value": 1385000000000,
+     "basis": "market cap (year-end)",
+     "source": "https://companiesmarketcap.com/tesla/marketcap/"
+    },
+    {
+     "date": "2025-12",
+     "value": 1580000000000,
+     "basis": "market cap (year-end)",
+     "source": "https://companiesmarketcap.com/tesla/marketcap/"
+    },
+    {
+     "date": "2026-12",
+     "value": 1622000000000,
+     "basis": "market cap (2026-12-05)",
+     "source": "https://companiesmarketcap.com/tesla/marketcap/"
+    }
+   ],
+   "annual": [
+    {
+     "year": 2023,
+     "revenue": 96773000000,
+     "net_income": 14997000000,
+     "free_cash_flow": 4358000000,
+     "operating_cash_flow": 13256000000,
+     "capex": 8898000000,
+     "cash": 29094000000,
+     "estimate": false,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "year": 2024,
+     "revenue": 97690000000,
+     "net_income": 7091000000,
+     "free_cash_flow": 3581000000,
+     "operating_cash_flow": 14923000000,
+     "capex": 11342000000,
+     "cash": 36563000000,
+     "estimate": false,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+    },
+    {
+     "year": 2025,
+     "revenue": 94827000000,
+     "net_income": 3794000000,
+     "free_cash_flow": 6220000000,
+     "operating_cash_flow": 14747000000,
+     "capex": 8527000000,
+     "cash": 44059000000,
+     "estimate": false,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2023-Q1",
+     "revenue": 23329000000,
+     "net_income": 2513000000,
+     "free_cash_flow": 441000000,
+     "operating_cash_flow": 2513000000,
+     "capex": 2072000000,
+     "cash": 22402000000,
+     "gross_margin": 0.193,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q2",
+     "revenue": 24927000000,
+     "net_income": 2703000000,
+     "free_cash_flow": 1005000000,
+     "operating_cash_flow": 3065000000,
+     "capex": 2060000000,
+     "cash": 23075000000,
+     "gross_margin": 0.182,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q3",
+     "revenue": 23350000000,
+     "net_income": 1853000000,
+     "free_cash_flow": 848000000,
+     "operating_cash_flow": 3308000000,
+     "capex": 2460000000,
+     "cash": 26077000000,
+     "gross_margin": 0.179,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q4",
+     "revenue": 25167000000,
+     "net_income": 7928000000,
+     "free_cash_flow": 2064000000,
+     "operating_cash_flow": 4370000000,
+     "capex": 2306000000,
+     "cash": 29094000000,
+     "gross_margin": 0.176,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2024-Q1",
+     "revenue": 21301000000,
+     "net_income": 1390000000,
+     "free_cash_flow": -2535000000,
+     "operating_cash_flow": 242000000,
+     "capex": 2777000000,
+     "cash": 26863000000,
+     "gross_margin": 0.174,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025018851/exhbit991.htm"
+    },
+    {
+     "period": "2024-Q2",
+     "revenue": 25500000000,
+     "net_income": 1400000000,
+     "free_cash_flow": 1340000000,
+     "operating_cash_flow": 3612000000,
+     "capex": 2272000000,
+     "cash": 30720000000,
+     "gross_margin": 0.18,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035738/exhibit991.htm"
+    },
+    {
+     "period": "2024-Q3",
+     "revenue": 25182000000,
+     "net_income": 2173000000,
+     "free_cash_flow": 2742000000,
+     "operating_cash_flow": 6255000000,
+     "capex": 3513000000,
+     "cash": 33648000000,
+     "gross_margin": 0.198,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2024-Q4",
+     "revenue": 25707000000,
+     "net_income": 2128000000,
+     "free_cash_flow": 2034000000,
+     "operating_cash_flow": 4814000000,
+     "capex": 2780000000,
+     "cash": 36563000000,
+     "gross_margin": 0.163,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q1",
+     "revenue": 19335000000,
+     "net_income": 409000000,
+     "free_cash_flow": 664000000,
+     "operating_cash_flow": 2156000000,
+     "capex": 1492000000,
+     "cash": 36996000000,
+     "gross_margin": 0.163,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q2",
+     "revenue": 22496000000,
+     "net_income": 1172000000,
+     "free_cash_flow": 146000000,
+     "operating_cash_flow": 2540000000,
+     "capex": 2394000000,
+     "cash": 36782000000,
+     "gross_margin": 0.172,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q3",
+     "revenue": 28095000000,
+     "net_income": 1373000000,
+     "free_cash_flow": 3990000000,
+     "operating_cash_flow": 6238000000,
+     "capex": 2248000000,
+     "cash": 41647000000,
+     "gross_margin": 0.18,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q4",
+     "revenue": 24901000000,
+     "net_income": 840000000,
+     "free_cash_flow": 1420000000,
+     "operating_cash_flow": 3813000000,
+     "capex": 2393000000,
+     "cash": 44059000000,
+     "gross_margin": 0.201,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q1",
+     "revenue": 22387000000,
+     "net_income": 477000000,
+     "free_cash_flow": 1444000000,
+     "operating_cash_flow": 3937000000,
+     "capex": 2493000000,
+     "cash": 44743000000,
+     "gross_margin": 0.211,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q2",
+     "revenue": 28236000000,
+     "net_income": 1114000000,
+     "free_cash_flow": -1092000000,
+     "operating_cash_flow": 4697000000,
+     "capex": 5789000000,
+     "cash": 43524000000,
+     "gross_margin": 0.168,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q3",
+     "revenue": 28046000000,
+     "net_income": 787000000,
+     "free_cash_flow": 1531000000,
+     "operating_cash_flow": 6263000000,
+     "capex": 4732000000,
+     "cash": 45447000000,
+     "gross_margin": 0.196,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    }
+   ],
+   "kpis": [
+    {
+     "label": "Shares outstanding",
+     "value": 3952757946,
+     "unit": "shares",
+     "date": "2026-10-15",
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+    },
+    {
+     "label": "Share price (close)",
+     "value": 410.65,
+     "unit": "USD",
+     "date": "2026-12-05",
+     "source": "https://www.investing.com/equities/tesla-motors"
+    },
+    {
+     "label": "FSD subscribers (press figure)",
+     "value": 1740000,
+     "unit": "subscribers",
+     "date": "2026-09",
+     "source": "https://thetechsignal.co/2026/10/22/tesla-q3-2026-results/"
+    }
+   ],
+   "production": [
+    {
+     "period": "2023-Q1",
+     "metric": "Vehicle production",
+     "value": 440808,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q1",
+     "metric": "Vehicle deliveries",
+     "value": 422875,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q1",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 3.889,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q2",
+     "metric": "Vehicle production",
+     "value": 479700,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q2",
+     "metric": "Vehicle deliveries",
+     "value": 466140,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q2",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 3.653,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q3",
+     "metric": "Vehicle production",
+     "value": 430488,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q3",
+     "metric": "Vehicle deliveries",
+     "value": 435059,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q3",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 3.98,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q4",
+     "metric": "Vehicle production",
+     "value": 494989,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q4",
+     "metric": "Vehicle deliveries",
+     "value": 484507,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023-Q4",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 3.202,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2024-Q1",
+     "metric": "Vehicle production",
+     "value": 433371,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043432/exhibit.htm"
+    },
+    {
+     "period": "2024-Q1",
+     "metric": "Vehicle deliveries",
+     "value": 386810,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043432/exhibit.htm"
+    },
+    {
+     "period": "2024-Q1",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 4.1,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043432/exhibit.htm"
+    },
+    {
+     "period": "2024-Q2",
+     "metric": "Vehicle production",
+     "value": 410831,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043432/exhibit.htm"
+    },
+    {
+     "period": "2024-Q2",
+     "metric": "Vehicle deliveries",
+     "value": 443956,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043432/exhibit.htm"
+    },
+    {
+     "period": "2024-Q2",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 9.4,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043432/exhibit.htm"
+    },
+    {
+     "period": "2024-Q3",
+     "metric": "Vehicle production",
+     "value": 469796,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043432/exhibit.htm"
+    },
+    {
+     "period": "2024-Q3",
+     "metric": "Vehicle deliveries",
+     "value": 462890,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043432/exhibit.htm"
+    },
+    {
+     "period": "2024-Q3",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 6.9,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043432/exhibit.htm"
+    },
+    {
+     "period": "2024-Q4",
+     "metric": "Vehicle production",
+     "value": 459445,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2024-Q4",
+     "metric": "Vehicle deliveries",
+     "value": 495570,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2024-Q4",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 11.0,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q1",
+     "metric": "Vehicle production",
+     "value": 362615,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q1",
+     "metric": "Vehicle deliveries",
+     "value": 336681,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q1",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 10.4,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q2",
+     "metric": "Vehicle production",
+     "value": 410244,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q2",
+     "metric": "Vehicle deliveries",
+     "value": 384122,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q2",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 9.6,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q3",
+     "metric": "Vehicle production",
+     "value": 447450,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q3",
+     "metric": "Vehicle deliveries",
+     "value": 497099,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q3",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 12.5,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm"
+    },
+    {
+     "period": "2025-Q4",
+     "metric": "Vehicle production",
+     "value": 434358,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2025-Q4",
+     "metric": "Vehicle deliveries",
+     "value": 418227,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2025-Q4",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 14.2,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q1",
+     "metric": "Vehicle production",
+     "value": 408386,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q1",
+     "metric": "Vehicle deliveries",
+     "value": 358023,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q1",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 8.8,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q2",
+     "metric": "Vehicle production",
+     "value": 451758,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q2",
+     "metric": "Vehicle deliveries",
+     "value": 480126,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q2",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 13.5,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q3",
+     "metric": "Vehicle production",
+     "value": 464391,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q3",
+     "metric": "Vehicle deliveries",
+     "value": 486532,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2026-Q3",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 13.7,
+     "source": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+     "period": "2023",
+     "metric": "Vehicle production",
+     "value": 1845985,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023",
+     "metric": "Vehicle deliveries",
+     "value": 1808581,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2023",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 14.724,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024007073/tsla-ex99_1.htm"
+    },
+    {
+     "period": "2024",
+     "metric": "Vehicle production",
+     "value": 1773443,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+    },
+    {
+     "period": "2024",
+     "metric": "Vehicle deliveries",
+     "value": 1789226,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+    },
+    {
+     "period": "2024",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 31.4,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+    },
+    {
+     "period": "2025",
+     "metric": "Vehicle production",
+     "value": 1654667,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+    },
+    {
+     "period": "2025",
+     "metric": "Vehicle deliveries",
+     "value": 1636129,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+    },
+    {
+     "period": "2025",
+     "metric": "Energy storage deployed (GWh)",
+     "value": 46.7,
+     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-04",
+     "title": "Tesla to deliver assisted driving upgrade in China (Reuters)",
+     "url": "https://www.investing.com/news/stock-market-news/tesla-to-deliver-assisted-driving-upgrade-in-china-5066884"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "2026 annual shareholder meeting at Giga Texas: chair says no merger agreement yet",
+     "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+    },
+    {
+     "date": "2026-11-12",
+     "title": "SpaceX, Tesla merger talks advance toward record deal (Bloomberg)",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-12/spacex-and-tesla-talks-on-record-merger-are-said-to-progress"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "Q3 2026 results: revenue $28.0B, GAAP net income $787M, FCF $1.5B",
+     "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
+    },
+    {
+     "date": "2026-10-02",
+     "title": "Q3 2026 production 464,391 and deliveries 486,532",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/0001628280-26-064366-index.htm"
+    }
+   ],
+   "shares_outstanding": 3952757946,
+   "shares_outstanding_date": "2026-10-15"
+  },
+  {
+   "id": "xai",
+   "name": "xAI",
+   "public": false,
+   "ticker": null,
+   "exchange": null,
+   "status_note": "Wholly owned SpaceX subsidiary since 2026-02-02 (all-stock, 0.1433 SpaceX shares per xAI share; xAI valued at $250B); now reported as SpaceX's Super Intelligence (SI) segment (branded SpaceXSI; figures include X, and Cursor from 2026-08-14), so the valuation below is its last standalone one.",
+   "valuation": {
+    "value": 250000000000,
+    "currency": "USD",
+    "date": "2026-02-02",
+    "basis": "merger into SpaceX",
+    "source": "https://www.cnbc.com/2026/02/03/muskonomy-shakeup-spacex-valuation-after-xai-merger-nears-tesla.html"
+   },
+   "valuation_history": [
+    {
+     "date": "2024-05",
+     "value": 24000000000,
+     "basis": "funding round (Series B, post-money)",
+     "source": "https://www.nbcnews.com/business/business-news/elon-musks-ai-startup-now-valued-24-billion-fresh-funding-rcna154171"
+    },
+    {
+     "date": "2024-12",
+     "value": 50000000000,
+     "basis": "funding round (Series C, reported ~$50B; later filings cite ~$45B)",
+     "source": "https://techcrunch.com/?p=2922142"
+    },
+    {
+     "date": "2025-03",
+     "value": 80000000000,
+     "basis": "X merger",
+     "source": "https://fidelity.com/news/article/default/202503290125RTRSNEWSCOMBINED_L3N3QB1KK_1"
+    },
+    {
+     "date": "2025-09",
+     "value": 200000000000,
+     "basis": "funding round (reported; Musk denied raising)",
+     "source": "https://www.bloomberg.com/news/articles/2025-09-19/musk-s-xai-raises-10-billion-at-200-billion-valuation"
+    },
+    {
+     "date": "2026-01",
+     "value": 230000000000,
+     "basis": "funding round (Series E $20B, reported valuation)",
+     "source": "https://www.theweek.in/news/biz-tech/2026/01/07/new-20-billion-series-e-funding-lifts-value-of-elon-musk-led-x-ai.amp.html"
+    },
+    {
+     "date": "2026-02",
+     "value": 250000000000,
+     "basis": "merger into SpaceX",
+     "source": "https://www.cnbc.com/2026/02/03/muskonomy-shakeup-spacex-valuation-after-xai-merger-nears-tesla.html"
+    }
+   ],
+   "annual": [
+    {
+     "year": 2023,
+     "revenue": 2961000000,
+     "net_income": null,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": null,
+     "cash": null,
+     "estimate": false,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "year": 2024,
+     "revenue": 2620000000,
+     "net_income": null,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": null,
+     "cash": null,
+     "estimate": false,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "year": 2025,
+     "revenue": 3201000000,
+     "net_income": null,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": 12727000000,
+     "cash": null,
+     "estimate": false,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "revenue": 813000000,
+     "net_income": null,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": null,
+     "cash": null,
+     "gross_margin": null,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    },
+    {
+     "period": "2026-Q1",
+     "revenue": 818000000,
+     "net_income": null,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": null,
+     "cash": null,
+     "gross_margin": null,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "period": "2026-Q2",
+     "revenue": 2561000000,
+     "net_income": null,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": 15828000000,
+     "cash": null,
+     "gross_margin": null,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/earningsreleaseq22608042.htm"
+    },
+    {
+     "period": "2026-Q3",
+     "revenue": 7560000000,
+     "net_income": null,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": 16444000000,
+     "cash": null,
+     "gross_margin": null,
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    }
+   ],
+   "kpis": [
+    {
+     "label": "SI segment operating income",
+     "value": -6355000000,
+     "unit": "USD",
+     "date": "2025",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "SI segment operating income",
+     "value": 431000000,
+     "unit": "USD",
+     "date": "2026-Q3",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "SI segment adjusted EBITDA",
+     "value": 4953000000,
+     "unit": "USD",
+     "date": "2026-Q3",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Cash burn (press estimate, from draft S-1)",
+     "value": 14000000000,
+     "unit": "USD",
+     "date": "2025",
+     "source": "https://www.techtimes.com/articles/316724/20260516/spacex-files-largest-ipo-ever-while-absorbing-494-billion-loss-its-xai-merger.htm"
+    },
+    {
+     "label": "GPUs (company claim, H100 equivalents)",
+     "value": 1000000,
+     "unit": "H100-equivalent GPUs",
+     "date": "2025-12",
+     "source": "https://spacexsi.com/news/series-e"
+    },
+    {
+     "label": "GPUs leased to Anthropic (Colossus I and II)",
+     "value": 325000,
+     "unit": "GPUs",
+     "date": "2026-06",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "AI compute capacity (nameplate)",
+     "value": 1.7,
+     "unit": "GW",
+     "date": "2026-09-30",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Grok AI-feature monthly active users",
+     "value": 117000000,
+     "unit": "MAU",
+     "date": "2026-03-31",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "X + Grok monthly active users",
+     "value": 550000000,
+     "unit": "MAU",
+     "date": "2026-03-31",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "Paid subscribers (X Premium + SuperGrok)",
+     "value": 6300000,
+     "unit": "subscribers",
+     "date": "2026-03-31",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    }
+   ],
+   "production": [],
+   "news": [
+    {
+     "date": "2026-12-01",
+     "title": "SpaceX signs up to $51.3B Apollo GPU finance lease for SI compute",
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "Cursor renamed Grok Build",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cursor-name-gone-spacex-just-180245367.html"
+    },
+    {
+     "date": "2026-11-20",
+     "title": "SpaceXSI files defence in UK lawmaker's lawsuit over Grok-generated images",
+     "url": "https://www.claimsjournal.com/news/national/2026/11/20/341435.htm"
+    },
+    {
+     "date": "2026-11",
+     "title": "Security firm finds ~35,000 Grok Build apps publicly exposed",
+     "url": "https://thenextweb.com/news/grok-build-apps-exposed-claroc-spacexsi"
+    },
+    {
+     "date": "2026-10-26",
+     "title": "SpaceX commits to ~$40B GPU finance lease with Apollo",
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm"
+    },
+    {
+     "date": "2026-10-20",
+     "title": "SI segment revenue $7.6B in Q3 (+830% y/y), first operating profit",
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    }
+   ]
+  },
+  {
+   "id": "x",
+   "name": "X",
+   "public": false,
+   "ticker": null,
+   "exchange": null,
+   "status_note": "Taken private by Musk in Oct 2022, merged into xAI on 2025-03-28 (valued at $33B equity), and an indirect SpaceX subsidiary since xAI joined SpaceX on 2026-02-02; no standalone valuation since.",
+   "valuation": {
+    "value": 33000000000,
+    "currency": "USD",
+    "date": "2025-03-28",
+    "basis": "merger into xAI ($45B less $12B debt)",
+    "source": "https://fidelity.com/news/article/default/202503290125RTRSNEWSCOMBINED_L3N3QB1KK_1"
+   },
+   "valuation_history": [
+    {
+     "date": "2022-10",
+     "value": 44000000000,
+     "basis": "take-private purchase",
+     "source": "https://fidelity.com/news/article/default/202503290125RTRSNEWSCOMBINED_L3N3QB1KK_1"
+    },
+    {
+     "date": "2024-08",
+     "value": 9400000000,
+     "basis": "Fidelity fund markdown (-78.7%)",
+     "source": "https://techcrunch.com/2024/09/29/fidelity-has-cut-xs-value-by-79-since-musk-purchase/"
+    },
+    {
+     "date": "2025-03",
+     "value": 33000000000,
+     "basis": "merger into xAI",
+     "source": "https://fidelity.com/news/article/default/202503290125RTRSNEWSCOMBINED_L3N3QB1KK_1"
+    }
+   ],
+   "annual": [
+    {
+     "year": 2024,
+     "revenue": 2700000000,
+     "net_income": null,
+     "free_cash_flow": null,
+     "operating_cash_flow": null,
+     "capex": null,
+     "cash": null,
+     "estimate": true,
+     "source": "https://www.bloomberg.com/news/articles/2025-01-30/x-s-post-musk-financials-signal-recovery-in-2024-after-slide/"
+    }
+   ],
+   "quarterly": [],
+   "kpis": [
+    {
+     "label": "X advertising revenue (audited)",
+     "value": 2323000000,
+     "unit": "USD",
+     "date": "2023",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "X advertising revenue (audited)",
+     "value": 1728000000,
+     "unit": "USD",
+     "date": "2024",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "X advertising revenue (audited)",
+     "value": 1844000000,
+     "unit": "USD",
+     "date": "2025",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "X advertising revenue (audited)",
+     "value": 538000000,
+     "unit": "USD",
+     "date": "2026-Q3",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+     "label": "Adjusted EBITDA (press estimate)",
+     "value": 1200000000,
+     "unit": "USD",
+     "date": "2024",
+     "source": "https://www.bloomberg.com/news/articles/2025-01-30/x-s-post-musk-financials-signal-recovery-in-2024-after-slide/"
+    },
+    {
+     "label": "X Premium paid subscribers",
+     "value": 4400000,
+     "unit": "subscribers",
+     "date": "2026-03-31",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    },
+    {
+     "label": "X + Grok monthly active users",
+     "value": 550000000,
+     "unit": "MAU",
+     "date": "2026-03-31",
+     "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+    }
+   ],
+   "production": [],
+   "news": [
+    {
+     "date": "2026-12",
+     "title": "Report: US banks shared applicants' data with tracking tools from X and others",
+     "url": "https://benzinga.com/markets/tech/26/12/63901650/meta-iphone-nvidia-ai-tsmc"
+    },
+    {
+     "date": "2026-10-19",
+     "title": "Virginia Attorney General sends notice of violation to X Corp. and SpaceXAI over Grok explicit images",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+     "date": "2026-10-13",
+     "title": "X Premium, Grok and Cursor bundled into one subscription",
+     "url": "https://en.wikipedia.org/wiki/SpaceXAI"
+    }
+   ]
+  },
+  {
+   "id": "neuralink",
+   "name": "Neuralink",
+   "public": false,
+   "ticker": null,
+   "exchange": null,
+   "status_note": "Independent private company with Musk as CEO; last priced round was the June 2025 Series E ($650M at ~$9B pre-money); no 2026 priced round confirmed.",
+   "valuation": {
+    "value": 9000000000,
+    "currency": "USD",
+    "date": "2025-06-02",
+    "basis": "funding round (Series E, pre-money)",
+    "source": "https://techcrunch.com/2025/06/02/elon-musks-neuralink-closes-a-650m-series-e/"
+   },
+   "valuation_history": [
+    {
+     "date": "2025-06",
+     "value": 9000000000,
+     "basis": "funding round (Series E, pre-money)",
+     "source": "https://techcrunch.com/2025/06/02/elon-musks-neuralink-closes-a-650m-series-e/"
+    }
+   ],
+   "annual": [],
+   "quarterly": [],
+   "kpis": [
+    {
+     "label": "Implanted participants (official)",
+     "value": 21,
+     "unit": "patients",
+     "date": "2026-01-28",
+     "source": "https://finance.yahoo.com/news/elon-musks-neuralink-says-21-182925000.html"
+    },
+    {
+     "label": "Implanted participants (more than, reported)",
+     "value": 30,
+     "unit": "patients",
+     "date": "2026-11-25",
+     "source": "https://www.bloomberg.com/news/articles/2026-11-25/neuralink-gets-clearance-for-brain-implant-trial-in-als-patients"
+    }
+   ],
+   "production": [],
+   "news": [
+    {
+     "date": "2026-12-03",
+     "title": "Musk says first Blindsight implant is 'coming soon'",
+     "url": "https://tech.yahoo.com/science/articles/neuralink-blindsight-implant-coming-soon-192948903.html"
+    },
+    {
+     "date": "2026-11-25",
+     "title": "FDA clears Neuralink pivotal LINK trial in ALS patients",
+     "url": "https://www.mobihealthnews.com/news/neuralink-receives-fda-approval-launch-pivotal-brain-implant-trial-als"
+    },
+    {
+     "date": "2026-11-25",
+     "title": "Neuralink gets clearance for brain implant trial in ALS patients (Bloomberg)",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-25/neuralink-gets-clearance-for-brain-implant-trial-in-als-patients"
+    }
+   ]
+  },
+  {
+   "id": "boring",
+   "name": "The Boring Company",
+   "public": false,
+   "ticker": null,
+   "exchange": null,
+   "status_note": "Independent private company; raised a $3B Series D led by UAE investors at a $23B valuation in Sept 2026.",
+   "valuation": {
+    "value": 23000000000,
+    "currency": "USD",
+    "date": "2026-09-10",
+    "basis": "funding round (Series D)",
+    "source": "https://www.cnbc.com/2026/09/10/elon-musk-boring-co-uae-valuation.html"
+   },
+   "valuation_history": [
+    {
+     "date": "2022-04",
+     "value": 5675000000,
+     "basis": "funding round (Series C)",
+     "source": "https://www.cnbc.com/2022/04/21/elon-musks-boring-company-hits-5point7-billion-valuation.html"
+    },
+    {
+     "date": "2026-09",
+     "value": 23000000000,
+     "basis": "funding round (Series D)",
+     "source": "https://www.cnbc.com/2026/09/10/elon-musk-boring-co-uae-valuation.html"
+    }
+   ],
+   "annual": [],
+   "quarterly": [],
+   "kpis": [
+    {
+     "label": "Vegas Loop passengers (cumulative, more than)",
+     "value": 4000000,
+     "unit": "passengers",
+     "date": "2026-12",
+     "source": "https://www.boringcompany.com/vegas-loop"
+    },
+    {
+     "label": "Vegas Loop stations operating",
+     "value": 14,
+     "unit": "stations",
+     "date": "2026-12",
+     "source": "https://www.boringcompany.com/vegas-loop"
+    },
+    {
+     "label": "Vegas Loop stations approved",
+     "value": 123,
+     "unit": "stations",
+     "date": "2026-12",
+     "source": "https://www.boringcompany.com/vegas-loop"
+    },
+    {
+     "label": "Vegas Loop tunnel approved",
+     "value": 68,
+     "unit": "miles",
+     "date": "2026-12",
+     "source": "https://www.boringcompany.com/vegas-loop"
+    },
+    {
+     "label": "Vegas Loop passengers during SEMA show week",
+     "value": 127566,
+     "unit": "passengers",
+     "date": "2026-11",
+     "source": "https://www.basenor.com/blogs/news/vegas-loop-at-sema-2026-5-numbers-that-tell-the-story"
+    }
+   ],
+   "production": [],
+   "news": [
+    {
+     "date": "2026-12-01",
+     "title": "Boring Company prepares to dig toward Nashville's airport",
+     "url": "https://teslanorth.com/2026/12/01/boring-company-prepares-to-dig-toward-nashvilles-airport/"
+    },
+    {
+     "date": "2026-11-18",
+     "title": "Third Prufrock machine arrives in Nashville; 40-year airport agreement signed",
+     "url": "https://teslanorth.com/2026/11/18/boring-company-nashville-third-prufrock-machine/"
+    },
+    {
+     "date": "2026-11",
+     "title": "Vegas Loop carries 127,566 passengers during SEMA 2026",
+     "url": "https://www.basenor.com/blogs/news/vegas-loop-at-sema-2026-5-numbers-that-tell-the-story"
+    }
+   ]
+  }
+ ]
+}
