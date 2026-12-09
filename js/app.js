@@ -120,7 +120,7 @@ async function createMap() {
   map = new maplibregl.Map({
     container: 'map',
     center: [-35, 28],
-    zoom: 1.7,
+    zoom: innerWidth <= 760 ? 0.9 : 1.7, // phones: refined to fit the free area once the map is ready
     maxPitch: 75,
     attributionControl: { compact: true },
     style: await buildStyle(),
@@ -407,9 +407,12 @@ export function selectSite(id, { fly = true } = {}) {
   if (!s) return;
   S.selected = id;
   map.getSource('selected')?.setData({ type: 'FeatureCollection', features: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [s.lon, s.lat] }, properties: {} }] });
-  if (fly) flyTo(s.lon, s.lat, zoomFor(s));
+  // a link or search hit for a hidden company (e.g. a plug-in that is off) switches it on
+  if (!S.filters.companies.has(s.company)) { S.filters.companies.add(s.company); renderFilters(); refreshAll(); }
   history.replaceState(null, '', `#site=${encodeURIComponent(id)}`);
+  // open the panel first, so the flight uses the final padding and is not cut short by the panel easing
   panels.showSite(s);
+  if (fly) flyTo(s.lon, s.lat, zoomFor(s));
 }
 
 function zoomFor(s) {
@@ -424,13 +427,33 @@ export function flyTo(lon, lat, zoom = 13) {
 
 /** Keep the map centred in the area not covered by the floating panels. */
 function viewPadding() {
-  if (innerWidth <= 760) return { left: 0, right: 0, top: 60, bottom: innerHeight * 0.5 };
   const b = document.body.classList;
+  if (innerWidth <= 760) {
+    // Phones: panels are sheets over the map. Only keep the globe clear of what is actually open,
+    // otherwise the centre sits in the top half and the globe gets cut off at the top.
+    const top = (document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 52) + 8;
+    const tl = document.querySelector('.timeline')?.getBoundingClientRect();
+    let bottom = tl ? innerHeight - tl.top + 8 : 64;
+    if (!b.contains('side-collapsed')) bottom = Math.max(bottom, innerHeight - document.getElementById('side').offsetTop + 8);
+    return { left: 0, right: 0, top, bottom: Math.min(bottom, innerHeight * 0.6) };
+  }
   const side = b.contains('side-collapsed') ? 0 : document.getElementById('side').offsetWidth + 12;
   const layers = b.contains('layers-collapsed') ? 0 : document.getElementById('layers').offsetWidth + 12;
   return { left: layers, right: side, top: 70, bottom: 76 };
 }
-function updatePadding() { if (map) map.easeTo({ padding: viewPadding(), duration: 300 }); }
+/** Zoom at which the whole globe fits the free area (globe radius ≈ 512·2^z / 2π px). */
+function globeFitZoom(pad) {
+  const free = Math.min(innerWidth - pad.left - pad.right, innerHeight - pad.top - pad.bottom);
+  return Math.log2((free * 0.4) / (512 / (2 * Math.PI)));
+}
+function updatePadding() {
+  if (!map) return;
+  const padding = viewPadding();
+  const opts = { padding, duration: 300 };
+  // On phones, while looking at the whole globe, shrink it to fit above an opened panel.
+  if (innerWidth <= 760 && map.getZoom() < 2.6) opts.zoom = Math.min(globeFitZoom(padding), 1.7);
+  map.easeTo(opts);
+}
 
 function clearSelection() {
   S.selected = null;
@@ -757,6 +780,7 @@ async function boot() {
   const onReady = () => {
     if (ready) return; ready = true;
     map.setPadding(viewPadding());
+    if (innerWidth <= 760) map.setZoom(Math.min(globeFitZoom(viewPadding()), 1.7));
     addEventListener('resize', updatePadding);
     addLayers();
     applyBase();

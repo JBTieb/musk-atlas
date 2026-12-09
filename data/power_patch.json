@@ -354,6 +354,22 @@
     "https://www.techradar.com/pro/we-are-going-to-push-the-limits-of-physics-in-compute-elon-musk-wants-texas-terafab-plant-to-produce-one-terawatt-of-computing-power-each-year-and-build-a-global-robot-population-using-tesla-and-spacex-tech",
     "https://electrek.co/2026/08/06/tesla-spacex-terafab-grimes-county-16-8-billion/"
    ]
+  },
+  "tesla-mufasa-vlissingen": {
+   "kind": "storage",
+   "source_type": "battery",
+   "current_mw": 0,
+   "target_mw": 1400,
+   "target_date": "H1 2027",
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "note": "MWh of Megapack storage (350 MW for ~4 h); not yet operating.",
+   "estimate": false,
+   "sources": [
+    "https://teslanorth.com/2026/12/08/tesla-is-installing-372-megapacks-at-a-dutch-port/",
+    "https://driveteslacanada.ca/news/tesla-megapack-mufasa-vlissingen-netherlands/",
+    "https://news.eneco.com/lion-storages-mufasa-accelerates-the-dutch-energy-storage-market/"
+   ]
   }
  }
 }

@@ -1875,6 +1875,51 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Tesla_Robotaxi"
    ]
+  },
+  {
+   "id": "tesla-mufasa-vlissingen",
+   "name": "Mufasa battery park (Tesla Megapacks)",
+   "company": "tesla",
+   "category": "power",
+   "status": "construction",
+   "lat": 51.4449,
+   "lon": 3.6957,
+   "precision": "approx",
+   "city": "Vlissingen",
+   "region": "Zeeland",
+   "country": "Netherlands",
+   "announced": 2024,
+   "opened": null,
+   "expected": "H1 2027",
+   "summary": "The largest battery in the Netherlands, in the Vlissingen-Oost port area (Achterduinweg 2). Tesla supplies 372 Megapack 2 XL units and is the EPC contractor (SPIE builds); the park is owned by Lion Storage (Return), financed with Macquarie Capital and TINC, and Eneco helps run it. About 350 MW for four hours. Construction started in November 2025.",
+   "stats": [
+    {
+     "label": "Megapacks",
+     "value": "372 × Megapack 2 XL"
+    },
+    {
+     "label": "Power / energy",
+     "value": "350 MW / 1.4 GWh (Return lists 364 MW / 1,457 MWh)"
+    },
+    {
+     "label": "Project value",
+     "value": "> €350M"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-08",
+     "title": "Tesla is installing 372 Megapacks at a Dutch port",
+     "url": "https://teslanorth.com/2026/12/08/tesla-is-installing-372-megapacks-at-a-dutch-port/"
+    }
+   ],
+   "sources": [
+    "https://teslanorth.com/2026/12/08/tesla-is-installing-372-megapacks-at-a-dutch-port/",
+    "https://driveteslacanada.ca/news/tesla-megapack-mufasa-vlissingen-netherlands/",
+    "https://news.eneco.com/lion-storages-mufasa-accelerates-the-dutch-energy-storage-market/",
+    "https://solarmagazine.nl/nieuws-zonne-energie/i42205/startschot-in-vlissingen-voor-bouw-grootste-batterij-van-nederland",
+    "https://zoek.officielebekendmakingen.nl/gmb-2024-343323.pdf"
+   ]
   }
  ]
 }
