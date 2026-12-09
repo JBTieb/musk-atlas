@@ -15,6 +15,8 @@ This weekly pass covers what no free API provides: new or changed sites, new fin
      delivery reports, Starlink subscriber milestones, valuation events (tender offers, funding rounds,
      market-cap changes for listed companies), corporate events (mergers, listings).
    - Major news per site (max 5 per site, newest first) and per company (max 6).
+   - Large Megapack projects at customer sites (≥ 100 MWh; Tesla as supplier or EPC), added as Tesla
+     `power` sites with the owner named in the summary, plus a `storage` entry in `power_patch.json`.
    - Energy: new power figures per site (turbines, grid connections, data-centre MW, Megapack/cell
      factory output), storage deployments, compute-power totals, and new or revised goals.
 4. Edit only `data/sites/*.json`, `data/plugins/*.json`, `data/financials.json`, `data/power_patch.json`, `data/energy.json`, `data/changelog.json` (and `data/config.json`
