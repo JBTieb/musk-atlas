@@ -42,10 +42,37 @@ def load(path):
         return None
 
 
+def plugin_docs():
+    """(rel path, doc) for every plugin listed in config.json; registers plugin company ids."""
+    out = []
+    for p in (load(DATA / "config.json") or {}).get("plugins", []):
+        path = DATA / p.get("file", "")
+        if not path.is_file():
+            err(f"config lists missing plugin file {p.get('file')}")
+            continue
+        doc = load(path)
+        if not doc:
+            continue
+        co = doc.get("company") or {}
+        if not co.get("id") or not co.get("name") or not re.match(r"^#[0-9a-fA-F]{6}$", str(co.get("color", ""))):
+            err(f"{p['file']}: company needs id, name and a #rrggbb color")
+            continue
+        if co["id"] in COMPANIES and co["id"] not in PLUGIN_IDS:
+            err(f"{p['file']}: plugin id {co['id']!r} clashes with a built-in company")
+        COMPANIES.add(co["id"])
+        PLUGIN_IDS.add(co["id"])
+        out.append((p["file"], doc))
+    return out
+
+
+PLUGIN_IDS = set()
+PLUGINS = plugin_docs()
+
+
 def check_sites():
     config = load(DATA / "config.json") or {}
     ids = SITE_IDS
-    for rel in config.get("site_files", []):
+    for rel in config.get("site_files", []) + [rel for rel, _ in PLUGINS]:
         path = DATA / rel
         if not path.exists():
             err(f"config lists missing file {rel}")
@@ -82,7 +109,7 @@ def check_sites():
                 v = s.get(y)
                 if v is not None and not (isinstance(v, int) and 1990 <= v <= 2040):
                     err(f"{where}: bad {y} {v!r}")
-            if s.get("status") == "operational" and not s.get("opened") and s.get("category") != "ground-station":
+            if s.get("status") == "operational" and not s.get("opened") and s.get("category") not in ("ground-station", "retail"):
                 warn(f"{where}: operational without 'opened' year (timeline will only show it today)")
             if s.get("opened") and s.get("announced") and s["announced"] > s["opened"]:
                 warn(f"{where}: announced after opened")
@@ -106,7 +133,11 @@ def check_financials():
     doc = load(path)
     if not doc:
         return 0
-    for c in doc.get("companies", []):
+    companies = list(doc.get("companies", []))
+    for rel, pdoc in PLUGINS:
+        if pdoc.get("financials"):
+            companies.append({**pdoc["financials"], "id": pdoc["company"]["id"]})
+    for c in companies:
         cid = c.get("id")
         if cid not in COMPANIES:
             err(f"financials: bad company id {cid!r}")
@@ -123,7 +154,7 @@ def check_financials():
         v = c.get("valuation") or {}
         if v.get("value") is not None and v["value"] < 1e6:
             warn(f"financials {cid}: valuation {v['value']} looks too small (plain USD expected)")
-    return len(doc.get("companies", []))
+    return len(companies)
 
 
 def check_changelog():

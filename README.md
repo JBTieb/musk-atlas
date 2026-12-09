@@ -3,6 +3,7 @@
 Independent world map of the infrastructure behind SpaceX, Starlink, Tesla, xAI, X, Neuralink and
 The Boring Company — what is built, under construction and planned — with live launches, the Starlink
 constellation, Tesla Superchargers, financials and a private local portfolio tracker.
+Plug-in layers add other companies on top (currently High Tide / Canna Cabana), switched off by default.
 
 Not affiliated with any of these companies. Not investment advice.
 
@@ -32,6 +33,7 @@ python scripts/validate_data.py       # check curated data
 - `index.html`, `css/`, `js/` — static site (MapLibre GL 5 globe, satellite.js)
 - `js/basemap-dark.json` — OpenFreeMap dark style, recoloured at runtime
 - `data/sites/*.json` — curated sites (schema: `docs/DATA_SCHEMA.md`)
+- `data/plugins/*.json` — plug-in companies (sites + financials); `scripts/hightide_stores.py` merges the Canna Cabana store list
 - `data/financials.json`, `data/changelog.json`, `data/config.json`
 - `scripts/fetch_live.mjs` — live feed fetcher; `scripts/validate_data.py` — schema checks
 

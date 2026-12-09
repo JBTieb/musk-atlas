@@ -1,6 +1,6 @@
 // Musk Atlas — main: data loading, globe, layers, timeline, search.
 
-import { COMPANIES, COMPANY_ORDER, STATUSES, STATUS_ORDER, CATEGORIES, CATEGORY_SCALE, iconId, iconUrl, registerIcons } from './meta.js';
+import { COMPANIES, COMPANY_ORDER, PLUGINS, addCompany, STATUSES, STATUS_ORDER, CATEGORIES, CATEGORY_SCALE, iconId, iconUrl, registerIcons } from './meta.js';
 import * as fmt from './format.js';
 import * as starlink from './starlink.js';
 import { initPanels } from './panels.js';
@@ -387,6 +387,7 @@ function refreshAll() {
   refreshSuperchargers();
   refreshStarlink();
   refreshPads();
+  renderTicker();
   saveView();
 }
 
@@ -446,10 +447,25 @@ function toggleRow({ id, label, checked, color, img, count, hint }) {
   </label>`;
 }
 
+function fitCompany(co) {
+  const pts = S.sites.filter(s => s.company === co);
+  if (!pts.length) return;
+  const b = new maplibregl.LngLatBounds();
+  for (const s of pts) b.extend([s.lon, s.lat]);
+  map.fitBounds(b, { padding: 60, maxZoom: 6, duration: 1600 });
+}
+
 function renderFilters() {
   const fc = document.getElementById('f-companies');
-  fc.innerHTML = COMPANY_ORDER.map(c => toggleRow({ id: c, label: COMPANIES[c].name, checked: S.filters.companies.has(c), color: COMPANIES[c].color, img: iconUrl(c, 'operational'), count: 0 })).join('');
-  fc.onchange = e => { const id = e.target.dataset.id; e.target.checked ? S.filters.companies.add(id) : S.filters.companies.delete(id); refreshAll(); };
+  const coRow = c => toggleRow({ id: c, label: COMPANIES[c].name, checked: S.filters.companies.has(c), color: COMPANIES[c].color, img: iconUrl(c, 'operational'), count: 0, hint: S.plugins?.find(p => p.company.id === c)?.company.hint });
+  fc.innerHTML = COMPANY_ORDER.filter(c => !PLUGINS.has(c)).map(coRow).join('')
+    + (PLUGINS.size ? `<div class="toggle-sub">Plug-ins · other companies</div>${[...PLUGINS].map(coRow).join('')}` : '');
+  fc.onchange = e => {
+    const id = e.target.dataset.id;
+    e.target.checked ? S.filters.companies.add(id) : S.filters.companies.delete(id);
+    refreshAll();
+    if (e.target.checked && PLUGINS.has(id)) fitCompany(id); // show where a newly enabled overlay lives
+  };
 
   const fs = document.getElementById('f-status');
   fs.innerHTML = STATUS_ORDER.map(s => toggleRow({ id: s, label: STATUSES[s].name, checked: S.filters.statuses.has(s), img: iconUrl('spacex', s), count: 0 })).join('');
@@ -602,7 +618,7 @@ function initSearch() {
 export function renderTicker() {
   const items = [];
   const q = S.quotes?.quotes ?? {};
-  for (const co of ['spacex', 'tesla']) {
+  for (const co of ['spacex', 'tesla', ...[...PLUGINS].filter(c => S.filters.companies.has(c))]) {
     const qq = q[co];
     if (qq) items.push({ k: `${qq.symbol}`, v: `${fmt.price(qq.price, qq.currency)} <span class="${qq.change_pct >= 0 ? 'up' : 'down'}">${fmt.pct(qq.change_pct)}</span>`, tab: 'markets', co });
     else {
@@ -617,7 +633,7 @@ export function renderTicker() {
   }
   if (starlink.count()) items.push({ k: 'Starlink sats', v: starlink.count().toLocaleString('en-US'), tab: null });
   if (S.sc?.totals) items.push({ k: 'Superchargers', v: S.sc.totals.sites_open.toLocaleString('en-US'), tab: null, live: 'superchargers' });
-  items.push({ k: 'Sites tracked', v: S.sites.length, tab: null });
+  items.push({ k: 'Sites tracked', v: S.sites.filter(s => !PLUGINS.has(s.company)).length, tab: null });
   const el = document.getElementById('ticker');
   el.innerHTML = items.map((it, i) => `<div class="tick"><button data-i="${i}"><div class="k">${it.k}</div><div class="v">${it.v}</div></button></div>`).join('');
   el.onclick = e => {
@@ -699,10 +715,14 @@ function wireMap() {
 // ---------------------------------------------------------------- boot
 let panels;
 async function boot() {
+  // Plugins register their company before the saved view and the map icons are read.
+  const config = await getJson('config.json', { site_files: [] });
+  const plugins = (await Promise.all((config.plugins ?? []).map(p => getJson(p.file)))).filter(p => p?.company?.id);
+  for (const p of plugins) addCompany(p.company.id, p.company);
+  S.plugins = plugins;
   loadView();
   wireCollapse();
   await createMap();
-  const config = await getJson('config.json', { site_files: [] });
   const [siteFiles, fin, changelog, meta, quotes, launches] = await Promise.all([
     Promise.all(config.site_files.map(f => getJson(f, { sites: [] }))),
     getJson('financials.json'),
@@ -713,7 +733,7 @@ async function boot() {
   ]);
   const [energy, powerPatch] = await Promise.all([getJson('energy.json'), getJson('power_patch.json')]);
   const seen = new Set();
-  for (const f of siteFiles) {
+  for (const f of [...siteFiles, ...plugins]) {
     for (const s of f?.sites ?? []) {
       if (seen.has(s.id) || !COMPANIES[s.company]) continue;
       if (!CATEGORIES[s.category]) s.category = 'other';
@@ -724,6 +744,7 @@ async function boot() {
   }
   for (const [id, p] of Object.entries(powerPatch?.sites ?? {})) { const s = S.byId.get(id); if (s) s.power = p; }
   S.energy = energy;
+  if (fin) for (const p of plugins) if (p.financials) fin.companies.push({ ...p.financials, id: p.company.id, plugin: true });
   Object.assign(S, { fin, changelog: changelog ?? { entries: [] }, meta: meta ?? {}, quotes, launches });
 
   panels = initPanels(S, { selectSite, flyTo, openSide, countdown, statusAt, renderTicker });

@@ -132,8 +132,11 @@ export function initPanels(S, api) {
     const el = $('pane-markets');
     if (!list.length) { el.innerHTML = '<div class="empty">Financial data is loading or not available yet.</div>'; return; }
     if (marketCo !== 'compare' && !list.find(c => c.id === marketCo)) marketCo = list[0].id;
-    const chips = list.map(c => `<button class="co-chip ${c.id === marketCo ? 'on' : ''}" data-co="${c.id}"><span class="dot" style="background:${COMPANIES[c.id]?.color ?? '#888'}"></span>${esc(c.name)}</button>`).join('')
-      + `<button class="co-chip ${marketCo === 'compare' ? 'on' : ''}" data-co="compare">Compare all</button>`;
+    const chip = c => `<button class="co-chip ${c.id === marketCo ? 'on' : ''}" data-co="${c.id}"><span class="dot" style="background:${COMPANIES[c.id]?.color ?? '#888'}"></span>${esc(c.name)}</button>`;
+    const musk = list.filter(c => !c.plugin), extra = list.filter(c => c.plugin);
+    const chips = musk.map(chip).join('')
+      + `<button class="co-chip ${marketCo === 'compare' ? 'on' : ''}" data-co="compare">Compare all</button>`
+      + (extra.length ? `<span class="chip-sep" title="Plug-ins: other companies"></span>${extra.map(chip).join('')}` : '');
     el.innerHTML = `<div class="co-chips">${chips}</div><div id="mk-body"></div>
       <p class="sources" style="margin-top:18px">Figures come from public filings, company statements and press reports; estimates are marked. Updated ${esc(S.fin?.updated ?? '—')}. This is an information tool, not investment advice.</p>`;
     el.querySelector('.co-chips').onclick = e => { const b = e.target.closest('[data-co]'); if (b) { marketCo = b.dataset.co; renderMarkets(); } };
@@ -141,7 +144,7 @@ export function initPanels(S, api) {
   }
 
   function renderCompare() {
-    const rows = companies().map(c => ({ c, v: liveValue(c) })).filter(r => r.v).sort((a, b) => b.v.value - a.v.value);
+    const rows = companies().filter(c => !c.plugin).map(c => ({ c, v: liveValue(c) })).filter(r => r.v).sort((a, b) => b.v.value - a.v.value);
     const max = Math.max(...rows.map(r => r.v.value));
     const body = $('mk-body');
     body.innerHTML = `<div class="chart-title">Market cap / latest valuation</div>
@@ -149,7 +152,7 @@ export function initPanels(S, api) {
       <div class="sources" style="margin-top:6px">Combined: <b style="color:var(--text-primary)">${fmt.money(rows.reduce((a, r) => a + r.v.value, 0))}</b>. Private companies use their latest funding or tender valuation.</div>
       <div class="chart-title">Revenue (latest 12 months or fiscal year)</div>
       <table class="data"><thead><tr><th>Company</th><th>Revenue</th><th>Net income</th><th>Free cash flow</th></tr></thead><tbody>
-      ${companies().map(c => { const r = ttm(c, 'revenue'), n = ttm(c, 'net_income'), f = ttm(c, 'free_cash_flow'); return `<tr><td>${esc(c.name)}</td><td>${r ? fmt.money(r.value) + (r.estimate ? '<span class="est">est</span>' : '') : '—'}</td><td>${n ? fmt.money(n.value) : '—'}</td><td>${f ? fmt.money(f.value) : '—'}</td></tr>`; }).join('')}
+      ${companies().filter(c => !c.plugin).map(c => { const r = ttm(c, 'revenue'), n = ttm(c, 'net_income'), f = ttm(c, 'free_cash_flow'); return `<tr><td>${esc(c.name)}</td><td>${r ? fmt.money(r.value) + (r.estimate ? '<span class="est">est</span>' : '') : '—'}</td><td>${n ? fmt.money(n.value) : '—'}</td><td>${f ? fmt.money(f.value) : '—'}</td></tr>`; }).join('')}
       </tbody></table>`;
     body.onclick = e => { const b = e.target.closest('.cmp-row'); if (b) { marketCo = b.dataset.co; renderMarkets(); } };
   }

@@ -17,7 +17,7 @@ All data lives in `data/` as plain UTF-8 JSON (no BOM, no comments). Every file 
 |---|---|---|
 | `id` | string | unique, kebab-case, prefixed by company: `spacex-starbase-launch-site` |
 | `name` | string | common name, e.g. "Starbase — Orbital Launch Pad A" |
-| `company` | enum | `spacex`, `starlink`, `tesla`, `xai`, `x`, `neuralink`, `boring` |
+| `company` | enum | `spacex`, `starlink`, `tesla`, `xai`, `x`, `neuralink`, `boring`, or a plug-in id |
 | `category` | enum | `launch-site`, `landing-site`, `factory`, `hq`, `office`, `r-and-d`, `test-site`, `data-center`, `ground-station`, `power`, `mine-refinery`, `port`, `tunnel`, `clinical`, `retail`, `other` |
 | `status` | enum | `operational`, `construction`, `planned`, `paused`, `closed` |
 | `lat`, `lon` | number | WGS84 decimal degrees, at least 4 decimals where known |
@@ -34,6 +34,24 @@ All data lives in `data/` as plain UTF-8 JSON (no BOM, no comments). Every file 
 | `parent` | string, optional | id of the larger site this belongs to (e.g. a pad inside a launch complex) |
 
 Rules: never invent coordinates. If only the city is known, use the city centre and `"precision": "city"`. Every site needs at least one source URL. Facts must be true as of the `updated` date.
+
+## Plug-ins — `data/plugins/<id>.json`
+
+Overlays for companies that are not Musk companies (e.g. High Tide). Listed in `config.json` under
+`plugins: [{"id": "hightide", "file": "plugins/hightide.json"}]`. Plug-in layers start switched off,
+appear under "Plug-ins" in the layers panel and Markets, and stay out of the Musk combined totals.
+
+```json
+{
+  "updated": "2026-12-09",
+  "company": {"id": "hightide", "name": "High Tide", "short": "High Tide", "color": "#a3d65c", "glyph": "H", "hint": "short layer subtitle"},
+  "sites": [ Site, ... ],
+  "financials": { same shape as one entry of financials.json companies, or null }
+}
+```
+
+Site `company` must equal the plug-in's `company.id`. Pick a colour that stays distinct from the seven
+company colours under colour-blindness simulation. A listed plug-in adds its ticker to `config.json` `tickers`.
 
 ## Financials — `data/financials.json`
 

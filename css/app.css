@@ -114,6 +114,8 @@ body.layers-collapsed .layers-panel { transform: translateX(calc(-100% - 20px));
 .toggle .cnt { font-family: var(--mono); font-size: 11px; color: var(--text-tertiary); }
 .toggle img { width: 18px; height: 18px; }
 .toggle .hint { display: block; font-size: 11px; color: var(--text-tertiary); }
+.toggle-sub { margin: 10px 0 4px; padding-top: 8px; border-top: 1px solid var(--line-soft); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-tertiary); }
+.co-chips .chip-sep { width: 1px; align-self: stretch; background: var(--line-soft); margin: 0 2px; }
 .chip-list { display: flex; flex-wrap: wrap; gap: 5px; }
 .chip { padding: 3px 9px; border-radius: 99px; border: 1px solid var(--line); background: transparent; font-size: 11.5px; color: var(--text-secondary); }
 .chip.on { background: var(--surface-3); color: var(--text-primary); border-color: #3a4c63; }

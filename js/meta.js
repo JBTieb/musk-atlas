@@ -11,6 +11,16 @@ export const COMPANIES = {
 };
 export const COMPANY_ORDER = ['spacex', 'starlink', 'tesla', 'xai', 'x', 'neuralink', 'boring'];
 
+// Plugin companies: overlays that are not Musk companies (e.g. High Tide). They join COMPANIES and
+// COMPANY_ORDER at boot, start hidden, and stay out of the "Musk combined" totals.
+export const PLUGINS = new Set();
+export function addCompany(id, meta) {
+  if (!id || COMPANIES[id]) return;
+  COMPANIES[id] = { name: meta.name, short: meta.short ?? meta.name, color: meta.color ?? '#9aa4b2', glyph: meta.glyph ?? meta.name[0], plugin: true };
+  COMPANY_ORDER.push(id);
+  PLUGINS.add(id);
+}
+
 export const STATUSES = {
   operational:  { name: 'Built / operating',  short: 'Operating' },
   construction: { name: 'Under construction', short: 'Building' },

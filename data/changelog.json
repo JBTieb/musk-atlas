@@ -1,6 +1,10 @@
 {
  "entries": [
   {
+   "date": "2026-12-09",
+   "text": "High Tide plug-in: 234 Canna Cabana stores, head office, Remexian (Germany), Berlin store and e-commerce bases, plus HITI financials"
+  },
+  {
    "date": "2026-12-06",
    "text": "Added energy: power (MW) per site, totals and stated goals (Energy tab and Power layer); smoother Starlink motion."
   },

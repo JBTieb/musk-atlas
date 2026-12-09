@@ -12,6 +12,16 @@
     {
       "company": "tesla",
       "symbol": "TSLA"
+    },
+    {
+      "company": "hightide",
+      "symbol": "HITI"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "hightide",
+      "file": "plugins/hightide.json"
     }
   ]
 }

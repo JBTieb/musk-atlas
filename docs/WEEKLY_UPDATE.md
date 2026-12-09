@@ -17,9 +17,18 @@ This weekly pass covers what no free API provides: new or changed sites, new fin
    - Major news per site (max 5 per site, newest first) and per company (max 6).
    - Energy: new power figures per site (turbines, grid connections, data-centre MW, Megapack/cell
      factory output), storage deployments, compute-power totals, and new or revised goals.
-4. Edit only `data/sites/*.json`, `data/financials.json`, `data/power_patch.json`, `data/energy.json`, `data/changelog.json` (and `data/config.json`
+4. Edit only `data/sites/*.json`, `data/plugins/*.json`, `data/financials.json`, `data/power_patch.json`, `data/energy.json`, `data/changelog.json` (and `data/config.json`
    to add a ticker when a company lists). Never invent coordinates or figures; every new site and every
    number needs a source URL. Unknown = `null`.
+4b. Plug-ins (`data/plugins/*.json`, not Musk companies; currently High Tide). Once a month, or when
+   High Tide announces openings/closures: open https://cannacabana.com/pages/store-locator in Chrome
+   (the site blocks scripts), read the embedded store JSON (objects with `latitude`, `longitude`,
+   `handle`, `title`, `street1`, `city`, `province`), write it as `handle|name|street|city|province|lat|lon`
+   lines to a temp file and run `python scripts/hightide_stores.py <file>`. It adds new stores, marks
+   vanished ones closed and prints WARN lines for suspicious pins — check each and add a fix to `FIXES`.
+   Also update `financials` inside `data/plugins/hightide.json` when High Tide reports (fiscal year ends
+   Oct 31; reports in CAD — store USD converted at the quarter's average Bank of Canada rate and keep
+   the CAD figure in `revenue_cad` etc.). Changelog entries for plug-ins start with "High Tide:".
 5. Add one changelog entry per meaningful change, newest first, e.g.
    `{"date": "2026-12-14", "text": "Tesla Giga Mexico construction resumed", "site": "tesla-giga-mexico"}`.
    If nothing changed, add no entry.
