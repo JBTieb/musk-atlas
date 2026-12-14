@@ -15,6 +15,7 @@ Not affiliated with any of these companies. Not investment advice.
 | SpaceX launches | The Space Devs — Launch Library 2 | every 3 h |
 | Starlink satellites | CelesTrak GP elements (SGP4 in the browser) | every 6 h |
 | Superchargers | supercharge.info | daily |
+| Tesla stores & service centers | AllThePlaces weekly scrape of tesla.com Find Us (CC0) | daily check |
 | Sites, financials, news | Claude weekly research pass (`docs/WEEKLY_UPDATE.md`) | weekly |
 
 Live feeds are fetched at deploy time and are **not** committed (`data/live/` is git-ignored), so the

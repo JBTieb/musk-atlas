@@ -107,6 +107,7 @@ Money is in plain USD numbers (not millions). Use `null` for unknown, never 0. `
 - `data/live/launches.json` — upcoming and recent SpaceX launches (Launch Library 2)
 - `data/live/starlink.json` — Starlink orbital elements (CelesTrak)
 - `data/live/superchargers.json` — Supercharger sites (supercharge.info)
+- `data/live/tesla_locations.json` — Tesla stores and service centers worldwide (AllThePlaces `tesla` spider; flags 1 = store, 2 = service, 3 = both)
 
 ## Change log — `data/changelog.json`
 

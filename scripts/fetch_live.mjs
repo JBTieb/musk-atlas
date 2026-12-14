@@ -13,7 +13,7 @@ const FORCE = process.argv.includes('--force');
 const UA = 'musk-atlas-data-bot/1.0 (+github pages hobby tracker)';
 
 // Minimum age (hours) before a feed is fetched again. Keeps us well inside free-tier limits.
-const MAX_AGE_H = { quotes: 0.9, launches: 2.9, starlink: 5.9, superchargers: 23.5 };
+const MAX_AGE_H = { quotes: 0.9, launches: 2.9, starlink: 5.9, superchargers: 23.5, tesla_locations: 23.5 };
 
 async function readJson(path, fallback) {
   try { return JSON.parse(await readFile(path, 'utf8')); } catch { return fallback; }
@@ -161,7 +161,39 @@ async function fetchSuperchargers() {
   };
 }
 
-const FEEDS = { quotes: fetchQuotes, launches: fetchLaunches, starlink: fetchStarlink, superchargers: fetchSuperchargers };
+// ---------- Tesla stores and service centers (AllThePlaces weekly scrape of tesla.com Find Us, CC0) ----------
+async function fetchTeslaLocations() {
+  const run = await get('https://data.alltheplaces.xyz/runs/latest.json');
+  const gj = await get(`https://alltheplaces-data.openaddresses.io/runs/${run.run_id}/output/tesla.geojson`);
+  // One row per location; a store and a service center at the same Find Us slug share a row.
+  // Compact rows: [lon, lat, flags (1 store, 2 service), name, city, country, slug]
+  const bySlug = new Map();
+  for (const f of gj.features ?? []) {
+    const p = f.properties ?? {};
+    const m = String(p.ref ?? '').match(/^(.*)-(STORE|SERVICE)$/);
+    if (!m || f.geometry?.type !== 'Point') continue;
+    const [lon, lat] = f.geometry.coordinates;
+    const row = bySlug.get(m[1]) ?? [+lon.toFixed(5), +lat.toFixed(5), 0, p.name ?? p['addr:city'] ?? 'Tesla', p['addr:city'] ?? null, p['addr:country'] ?? null, m[1]];
+    row[2] |= m[2] === 'STORE' ? 1 : 2;
+    bySlug.set(m[1], row);
+  }
+  const rows = [...bySlug.values()];
+  if (rows.length < 1000) throw new Error(`only ${rows.length} Tesla locations parsed`);
+  return {
+    fetched: new Date().toISOString(),
+    source_run: run.run_id,
+    fields: ['lon', 'lat', 'flags', 'name', 'city', 'country', 'slug'],
+    totals: {
+      locations: rows.length,
+      stores: rows.filter(r => r[2] & 1).length,
+      service: rows.filter(r => r[2] & 2).length,
+      countries: new Set(rows.map(r => r[5])).size,
+    },
+    rows,
+  };
+}
+
+const FEEDS = { quotes: fetchQuotes, launches: fetchLaunches, starlink: fetchStarlink, superchargers: fetchSuperchargers, tesla_locations: fetchTeslaLocations };
 
 const metaPath = join(LIVE, 'meta.json');
 const meta = await readJson(metaPath, {});

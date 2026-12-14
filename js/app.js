@@ -13,7 +13,7 @@ export const S = {
   sites: [], byId: new Map(), fin: null, quotes: null, launches: null, sc: null, changelog: { entries: [] }, meta: {},
   year: NOW_YEAR, nowYear: NOW_YEAR,
   filters: { companies: new Set(COMPANY_ORDER), statuses: new Set(['operational', 'construction', 'planned', 'paused']), categories: new Set(Object.keys(CATEGORIES)) },
-  live: { starlink: true, launches: true, superchargers: false, news: true, power: false },
+  live: { starlink: true, launches: true, superchargers: false, tesla_locations: false, news: true, power: false },
   base: 'auto',
   selected: null,
 };
@@ -151,6 +151,7 @@ function addLayers() {
   map.addSource('sites', { type: 'geojson', data: empty() });
   map.addSource('tunnels', { type: 'geojson', data: empty() });
   map.addSource('sc', { type: 'geojson', data: empty(), cluster: true, clusterRadius: 42, clusterMaxZoom: 10 });
+  map.addSource('tl', { type: 'geojson', data: empty(), cluster: true, clusterRadius: 40, clusterMaxZoom: 9 });
   map.addSource('sats', { type: 'geojson', data: empty() });
   map.addSource('pads', { type: 'geojson', data: empty() });
   map.addSource('selected', { type: 'geojson', data: empty() });
@@ -189,6 +190,30 @@ function addLayers() {
       'circle-color': ['match', ['get', 's'], 'o', '#eb6263', 'c', '#f0a07a', '#0b0f14'],
       'circle-stroke-color': ['match', ['get', 's'], 'o', '#0b0f14', '#eb6263'],
       'circle-stroke-width': 1.5,
+    },
+  });
+
+  // Tesla stores and service centers: silver clusters, points coloured by what the location does
+  map.addLayer({
+    id: 'tl-cluster', type: 'circle', source: 'tl', filter: ['has', 'point_count'],
+    paint: {
+      'circle-color': '#c9d2dd', 'circle-opacity': 0.16, 'circle-stroke-color': '#c9d2dd', 'circle-stroke-width': 1, 'circle-stroke-opacity': 0.55,
+      'circle-radius': ['step', ['get', 'point_count'], 9, 25, 13, 120, 18, 400, 24],
+    },
+  });
+  map.addLayer({
+    id: 'tl-count', type: 'symbol', source: 'tl', filter: ['has', 'point_count'],
+    layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-font': ['Noto Sans Regular'], 'text-size': 10, 'text-allow-overlap': true },
+    paint: { 'text-color': '#e8eef5' },
+  });
+  map.addLayer({
+    id: 'tl-point', type: 'circle', source: 'tl', filter: ['!', ['has', 'point_count']],
+    paint: {
+      'circle-radius': ['interpolate', ['linear'], ['zoom'], 6, 3, 14, 7],
+      // 1 store only: white · 2 service only: hollow · 3 both: white with a red ring
+      'circle-color': ['match', ['get', 'f'], 2, '#0b0f14', '#f2f5f8'],
+      'circle-stroke-color': ['match', ['get', 'f'], 1, '#0b0f14', 3, '#eb6263', '#c9d2dd'],
+      'circle-stroke-width': ['match', ['get', 'f'], 1, 1, 2],
     },
   });
 
@@ -322,6 +347,17 @@ function refreshSuperchargers() {
   map.getSource('sc').setData({ type: 'FeatureCollection', features: feats });
 }
 
+function refreshTeslaLocations() {
+  if (!map.getSource('tl')) return;
+  // Find Us has no opening dates, so the layer only shows "today"
+  const on = S.live.tesla_locations && S.tl && S.year >= NOW_YEAR;
+  for (const id of ['tl-cluster', 'tl-count', 'tl-point']) map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
+  if (!on || S.tlLoaded) return;
+  map.getSource('tl').setData({ type: 'FeatureCollection', features: S.tl.rows.map(([lon, lat, f, name, city, country, slug]) =>
+    ({ type: 'Feature', geometry: { type: 'Point', coordinates: [lon, lat] }, properties: { f, name, city, country, slug } })) });
+  S.tlLoaded = true;
+}
+
 let satOn = false, satLast = 0, satRaf = 0;
 function refreshStarlink() {
   if (!map.getLayer('sats')) return;
@@ -385,6 +421,7 @@ function refreshPads() {
 function refreshAll() {
   refreshSites();
   refreshSuperchargers();
+  refreshTeslaLocations();
   refreshStarlink();
   refreshPads();
   renderTicker();
@@ -503,6 +540,7 @@ function renderFilters() {
     toggleRow({ id: 'starlink', label: 'Starlink satellites', checked: S.live.starlink, color: '#7fe0cc', hint: starlink.count() ? `${starlink.count().toLocaleString('en-US')} tracked live` : 'loading…' }),
     toggleRow({ id: 'launches', label: 'Upcoming launches', checked: S.live.launches, color: '#5fb4ff', hint: 'pads with a launch in the next 45 days' }),
     toggleRow({ id: 'superchargers', label: 'Tesla Superchargers', checked: S.live.superchargers, color: '#eb6263', hint: scT ? `${scT.sites_open.toLocaleString('en-US')} open · ${scT.stalls_open.toLocaleString('en-US')} stalls` : 'loading…' }),
+    toggleRow({ id: 'tesla_locations', label: 'Tesla stores & service', checked: S.live.tesla_locations, color: '#c9d2dd', hint: S.tl ? `${S.tl.totals.stores.toLocaleString('en-US')} stores · ${S.tl.totals.service.toLocaleString('en-US')} service · ${S.tl.totals.countries} countries` : 'loading…' }),
     toggleRow({ id: 'power', label: 'Power (MW)', checked: S.live.power, color: '#f2a600', hint: `${S.sites.filter(x => x.power && x.power.kind !== 'manufacturing').length} sites sized by MW generated, drawn or stored` }),
     toggleRow({ id: 'news', label: 'Recent news pulse', checked: S.live.news, color: '#5fb4ff', hint: 'sites with news in the last 45 days' }),
   ].join('');
@@ -714,6 +752,17 @@ function wireMap() {
     const st = { o: 'Open', c: 'Under construction', p: 'Permit / planned', t: 'Temporarily closed' }[p.s];
     pin.setLngLat(e.features[0].geometry.coordinates).setHTML(`<div class="pop-t">Supercharger · ${fmt.esc(p.name)}</div><div class="pop-s">${st}${p.stalls !== 'null' && p.stalls ? ` · ${p.stalls} stalls` : ''}${p.kw && p.kw !== 'null' ? ` · ${p.kw} kW` : ''}${p.yr && p.yr !== 'null' ? ` · since ${p.yr}` : ''}</div><div class="pop-s">Source: supercharge.info</div>`).addTo(map);
   });
+  map.on('click', 'tl-cluster', async e => {
+    const f = e.features[0];
+    const z = await map.getSource('tl').getClusterExpansionZoom(f.properties.cluster_id);
+    map.easeTo({ center: f.geometry.coordinates, zoom: z + 0.3 });
+  });
+  map.on('click', 'tl-point', e => {
+    const p = e.features[0].properties;
+    const what = [p.f & 1 ? 'Store' : null, p.f & 2 ? 'Service center' : null].filter(Boolean).join(' + ');
+    const url = `https://www.tesla.com/findus/location/${p.f & 1 ? 'store' : 'service'}/${encodeURIComponent(p.slug)}`;
+    pin.setLngLat(e.features[0].geometry.coordinates).setHTML(`<div class="pop-t">Tesla · ${fmt.esc(p.name)}</div><div class="pop-s">${what}${p.city && p.city !== 'null' ? ` · ${fmt.esc(p.city)}` : ''}${p.country && p.country !== 'null' ? `, ${fmt.esc(p.country)}` : ''}</div><div class="pop-s"><a href="${url}" target="_blank" rel="noopener">Tesla Find Us ↗</a> · data: AllThePlaces</div>`).addTo(map);
+  });
   map.on('click', 'sats', e => {
     const p = starlink.info(e.features[0].properties.i);
     if (!p) return;
@@ -726,12 +775,12 @@ function wireMap() {
     const rows = pad.launches.slice(0, 5).map(l => `<div style="margin-top:5px"><b>${fmt.esc(l.mission ?? l.name)}</b><div class="pop-s">${fmt.esc(l.rocket ?? '')} · ${fmt.dateTime(l.net)}</div></div>`).join('');
     pin.setLngLat(e.features[0].geometry.coordinates).setHTML(`<div class="pop-t">${fmt.esc(pad.pad)}</div><div class="pop-s">${fmt.esc(pad.location ?? '')}</div>${rows}`).addTo(map);
   });
-  for (const id of ['sc-cluster', 'sc-point', 'sats', 'pads', 'tunnels', 'tunnels-planned', 'power-current', 'power-target']) {
+  for (const id of ['sc-cluster', 'sc-point', 'tl-cluster', 'tl-point', 'sats', 'pads', 'tunnels', 'tunnels-planned', 'power-current', 'power-target']) {
     map.on('mouseenter', id, () => map.getCanvas().style.cursor = 'pointer');
     map.on('mouseleave', id, () => map.getCanvas().style.cursor = '');
   }
   map.on('click', e => {
-    const hit = map.queryRenderedFeatures(e.point, { layers: ['sites', 'sc-cluster', 'sc-point', 'sats', 'pads', 'tunnels', 'tunnels-planned', 'power-current', 'power-target'].filter(l => map.getLayer(l)) });
+    const hit = map.queryRenderedFeatures(e.point, { layers: ['sites', 'sc-cluster', 'sc-point', 'tl-cluster', 'tl-point', 'sats', 'pads', 'tunnels', 'tunnels-planned', 'power-current', 'power-target'].filter(l => map.getLayer(l)) });
     if (!hit.length) clearSelection();
   });
 }
@@ -800,6 +849,9 @@ async function boot() {
   getJson('live/starlink.json').then(feed => {
     if (feed) starlink.loadTles(feed);
     renderFilters(); renderTicker(); refreshStarlink();
+  });
+  getJson('live/tesla_locations.json').then(tl => {
+    S.tl = tl; renderFilters(); refreshTeslaLocations();
   });
   getJson('live/superchargers.json').then(sc => {
     S.sc = sc; renderFilters(); renderTicker(); refreshSuperchargers();
