@@ -488,9 +488,9 @@
    "company": "tesla",
    "category": "mine-refinery",
    "status": "planned",
-   "lat": 27.7903,
-   "lon": -97.6689,
-   "precision": "city",
+   "lat": 27.7704,
+   "lon": -97.6126,
+   "precision": "approx",
    "city": "Robstown",
    "region": "Texas",
    "country": "United States",
@@ -523,7 +523,9 @@
    "sources": [
     "https://www.pv-tech.org/tesla-3-1-billion-polysilicon-facility-texas-2030/",
     "https://gvwire.com/2026/11/20/tesla-proposes-3-1-billion-texas-polysilicon-plant-for-solar-manufacturing/",
-    "https://en.wikipedia.org/wiki/List_of_Tesla_factories"
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://pv-magazine-usa.com/2026/11/19/tesla-seeks-texas-tax-break-for-3-1-billion-polysilicon-plant/",
+    "https://www.aterio.io/insights/us-industrial-developments/idp/tesla-617694-tx"
    ]
   },
   {
@@ -532,9 +534,9 @@
    "company": "tesla",
    "category": "factory",
    "status": "construction",
-   "lat": 29.5822,
-   "lon": -95.7608,
-   "precision": "city",
+   "lat": 29.4302,
+   "lon": -95.6912,
+   "precision": "approx",
    "city": "Richmond",
    "region": "Texas",
    "country": "United States",
@@ -570,7 +572,10 @@
    "sources": [
     "https://electrek.co/2026/08/11/tesla-solar-cell-factory-texas-project-crystal-sun/",
     "https://www.teslarati.com/tesla-begins-10b-project-solar-panel-manufacturing-project/",
-    "https://en.wikipedia.org/wiki/List_of_Tesla_factories"
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
+    "https://communityimpact.com/katy-fulshear/development/tesla-considers-fort-bend-county-for-solar-manufacturing-project/",
+    "https://teslanorth.com/2026/12/10/tesla-fort-bend-county-1345-acres-solar-factory/",
+    "https://www.axios.com/local/houston/2026/09/16/tesla-solar-plant-fort-bend-county-lamar-cisd-tax-incentive"
    ]
   },
   {
@@ -1919,6 +1924,180 @@
     "https://news.eneco.com/lion-storages-mufasa-accelerates-the-dutch-energy-storage-market/",
     "https://solarmagazine.nl/nieuws-zonne-energie/i42205/startschot-in-vlissingen-voor-bouw-grootste-batterij-van-nederland",
     "https://zoek.officielebekendmakingen.nl/gmb-2024-343323.pdf"
+   ]
+  },
+  {
+   "id": "tesla-tool-and-die-grand-rapids",
+   "name": "Tesla Tool & Die (ex-Riviera Tool, Grand Rapids)",
+   "company": "tesla",
+   "category": "factory",
+   "status": "operational",
+   "lat": 42.8643,
+   "lon": -85.5348,
+   "precision": "exact",
+   "city": "Cascade Township (Grand Rapids)",
+   "region": "Michigan",
+   "country": "United States",
+   "announced": 2015,
+   "opened": 2015,
+   "expected": null,
+   "summary": "Stamping-die and tooling plant at 5460 Executive Parkway SE that Tesla acquired as Riviera Tool in 2015, its first acquisition. It makes stamping dies for Tesla's factories; the building was sold to Brennan Investment Group in 2017 and Tesla stayed on as tenant. Tesla was still hiring tool and die staff there in 2026.",
+   "stats": [
+    {
+     "label": "Building",
+     "value": "~176,600 sq ft"
+    },
+    {
+     "label": "Acquired",
+     "value": "May 2015 (Riviera Tool)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2025-04-01",
+     "title": "West Michigan Tesla building vandalized, deputies say",
+     "url": "https://www.yahoo.com/news/west-michigan-tesla-building-vandalized-201010622.html"
+    },
+    {
+     "date": "2017-09-25",
+     "title": "Tesla Michigan tool and die plant purchased by Brennan Investment",
+     "url": "https://www.teslarati.com/tesla-michigan-tool-and-die-plant-purchased-brennan-investment"
+    },
+    {
+     "date": "2015-05-07",
+     "title": "Tesla buys West Michigan tool and die company",
+     "url": "https://www.michiganpublic.org/auto/2015-05-07/tesla-buys-west-michigan-tool-and-die-company"
+    }
+   ],
+   "sources": [
+    "https://www.michiganpublic.org/auto/2015-05-07/tesla-buys-west-michigan-tool-and-die-company",
+    "https://www.teslarati.com/tesla-michigan-tool-and-die-plant-purchased-brennan-investment",
+    "https://www.yahoo.com/news/west-michigan-tesla-building-vandalized-201010622.html",
+    "https://diversityjobs.com/career/13686853/Tool-Die-Specialist-Michigan-Grand-Rapids"
+   ]
+  },
+  {
+   "id": "tesla-lockport-parts-center",
+   "name": "Chicago parts distribution center (Lockport)",
+   "company": "tesla",
+   "category": "other",
+   "status": "operational",
+   "lat": 41.5909,
+   "lon": -88.0152,
+   "precision": "approx",
+   "city": "Lockport",
+   "region": "Illinois",
+   "country": "United States",
+   "announced": null,
+   "opened": null,
+   "expected": null,
+   "summary": "Tesla parts distribution warehouse in the 355 Logistics Center at 16342 W 163rd St, by the I-355 / 159th Street interchange southwest of Chicago. It supplies service operations; Tesla renewed the ~309,000 sq ft lease in 2026.",
+   "stats": [
+    {
+     "label": "Building",
+     "value": "308,988 sq ft"
+    },
+    {
+     "label": "Lease",
+     "value": "Renewed 2026 (owner Ares Management)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-07",
+     "title": "Tesla extends industrial lease near Chicago",
+     "url": "https://www.costar.com/article/2044508533/tesla-extends-industrial-lease-near-chicago"
+    }
+   ],
+   "sources": [
+    "https://www.costar.com/article/2044508533/tesla-extends-industrial-lease-near-chicago",
+    "https://assets.cushmanwakefield.com/-/pmedia/257530/0/lockport-16342-w-163rd-st-bro-4-8-26.pdf",
+    "https://panjiva.com/Tesla-Parts-Distribution-Center/126516209",
+    "https://illinoisjoblink.illinois.gov/jobs/13672538"
+   ]
+  },
+  {
+   "id": "tesla-cedar-port-baytown",
+   "name": "Cedar Port warehouse (TGS DC4, Baytown)",
+   "company": "tesla",
+   "category": "other",
+   "status": "planned",
+   "lat": 29.7297,
+   "lon": -94.8604,
+   "precision": "approx",
+   "city": "Baytown",
+   "region": "Texas",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": null,
+   "summary": "Tesla leased about 1.2 million sq ft in the rail- and barge-served TGS Cedar Port Industrial Park east of Houston in August 2026, reportedly the DC4 building at 7505 Fisher Road. Tesla has not said what it will use the space for; brokers count it with a second Baytown lease for about 2 million sq ft in total.",
+   "stats": [
+    {
+     "label": "Building",
+     "value": "~1.2M sq ft"
+    },
+    {
+     "label": "Lease signed",
+     "value": "Aug 2026"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-30",
+     "title": "Tesla Leases 1.2 Million Square Feet in Houston",
+     "url": "https://tgscedarport.com/press/tesla-leases-1-2-million-square-feet-in-houston/"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "Tesla Takes 1.2M SF at Houston's Cedar Port Industrial Park",
+     "url": "https://www.credaily.com/briefs/tesla-takes-1-2m-sf-at-houstons-cedar-port-industrial-park/"
+    },
+    {
+     "date": "2026-11-24",
+     "title": "Tesla expands Houston-area presence with 1M-plus sf Cedar Port lease",
+     "url": "https://therealdeal.com/texas/2026/11/24/tesla-expands-in-houston-with-1m-plus-sf-cedar-port-lease/"
+    }
+   ],
+   "sources": [
+    "https://tgscedarport.com/press/tesla-leases-1-2-million-square-feet-in-houston/",
+    "https://therealdeal.com/texas/2026/11/24/tesla-expands-in-houston-with-1m-plus-sf-cedar-port-lease/",
+    "https://www.tdlr.texas.gov/TABS/Projects/TABS2023020130",
+    "https://realtynewsreport.com/tesla-leases-2-million-sf-in-baytown/"
+   ]
+  },
+  {
+   "id": "tesla-deer-creek-palo-alto",
+   "name": "Deer Creek campus (former HQ, 3500 Deer Creek Rd)",
+   "company": "tesla",
+   "category": "office",
+   "status": "operational",
+   "lat": 37.3946,
+   "lon": -122.1501,
+   "precision": "exact",
+   "city": "Palo Alto",
+   "region": "California",
+   "country": "United States",
+   "announced": 2009,
+   "opened": 2010,
+   "expected": null,
+   "summary": "Tesla's headquarters from 2010 until the move to Austin in 2021: about 350,000 sq ft on a ~25-acre Stanford Research Park parcel leased from Stanford. Tesla still uses the address in 2026 permit filings, alongside its newer engineering headquarters at 1501 Page Mill Road.",
+   "stats": [
+    {
+     "label": "Buildings",
+     "value": "~350,000 sq ft"
+    },
+    {
+     "label": "Parcel",
+     "value": "~25 acres (Stanford lease)"
+    }
+   ],
+   "news": [],
+   "sources": [
+    "https://ir.tesla.com/press-release/tesla-open-power-train-facility-palo-alto-california",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000156459019026445/tsla-ex103_198.htm",
+    "https://www.tdlr.texas.gov/TABS/Projects/TABS2026021989",
+    "https://www.openstreetmap.org/search?query=3500%20Deer%20Creek%20Road%20Palo%20Alto"
    ]
   }
  ]

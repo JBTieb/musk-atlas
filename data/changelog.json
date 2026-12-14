@@ -1,6 +1,46 @@
 {
  "entries": [
   {
+   "date": "2026-12-14",
+   "text": "Moved Polysilicon refinery (Nueces County, proposed) to its reported site",
+   "site": "tesla-polysilicon-plant-nueces"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Moved Project Crystal Sun solar cell factory (Fort Bend County) to its reported site",
+   "site": "tesla-project-crystal-sun"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Added Deer Creek campus (former HQ, 3500 Deer Creek Rd)",
+   "site": "tesla-deer-creek-palo-alto"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Added Cedar Port warehouse (TGS DC4, Baytown)",
+   "site": "tesla-cedar-port-baytown"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Added Chicago parts distribution center (Lockport)",
+   "site": "tesla-lockport-parts-center"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Added Tesla Tool & Die (ex-Riviera Tool, Grand Rapids)",
+   "site": "tesla-tool-and-die-grand-rapids"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Added Kennedy Space Center - Project Ignition Starship test stand (Schwartz Road)",
+   "site": "spacex-ksc-project-ignition"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Added Colossus 3 supercomputing campus (Cochise County, near Apache Generating Station)",
+   "site": "xai-colossus-3-cochise"
+  },
+  {
    "date": "2026-12-09",
    "text": "Added Mufasa battery park in Vlissingen (Netherlands): 372 Tesla Megapacks, 1.4 GWh, under construction",
    "site": "tesla-mufasa-vlissingen"

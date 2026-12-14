@@ -370,6 +370,21 @@
     "https://driveteslacanada.ca/news/tesla-megapack-mufasa-vlissingen-netherlands/",
     "https://news.eneco.com/lion-storages-mufasa-accelerates-the-dutch-energy-storage-market/"
    ]
+  },
+  "xai-colossus-3-cochise": {
+   "manufacturing_gwh_per_year": null,
+   "manufacturing_target_gwh_per_year": null,
+   "kind": "consumption",
+   "source_type": "grid (interruptible load, batteries)",
+   "current_mw": 0,
+   "target_mw": 6000,
+   "target_date": null,
+   "note": "Up to 6 GW of interruptible grid load over four overlapping phases from April 2027, with batteries and curtailment; needs a three-party electric service agreement and Arizona Corporation Commission approval. Applicant would prepay about $3.6B for transmission and substation work.",
+   "estimate": false,
+   "sources": [
+    "https://news.constructconnect.com/cochise-county-commission-advances-spacexs-6gw-50b-arizona-supercomputing-campus",
+    "https://www.azpm.org/datacenters/2026-12-11/this-is-the-place-spacex-data-center-moves-forward-in-cochise-county"
+   ]
   }
  }
 }

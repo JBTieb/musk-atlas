@@ -8698,6 +8698,44 @@
     "https://www.reddit.com/r/StarlinkEngineering/comments/1w26k3f/india_gateway_construction/",
     "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=1766358"
    ]
+  },
+  {
+   "id": "spacex-ksc-project-ignition",
+   "name": "Kennedy Space Center - Project Ignition Starship test stand (Schwartz Road)",
+   "company": "spacex",
+   "category": "test-site",
+   "status": "planned",
+   "lat": 28.558,
+   "lon": -80.685,
+   "precision": "approx",
+   "city": "Merritt Island",
+   "region": "Florida",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": null,
+   "summary": "Planned ~55-acre Starship test stand for post-production static fires in Florida, filed with the St. Johns River Water Management District under the name 'Project Ignition'. It sits along Schwartz Road west of Kennedy Parkway North, near SpaceX's Roberts Road area and the planned Gigabay. Permits were still under review; no timeline given.",
+   "stats": [
+    {
+     "label": "Site",
+     "value": "~55 acres"
+    },
+    {
+     "label": "Permit",
+     "value": "SJRWMD, under review (Aug 2026)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-08-13",
+     "title": "Project Ignition: SpaceX Starship testing site on Florida's Space Coast detailed in permit filing",
+     "url": "https://www.fox35orlando.com/news/project-ignition-spacex-starship-testing-site-floridas-space-coast-detailed-permit-filing"
+    }
+   ],
+   "sources": [
+    "https://www.fox35orlando.com/news/project-ignition-spacex-starship-testing-site-floridas-space-coast-detailed-permit-filing",
+    "https://www.openstreetmap.org/way/10766790"
+   ]
   }
  ]
 }

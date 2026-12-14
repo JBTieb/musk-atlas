@@ -3296,6 +3296,69 @@
     "https://driveteslacanada.ca/news/the-boring-company-selects-three-winners-for-tunnel-vision-challenge-plans-multiple-free-tunnel-projects/",
     "https://www.openstreetmap.org/relation/197390"
    ]
+  },
+  {
+   "id": "xai-colossus-3-cochise",
+   "name": "Colossus 3 supercomputing campus (Cochise County, near Apache Generating Station)",
+   "company": "xai",
+   "category": "data-center",
+   "status": "planned",
+   "lat": 32.0603,
+   "lon": -109.8966,
+   "precision": "approx",
+   "city": "Cochise / Willcox",
+   "region": "Arizona",
+   "country": "United States",
+   "announced": 2026,
+   "opened": null,
+   "expected": "Construction from April 2027, four phases",
+   "summary": "SpaceX's proposed $50B 'Colossus3' AI supercomputing campus on about 1,351 acres along US 191 next to the Apache Generating Station, about 17 miles from Willcox. Cochise County's planning commission approved special use SU26-22 on 9 Dec 2026 (7-2) with net-zero water and noise conditions; it is land-use approval only and opponents plan an appeal. Point is the neighbouring power station; exact parcels are not published.",
+   "stats": [
+    {
+     "label": "Investment",
+     "value": "$50B (reported)"
+    },
+    {
+     "label": "Site",
+     "value": "~1,351 acres (up from 747)"
+    },
+    {
+     "label": "Power at full build-out",
+     "value": "6 GW, 4 phases"
+    },
+    {
+     "label": "Permit",
+     "value": "SU26-22, approved 2026-12-09 (7-2)"
+    },
+    {
+     "label": "Jobs",
+     "value": "~1,000 permanent (SpaceX claim)"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-11",
+     "title": "'This is the place': SpaceX data center moves forward in Cochise County",
+     "url": "https://www.azpm.org/datacenters/2026-12-11/this-is-the-place-spacex-data-center-moves-forward-in-cochise-county"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "SpaceX's Colossus 3 data center clears 1st Cochise County hurdle despite fierce community pushback",
+     "url": "https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "SpaceX asks Cochise County for another 600 acres for data center project",
+     "url": "https://www.azfamily.com/2026/12/05/spacex-asks-cochise-county-another-600-acres-data-center-project/"
+    }
+   ],
+   "sources": [
+    "https://www.azpm.org/datacenters/2026-12-11/this-is-the-place-spacex-data-center-moves-forward-in-cochise-county",
+    "https://news.constructconnect.com/cochise-county-commission-advances-spacexs-6gw-50b-arizona-supercomputing-campus",
+    "https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+    "https://www.azfamily.com/2026/12/11/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/",
+    "https://www.openstreetmap.org/search?query=Apache%20Generating%20Station"
+   ]
   }
  ]
 }
