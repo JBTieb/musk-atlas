@@ -120,7 +120,7 @@ async function createMap() {
   map = new maplibregl.Map({
     container: 'map',
     center: [-35, 28],
-    zoom: innerWidth <= 760 ? 0.9 : 1.7, // phones: refined to fit the free area once the map is ready
+    zoom: 1, // refined to fit the free area once the map is ready (globeFitZoom)
     maxPitch: 75,
     attributionControl: { compact: true },
     style: await buildStyle(),
@@ -444,14 +444,15 @@ function viewPadding() {
 /** Zoom at which the whole globe fits the free area (globe radius ≈ 512·2^z / 2π px). */
 function globeFitZoom(pad) {
   const free = Math.min(innerWidth - pad.left - pad.right, innerHeight - pad.top - pad.bottom);
-  return Math.log2((free * 0.4) / (512 / (2 * Math.PI)));
+  return Math.min(2.6, Math.log2((free * 0.42) / (512 / (2 * Math.PI))));
 }
 function updatePadding() {
   if (!map) return;
   const padding = viewPadding();
   const opts = { padding, duration: 300 };
   // On phones, while looking at the whole globe, shrink it to fit above an opened panel.
-  if (innerWidth <= 760 && map.getZoom() < 2.6) opts.zoom = Math.min(globeFitZoom(padding), 1.7);
+  // While showing the whole globe and the user has not zoomed by hand, keep it sized to the free area.
+  if (S.autoFit && map.getZoom() < 2.8) opts.zoom = globeFitZoom(padding);
   map.easeTo(opts);
 }
 
@@ -780,7 +781,9 @@ async function boot() {
   const onReady = () => {
     if (ready) return; ready = true;
     map.setPadding(viewPadding());
-    if (innerWidth <= 760) map.setZoom(Math.min(globeFitZoom(viewPadding()), 1.7));
+    S.autoFit = true;
+    map.setZoom(globeFitZoom(viewPadding()));
+    map.on('zoomstart', e => { if (e.originalEvent) S.autoFit = false; }); // wheel, pinch or +/- by the user
     addEventListener('resize', updatePadding);
     addLayers();
     applyBase();
