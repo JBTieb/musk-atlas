@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "sites": [
   {
    "id": "xai-colossus-1",
@@ -37,6 +37,10 @@
     {
      "label": "Est. cost",
      "value": "$12.9B (Epoch AI)"
+    },
+    {
+     "label": "Contractors, Memphis + Southaven",
+     "value": "~7,500 (2026, SpaceXAI report)"
     }
    ],
    "news": [
@@ -51,7 +55,8 @@
     "https://epoch.ai/data/ai-data-centers/directory/colossus-1",
     "https://x.ai/memphis",
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/musks-colossus-is-fully-operational-with-200-000-gpus-backed-by-tesla-batteries-phase-2-to-consume-300-mw-enough-to-power-300-000-homes",
-    "https://en.wikipedia.org/wiki/XAI_(company)"
+    "https://en.wikipedia.org/wiki/XAI_(company)",
+    "https://content.spacex.com/cms-assets/sites-assets/Memphis-Local-Impact-Report.pdf"
    ]
   },
   {
@@ -880,12 +885,7 @@
    "opened": null,
    "expected": null,
    "summary": "Registered address of X Internet Unlimited Company, the entity serving EU, EFTA and UK users. Staff fell from 375 (2022) to 187 (2023) and the company booked EUR 13.8M for discontinued office space, so the office footprint here is much reduced.",
-   "stats": [
-    {
-     "label": "Irish staff",
-     "value": "187 (2023 accounts)"
-    }
-   ],
+   "stats": [],
    "news": [
     {
      "date": "2026-05-19",
@@ -2836,7 +2836,7 @@
    "country": "United Arab Emirates",
    "announced": 2025,
    "opened": null,
-   "expected": "2027",
+   "expected": "2028",
    "summary": "Pilot Loop agreed with Dubai's RTA in February 2026: 6.4 km and four stations (Burj Khalifa, Zabeel Dubai Mall Parking, DIFC 2, ICD Brookfield Place). Mobilisation, precast segment production and TBM assembly are under way; phase 1 is expected to take about a year once design is complete.",
    "stats": [
     {
@@ -2876,7 +2876,8 @@
    "sources": [
     "https://www.boringcompany.com/dubai",
     "https://www.thenationalnews.com/news/uae/2026/02/04/dubai-loop-rta-underground-road",
-    "https://www.openstreetmap.org/way/446646206"
+    "https://www.openstreetmap.org/way/446646206",
+    "https://www.thenationalnews.com/news/uae/2026/09/10/elon-musks-boring-company-raises-3-billion-in-uae-led-funding-round/"
    ]
   },
   {

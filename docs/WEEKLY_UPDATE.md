@@ -19,7 +19,7 @@ This weekly pass covers what no free API provides: new or changed sites, new fin
      `power` sites with the owner named in the summary, plus a `storage` entry in `power_patch.json`.
    - Energy: new power figures per site (turbines, grid connections, data-centre MW, Megapack/cell
      factory output), storage deployments, compute-power totals, and new or revised goals.
-4. Edit only `data/sites/*.json`, `data/plugins/*.json`, `data/financials.json`, `data/power_patch.json`, `data/energy.json`, `data/changelog.json` (and `data/config.json`
+4. Edit only `data/sites/*.json`, `data/plugins/*.json`, `data/financials.json`, `data/power_patch.json`, `data/energy.json`, `data/changelog.json`, `data/schedule.json`, `data/workforce.json`, `data/events.json` (and `data/config.json`
    to add a ticker when a company lists). Never invent coordinates or figures; every new site and every
    number needs a source URL. Unknown = `null`.
 4b. Plug-ins (`data/plugins/*.json`, not Musk companies; currently High Tide). Once a month, or when
@@ -34,6 +34,13 @@ This weekly pass covers what no free API provides: new or changed sites, new fin
 5. Add one changelog entry per meaningful change, newest first, e.g.
    `{"date": "2026-12-14", "text": "Tesla Giga Mexico construction resumed", "site": "tesla-giga-mexico"}`.
    If nothing changed, add no entry.
+5b. Projects tab files:
+   - `data/schedule.json`: when a project's date moves, push the old `current` onto `revisions` and set the new
+     `current`; when it happens, replace `current` with `actual`. Never change `original`. Add a project only
+     if the first public date has a source. Also update `expected` on the site itself.
+   - `data/events.json`: results dates and other milestones that are not a site's `expected` date. Set
+     `confirmed: true` once the company announces the date, add the next quarter, drop past events.
+   - `data/workforce.json`: update a count only with a source; set `as_of` and `basis`.
 6. Run `python scripts/validate_data.py` — fix every ERROR.
 7. Commit (`data: weekly update <date>`) and `git push`. The push redeploys the site.
 8. Report in Dutch in 3–6 lines: what changed, what you were unsure about.

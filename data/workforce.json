@@ -1,0 +1,169 @@
+{
+ "updated": "2026-12-16",
+ "basis": {
+  "official": "company filing or government report",
+  "reported": "media or reference work",
+  "estimate": "unofficial estimate"
+ },
+ "sites": {
+  "tesla-fremont-factory": {
+   "count": 22000,
+   "as_of": "2022",
+   "basis": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories"
+   ]
+  },
+  "tesla-giga-shanghai": {
+   "count": 20000,
+   "as_of": "2023-06",
+   "basis": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories"
+   ]
+  },
+  "tesla-giga-texas": {
+   "count": 16506,
+   "as_of": "2025",
+   "basis": "official",
+   "note": "From the annual compliance filing, down from 21,191 in 2024.",
+   "sources": [
+    "https://evmagz.com/?p=140512"
+   ]
+  },
+  "tesla-giga-berlin": {
+   "count": 11000,
+   "as_of": "2026-07",
+   "basis": "reported",
+   "note": "Hiring continues.",
+   "sources": [
+    "https://www.ingenieur.de/?p=4005"
+   ]
+  },
+  "spacex-hawthorne-factory": {
+   "count": 7661,
+   "as_of": "2025-06",
+   "basis": "official",
+   "note": "City of Hawthorne annual report; covers all SpaceX buildings in the city.",
+   "sources": [
+    "https://public.destinyhosted.com/hawthdocs/2026/CC/20260224_321/788_FY25_Annual_Comprehensive_Financial_Report.pdf"
+   ]
+  },
+  "tesla-giga-nevada": {
+   "count": 7283,
+   "as_of": "2025-06",
+   "basis": "official",
+   "note": "Tesla staff only, as reported to the state of Nevada. Panasonic reported another 556.",
+   "sources": [
+    "https://goed.nv.gov/wp-content/uploads/2025/10/NRS-360.975-3.5B-Tesla-1-Annual-Report-FY25.pdf"
+   ]
+  },
+  "spacex-starbase-hq": {
+   "count": 4000,
+   "display": "4,000+",
+   "as_of": "2026-06",
+   "basis": "reported",
+   "note": "All Starbase facilities. SpaceX planned to grow to about 8,000 in 2026.",
+   "sources": [
+    "https://www.cbsnews.com/texas/news/spacex-ipo-starbase-brownsville-texas-elon-musk/"
+   ]
+  },
+  "tesla-giga-new-york": {
+   "count": 2399,
+   "as_of": "2025-12",
+   "basis": "official",
+   "note": "Full-time staff in Tesla's jobs report, which the state had not yet verified.",
+   "sources": [
+    "https://www.wamc.org/2026-02-15/controversial-tesla-factory-in-buffalo-finally-meets-job-requirements"
+   ]
+  },
+  "starlink-bastrop-factory": {
+   "count": 1000,
+   "display": "1,000+",
+   "as_of": "2026-03",
+   "basis": "estimate",
+   "note": "Press estimate.",
+   "sources": [
+    "https://therealdeal.com/texas/austin/2026/03/04/spacexs-bastrop-factory-balloons-east-of-austin"
+   ]
+  },
+  "tesla-megafactory-lathrop": {
+   "count": 1000,
+   "basis": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories"
+   ]
+  },
+  "starlink-redmond-factory": {
+   "count": 800,
+   "display": "800–2,000",
+   "as_of": "2026",
+   "basis": "estimate",
+   "note": "Informal estimates; SpaceX gives no figure per site.",
+   "sources": [
+    "https://www.geekwire.com/2026/spacex-is-churning-out-70-starlink-satellites-a-week-in-redmond-and-other-tidbits-from-its-ipo-filing/"
+   ]
+  },
+  "tesla-automation-prum": {
+   "count": 800,
+   "as_of": "2017",
+   "basis": "reported",
+   "note": "Figure from when Tesla took over the company.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Automation"
+   ]
+  },
+  "spacex-mcgregor": {
+   "count": 600,
+   "as_of": "2024",
+   "basis": "reported",
+   "sources": [
+    "https://dallasnews.com/business/2024/04/02/elon-musk-boosts-headcount-by-86-at-biggest-site-of-his-texas-empire"
+   ]
+  },
+  "tesla-tilburg": {
+   "count": 540,
+   "as_of": "2021",
+   "basis": "reported",
+   "sources": [
+    "https://www.omroepbrabant.nl/nieuws/3360834/tesla-stopt-afbouwen-van-model-s-en-x-in-tilburg-96-banen-op-de-tocht"
+   ]
+  },
+  "neuralink-del-valle-campus": {
+   "count": 300,
+   "as_of": "2024",
+   "basis": "reported",
+   "note": "Whole Austin area.",
+   "sources": [
+    "https://dallasnews.com/business/2024/04/02/elon-musk-boosts-headcount-by-86-at-biggest-site-of-his-texas-empire"
+   ]
+  },
+  "tesla-automation-neuwied": {
+   "count": 210,
+   "basis": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Tesla_factories"
+   ]
+  },
+  "x-dublin-office": {
+   "count": 187,
+   "as_of": "2023",
+   "basis": "official",
+   "note": "From the Irish company accounts.",
+   "sources": [
+    "https://www.openstreetmap.org/way/57375226",
+    "https://www.lilachbullock.com/x-headquarters/",
+    "https://www.bisnow.com/dublin/news/commercial-real-estate/after-the-tech-crunch-what-the-digital-giants-really-did-next-in-dublin-124504"
+   ]
+  },
+  "boring-bastrop-hq": {
+   "count": 100,
+   "as_of": "2024",
+   "basis": "reported",
+   "note": "Whole Austin area.",
+   "sources": [
+    "https://dallasnews.com/business/2024/04/02/elon-musk-boosts-headcount-by-86-at-biggest-site-of-his-texas-empire"
+   ]
+  }
+ }
+}

@@ -112,3 +112,15 @@ Money is in plain USD numbers (not millions). Use `null` for unknown, never 0. `
 ## Change log — `data/changelog.json`
 
 `{"entries": [{"date": "2026-12-06", "text": "Added ...", "site": "optional-site-id"}]}` newest first. The weekly update appends here.
+
+## Projects tab
+
+- `data/schedule.json`: `sites[<id>] = {milestone, original, revisions[], current | actual, paused?, note?}`. Each date is
+  `{text, by, said?, url}`; `by` is the last month of the stated period (`"2026"` → `2026-12`, `"H1 2027"` → `2027-06`).
+- `data/workforce.json`: `sites[<id>] = {count, display?, as_of?, basis, note?, sources[]}`; basis is `official`,
+  `reported` or `estimate`.
+- `data/events.json`: `events[] = {by: YYYY-MM-DD, text, title, company, type: results|project, confirmed, site?, note?, url}`.
+  The agenda also lists every unfinished site with a readable `expected` date and the next launches.
+
+"New since your last visit" needs no data file: the browser keeps a snapshot (`muskatlas.seen.v1`) and compares it
+with the changelog and with each site's status and expected date.

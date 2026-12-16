@@ -1,8 +1,10 @@
 // Side panel tabs: Site, Markets, Launches, Portfolio, What's new.
 
-import { COMPANIES, COMPANY_ORDER, STATUSES, CATEGORIES, iconUrl } from './meta.js';
+import { COMPANIES, COMPANY_ORDER, PLUGINS, STATUSES, CATEGORIES, iconUrl } from './meta.js';
 import * as fmt from './format.js';
 import { barChart, lineChart, tableView } from './charts.js';
+import { initProjects, scheduleBlock, peopleText } from './projects.js';
+import { freshItems } from './fresh.js';
 
 const PF_KEY = 'muskatlas.portfolio.v1';
 const $ = id => document.getElementById(id);
@@ -12,6 +14,7 @@ export function initPanels(S, api) {
   let current = 'site';
   let marketCo = 'spacex';
   let newsCo = 'all';
+  const projects = initProjects(S, api);
 
   // ------------------------------------------------------------ tabs
   const tabs = document.querySelectorAll('.tabs [role=tab]');
@@ -25,10 +28,14 @@ export function initPanels(S, api) {
     if (name === 'markets') renderMarkets();
     if (name === 'energy') renderEnergy();
     if (name === 'launches') renderLaunches();
+    if (name === 'projects') projects.render();
     if (name === 'portfolio') renderPortfolio();
     if (name === 'news') renderNews();
     if (name === 'site' && !S.selected) renderSiteEmpty();
     document.querySelector('.side-body').scrollTop = 0;
+    // scroll only the tab strip: scrollIntoView would also shift the page while the panel slides in
+    const strip = document.querySelector('.tabs'), on = strip.querySelector('[role=tab].on');
+    if (on) strip.scrollLeft = on.offsetLeft - strip.clientWidth / 2 + on.offsetWidth / 2;
   }
 
   // ------------------------------------------------------------ site
@@ -55,6 +62,8 @@ export function initPanels(S, api) {
     if (s.announced) dates.push({ k: 'Announced', v: s.announced });
     if (s.opened) dates.push({ k: 'Operating since', v: s.opened });
     if (s.expected && s.status !== 'operational') dates.push({ k: 'Expected', v: s.expected });
+    const crew = S.workforce?.sites?.[s.id], plan = S.schedule?.sites?.[s.id];
+    if (crew) dates.push({ k: `Employees${crew.as_of ? ` (${crew.as_of.slice(0, 4)}${crew.basis === 'estimate' ? ', estimate' : ''})` : ''}`, v: peopleText(crew) });
     const stats = [...dates, ...(s.stats ?? []).map(x => ({ k: x.label, v: x.value }))];
     const precision = { exact: 'Exact location', approx: 'Approximate location', city: 'City-level location' }[s.precision] ?? '';
     const children = S.sites.filter(x => x.parent === s.id);
@@ -76,6 +85,7 @@ export function initPanels(S, api) {
       </div>
       ${s.summary ? `<p class="summary">${esc(s.summary)}</p>` : ''}
       ${stats.length ? `<div class="kv-grid">${stats.map(x => `<div class="kv"><div class="k">${esc(x.k)}</div><div class="v">${esc(x.v)}</div></div>`).join('')}</div>` : ''}
+      ${plan ? `<div class="sec-title" style="margin-top:4px">Planned vs. actual</div>${scheduleBlock(plan)}` : ''}
       ${powerBlock(s.power)}
       <div class="actions">
         <button class="btn" id="fly-here">Fly here</button>
@@ -331,13 +341,16 @@ export function initPanels(S, api) {
     const seen = new Set();
     const all = items.filter(n => n.url && !seen.has(n.url) && seen.add(n.url)).sort((a, b) => String(b.date).localeCompare(String(a.date)));
     const shown = all.filter(n => newsCo === 'all' || n.company === newsCo || (newsCo === 'spacex' && n.company === 'starlink')).slice(0, 80);
-    const log = (S.changelog?.entries ?? []).slice(0, 12);
+    const fresh = freshItems(S, PLUGINS);
+    const log = (S.changelog?.entries ?? []).filter(x => !fresh.includes(x)).slice(0, 12);
     const present = COMPANY_ORDER.filter(c => c !== 'starlink' && all.some(n => n.company === c || (c === 'spacex' && n.company === 'starlink')));
     el.innerHTML = `
-      ${log.length ? `<div class="sec-title" style="margin-top:0">Map updates</div><ul class="news-list">${log.map(x => `<li><div class="d">${fmt.date(x.date)}${x.site && S.byId.has(x.site) ? ` · <button class="site-link" data-site="${x.site}">show on map</button>` : ''}</div>${esc(x.text)}</li>`).join('')}</ul>` : ''}
+      ${fresh.length ? `<div class="sec-title" style="margin-top:0">New since ${fmt.date(S.fresh.since)}<button class="btn-ghost" id="fresh-ok">Mark as seen</button></div><ul class="news-list fresh-list">${fresh.slice(0, 40).map(x => `<li><div class="d">${x.date ? fmt.date(x.date) : 'Changed'}${x.site && S.byId.has(x.site) ? ` · <button class="site-link" data-site="${x.site}">show on map</button>` : ''}</div>${esc(x.text)}</li>`).join('')}</ul>${fresh.length > 40 ? `<p class="sources">and ${fresh.length - 40} more</p>` : ''}` : ''}
+      ${log.length ? `<div class="sec-title">Map updates</div><ul class="news-list">${log.map(x => `<li><div class="d">${fmt.date(x.date)}${x.site && S.byId.has(x.site) ? ` · <button class="site-link" data-site="${x.site}">show on map</button>` : ''}</div>${esc(x.text)}</li>`).join('')}</ul>` : ''}
       <div class="sec-title">News</div>
       <div class="co-chips"><button class="co-chip ${newsCo === 'all' ? 'on' : ''}" data-nco="all">All</button>${present.map(c => `<button class="co-chip ${newsCo === c ? 'on' : ''}" data-nco="${c}"><span class="dot" style="background:${COMPANIES[c].color}"></span>${COMPANIES[c].short}</button>`).join('')}</div>
       <ul class="news-list">${shown.map(n => `<li><div class="d"><span class="dot" style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${COMPANIES[n.company]?.color}"></span>${fmt.date(n.date)} · ${esc(fmt.host(n.url))}${n.site ? ` · <button class="site-link" data-site="${n.site}">${esc(n.siteName)}</button>` : ''}</div><a href="${fmt.safeUrl(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`).join('') || '<div class="empty">No news yet</div>'}</ul>`;
+    if ($('fresh-ok')) $('fresh-ok').onclick = () => { api.markSeen(); renderNews(); };
     el.querySelectorAll('[data-nco]').forEach(b => b.onclick = () => { newsCo = b.dataset.nco; renderNews(); });
   }
 

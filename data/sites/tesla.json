@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "sites": [
   {
    "id": "tesla-giga-texas",
@@ -646,10 +646,6 @@
     {
      "label": "Floor area",
      "value": "~5.5 million sq ft"
-    },
-    {
-     "label": "Employees",
-     "value": "~22,000"
     }
    ],
    "news": [
@@ -776,10 +772,6 @@
     {
      "label": "Floor area",
      "value": "~440,000 sq ft"
-    },
-    {
-     "label": "Employees",
-     "value": "~1,000"
     }
    ],
    "news": [
@@ -901,10 +893,6 @@
     {
      "label": "Floor area",
      "value": "~5.4 million sq ft"
-    },
-    {
-     "label": "Employees",
-     "value": "~7,000"
     }
    ],
    "news": [
@@ -1034,10 +1022,6 @@
     {
      "label": "Floor area",
      "value": "~1.2 million sq ft"
-    },
-    {
-     "label": "Employees",
-     "value": "~1,500"
     }
    ],
    "news": [
@@ -1146,10 +1130,6 @@
     {
      "label": "2025 output",
      "value": "~200,000 Model Y"
-    },
-    {
-     "label": "Employees",
-     "value": "~12,600"
     }
    ],
    "news": [
@@ -1266,12 +1246,7 @@
    "opened": 2017,
    "expected": null,
    "summary": "Former Grohmann Engineering, acquired in 2017; designs and builds factory automation equipment for Tesla's production lines.",
-   "stats": [
-    {
-     "label": "Employees",
-     "value": "~800"
-    }
-   ],
+   "stats": [],
    "news": [],
    "sources": [
     "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
@@ -1294,12 +1269,7 @@
    "opened": 2020,
    "expected": null,
    "summary": "Former ATW Assembly & Test Europe plant that builds battery and drivetrain assembly lines for Tesla factories.",
-   "stats": [
-    {
-     "label": "Employees",
-     "value": "~210"
-    }
-   ],
+   "stats": [],
    "news": [],
    "sources": [
     "https://en.wikipedia.org/wiki/List_of_Tesla_factories",
@@ -1326,10 +1296,6 @@
     {
      "label": "Floor area",
      "value": "~1.69 million sq ft"
-    },
-    {
-     "label": "Employees",
-     "value": "~540"
     }
    ],
    "news": [],
@@ -1362,10 +1328,6 @@
     {
      "label": "2025 deliveries",
      "value": "~851,000"
-    },
-    {
-     "label": "Employees",
-     "value": "~20,000"
     }
    ],
    "news": [

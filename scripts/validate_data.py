@@ -196,10 +196,38 @@ def check_energy(site_ids):
                 err(f"energy goals: incomplete entry {g}")
 
 
+def check_projects(site_ids):
+    """schedule.json, workforce.json and events.json (Projects tab)."""
+    month = re.compile(r"^\d{4}-(0[1-9]|1[0-2])$")
+    for sid, e in ((load(DATA / "schedule.json") or {}).get("sites") or {}).items():
+        if sid not in site_ids:
+            err(f"schedule: unknown site id {sid}")
+        if not e.get("milestone") or not e.get("original"):
+            err(f"schedule {sid}: needs milestone and original")
+        for key, d in [("original", e.get("original")), ("current", e.get("current")), ("actual", e.get("actual"))] + [("revision", r) for r in e.get("revisions", [])]:
+            if d and (not d.get("text") or not month.match(str(d.get("by", ""))) or not str(d.get("url", "")).startswith("http")):
+                err(f"schedule {sid}: bad {key} {d}")
+        if e.get("current") and e.get("actual"):
+            err(f"schedule {sid}: current and actual are both set")
+    for sid, w in ((load(DATA / "workforce.json") or {}).get("sites") or {}).items():
+        if sid not in site_ids:
+            err(f"workforce: unknown site id {sid}")
+        if not isinstance(w.get("count"), int) or w.get("basis") not in ("official", "reported", "estimate") or not w.get("sources"):
+            err(f"workforce {sid}: needs an integer count, a basis and sources")
+    for e in (load(DATA / "events.json") or {}).get("events", []):
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", str(e.get("by", ""))) or not e.get("title") or not e.get("text") or not e.get("url"):
+            err(f"events: incomplete {e}")
+        if e.get("company") not in COMPANIES or e.get("type") not in ("results", "project"):
+            err(f"events: bad company or type {e.get('title')!r}")
+        if e.get("site") and e["site"] not in site_ids:
+            err(f"events: unknown site {e['site']}")
+
+
 n_sites = check_sites()
 n_fin = check_financials()
 check_changelog()
 check_energy(SITE_IDS)
+check_projects(SITE_IDS)
 for w in warnings:
     print("WARN ", w)
 for e in errors:

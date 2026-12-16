@@ -1,0 +1,56 @@
+{
+ "updated": "2026-12-16",
+ "events": [
+  {
+   "by": "2027-01-05",
+   "text": "Early January 2027",
+   "title": "Tesla Q4 2026 production and deliveries",
+   "company": "tesla",
+   "type": "results",
+   "confirmed": false,
+   "note": "Tesla usually reports in the first days of the new quarter.",
+   "url": "https://ir.tesla.com/press"
+  },
+  {
+   "by": "2027-01-31",
+   "text": "Late January 2027",
+   "title": "Tesla Q4 and full-year 2026 results",
+   "company": "tesla",
+   "type": "results",
+   "confirmed": false,
+   "note": "Last year: 28 January. Tesla has not announced a date yet.",
+   "url": "https://ir.tesla.com/press"
+  },
+  {
+   "by": "2027-01-31",
+   "text": "Late January 2027",
+   "title": "High Tide Q4 and fiscal 2026 results",
+   "company": "hightide",
+   "type": "results",
+   "confirmed": false,
+   "note": "Last year: 29 January. High Tide has not announced a date yet.",
+   "url": "https://finviz.com/news/271850/high-tide-to-announce-fourth-fiscal-quarter-and-full-fiscal-year-2025-financial-results"
+  },
+  {
+   "by": "2027-02-28",
+   "text": "February 2027",
+   "title": "SpaceX Q4 and full-year 2026 results",
+   "company": "spacex",
+   "type": "results",
+   "confirmed": false,
+   "note": "Calendars disagree (2 or 25 February). SpaceX has not announced a date yet.",
+   "url": "https://days.to/spacex-earnings/q4-2026"
+  },
+  {
+   "by": "2027-06-30",
+   "text": "H1 2027",
+   "title": "Giga Berlin Cybercab hall: construction start",
+   "company": "tesla",
+   "type": "project",
+   "confirmed": false,
+   "site": "tesla-giga-berlin-cybercab-hall",
+   "note": "Permit filing planned for late 2026.",
+   "url": "https://electrive.com/2026/11/16/tesla-announces-multi-billion-euro-expansion-of-gigafactory-grunheide"
+  }
+ ]
+}

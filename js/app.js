@@ -4,6 +4,7 @@ import { COMPANIES, COMPANY_ORDER, PLUGINS, addCompany, STATUSES, STATUS_ORDER, 
 import * as fmt from './format.js';
 import * as starlink from './starlink.js';
 import { initPanels } from './panels.js';
+import { computeFresh, freshItems, markSeen } from './fresh.js';
 
 const NOW_YEAR = new Date().getFullYear();
 const STORE_KEY = 'muskatlas.view.v1';
@@ -156,6 +157,7 @@ function addLayers() {
   map.addSource('pads', { type: 'geojson', data: empty() });
   map.addSource('selected', { type: 'geojson', data: empty() });
   map.addSource('power', { type: 'geojson', data: empty() });
+  map.addSource('fresh', { type: 'geojson', data: empty() });
 
   const companyColor = ['match', ['get', 'company'], ...COMPANY_ORDER.flatMap(c => [c, COMPANIES[c].color]), '#888'];
 
@@ -247,6 +249,12 @@ function addLayers() {
   map.addLayer({
     id: 'news-pulse', type: 'circle', source: 'sites', filter: ['==', ['get', 'news'], 1],
     paint: { 'circle-radius': 14, 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 1.5, 'circle-stroke-opacity': 0.6, 'circle-pitch-alignment': 'map' },
+  });
+
+  // Glow around sites that changed since the last visit
+  map.addLayer({
+    id: 'fresh-glow', type: 'circle', source: 'fresh',
+    paint: { 'circle-radius': 22, 'circle-color': '#ffd27a', 'circle-blur': 0.9, 'circle-opacity': 0.6, 'circle-stroke-color': '#ffd27a', 'circle-stroke-width': 1.5, 'circle-stroke-opacity': 0.9 },
   });
 
   map.addLayer({
@@ -347,6 +355,24 @@ function refreshSuperchargers() {
   map.getSource('sc').setData({ type: 'FeatureCollection', features: feats });
 }
 
+function refreshFresh() {
+  const items = S.byId.size ? freshItems(S, PLUGINS) : [];
+  const ids = new Set(items.map(i => i.site).filter(id => S.byId.has(id)));
+  if (map?.getSource('fresh')) {
+    const feats = S.year === NOW_YEAR ? [...ids].map(id => S.byId.get(id)).filter(s => S.filters.companies.has(s.company))
+      .map(s => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [s.lon, s.lat] }, properties: { id: s.id } })) : [];
+    map.getSource('fresh').setData({ type: 'FeatureCollection', features: feats });
+  }
+  const badge = document.getElementById('news-count'), pill = document.getElementById('fresh-pill');
+  badge.hidden = !items.length; badge.textContent = items.length > 99 ? '99+' : items.length;
+  pill.hidden = !items.length || S.pillClosed;
+  if (!pill.hidden) {
+    pill.innerHTML = `<button id="fresh-show"><span class="glow"></span>${items.length} update${items.length > 1 ? 's' : ''} since ${fmt.date(S.fresh.since, { day: 'numeric', month: 'short' })}</button><button id="fresh-x" aria-label="Hide">✕</button>`;
+    document.getElementById('fresh-show').onclick = () => { S.pillClosed = true; pill.hidden = true; panels.openTab('news'); };
+    document.getElementById('fresh-x').onclick = () => { S.pillClosed = true; pill.hidden = true; };
+  }
+}
+
 function refreshTeslaLocations() {
   if (!map.getSource('tl')) return;
   // Find Us has no opening dates, so the layer only shows "today"
@@ -422,6 +448,7 @@ function refreshAll() {
   refreshSites();
   refreshSuperchargers();
   refreshTeslaLocations();
+  refreshFresh();
   refreshStarlink();
   refreshPads();
   renderTicker();
@@ -435,6 +462,7 @@ function animatePulse(t) {
     map.setPaintProperty('news-pulse', 'circle-radius', 11 + p * 16);
     map.setPaintProperty('news-pulse', 'circle-stroke-opacity', 0.7 * (1 - p));
   }
+  if (S.fresh && map.getLayer('fresh-glow')) map.setPaintProperty('fresh-glow', 'circle-opacity', 0.45 + 0.3 * Math.sin(t / 450));
   requestAnimationFrame(animatePulse);
 }
 
@@ -486,7 +514,8 @@ function globeFitZoom(pad) {
 function updatePadding() {
   if (!map) return;
   const padding = viewPadding();
-  const opts = { padding, duration: 300 };
+  // Clamped easing: the default curve could overshoot and leave the globe far off-centre on phones.
+  const opts = { padding, duration: 300, easing: t => { const x = Math.min(1, Math.max(0, t)); return x * (2 - x); } };
   // On phones, while looking at the whole globe, shrink it to fit above an opened panel.
   // While showing the whole globe and the user has not zoomed by hand, keep it sized to the free area.
   if (S.autoFit && map.getZoom() < 2.8) opts.zoom = globeFitZoom(padding);
@@ -793,6 +822,7 @@ async function boot() {
   const plugins = (await Promise.all((config.plugins ?? []).map(p => getJson(p.file)))).filter(p => p?.company?.id);
   for (const p of plugins) addCompany(p.company.id, p.company);
   S.plugins = plugins;
+  const returning = !!localStorage.getItem(STORE_KEY);
   loadView();
   wireCollapse();
   await createMap();
@@ -804,7 +834,7 @@ async function boot() {
     getJson('live/quotes.json'),
     getJson('live/launches.json'),
   ]);
-  const [energy, powerPatch] = await Promise.all([getJson('energy.json'), getJson('power_patch.json')]);
+  const [energy, powerPatch, schedule, workforce, events] = await Promise.all(['energy', 'power_patch', 'schedule', 'workforce', 'events'].map(f => getJson(`${f}.json`)));
   const seen = new Set();
   for (const f of [...siteFiles, ...plugins]) {
     for (const s of f?.sites ?? []) {
@@ -816,11 +846,12 @@ async function boot() {
     if (f?.updated && (!S.sitesUpdated || f.updated > S.sitesUpdated)) S.sitesUpdated = f.updated;
   }
   for (const [id, p] of Object.entries(powerPatch?.sites ?? {})) { const s = S.byId.get(id); if (s) s.power = p; }
-  S.energy = energy;
+  Object.assign(S, { energy, schedule, workforce, events: events?.events ?? [] });
   if (fin) for (const p of plugins) if (p.financials) fin.companies.push({ ...p.financials, id: p.company.id, plugin: true });
   Object.assign(S, { fin, changelog: changelog ?? { entries: [] }, meta: meta ?? {}, quotes, launches });
 
-  panels = initPanels(S, { selectSite, flyTo, openSide, countdown, statusAt, renderTicker });
+  computeFresh(S, returning);
+  panels = initPanels(S, { markSeen: () => { markSeen(S); refreshFresh(); }, selectSite, flyTo, openSide, countdown, statusAt, renderTicker });
   renderFilters();
   initSearch();
   renderTicker();

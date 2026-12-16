@@ -1,0 +1,270 @@
+{
+ "updated": "2026-12-16",
+ "method": "The first publicly stated date with a source, next to the latest date or what actually happened. Dates count to the end of the stated period, so '2026' means by December 2026.",
+ "sites": {
+  "spacex-ksc-lc-39a-starship": {
+   "milestone": "First Starship launch from Florida",
+   "original": {
+    "text": "Late 2025",
+    "by": "2025-12",
+    "said": "2025-03",
+    "url": "https://baynews9.com/fl/tampa/space/2025/03/04/spacex-plans-starship-super-heavy-launch-from-florida-in-late-2025"
+   },
+   "current": {
+    "text": "December 2026 (target, unconfirmed)",
+    "by": "2026-12",
+    "url": "https://www.nasaspaceflight.com/2026/07/starship-florida-pushing-launch/"
+   }
+  },
+  "spacex-ksc-roberts-road-gigabay": {
+   "milestone": "Building complete",
+   "original": {
+    "text": "August 2026",
+    "by": "2026-08",
+    "said": "2025-02",
+    "url": "https://www.constructiondive.com/news/spacex-florida-construction-gigabay-launchpad/740661/"
+   },
+   "revisions": [
+    {
+     "text": "End of 2026",
+     "by": "2026-12",
+     "said": "2025-03",
+     "url": "https://baynews9.com/fl/tampa/space/2025/03/04/spacex-plans-starship-super-heavy-launch-from-florida-in-late-2025"
+    }
+   ],
+   "current": {
+    "text": "Late 2026",
+    "by": "2026-12",
+    "url": "https://www.electronicspecifier.com/?p=179941"
+   }
+  },
+  "spacex-starbase-gigabay": {
+   "milestone": "Building complete",
+   "original": {
+    "text": "End of 2026",
+    "by": "2026-12",
+    "said": "2025-11",
+    "url": "https://www.electronicspecifier.com/?p=179941"
+   },
+   "current": {
+    "text": "Late 2026",
+    "by": "2026-12",
+    "url": "https://www.electronicspecifier.com/?p=179941"
+   }
+  },
+  "boring-dubai-loop-phase-1": {
+   "milestone": "Opening",
+   "original": {
+    "text": "Q2 2026",
+    "by": "2026-06",
+    "said": "2025-10",
+    "url": "https://gulfnews.com/uae/transport/elon-musks-dubai-loop-to-be-operational-by-mid-2026-1.500308642"
+   },
+   "revisions": [
+    {
+     "text": "About a year after design is complete",
+     "by": "2027-12",
+     "said": "2026-02",
+     "url": "https://www.mediaoffice.ae/en/news/2026/february/03-02/rta-signs-agreement-with-the-boring-company-to-commence-implementation-of-dubai-loop"
+    }
+   ],
+   "current": {
+    "text": "2028",
+    "by": "2028-12",
+    "said": "2026-09",
+    "url": "https://www.thenationalnews.com/news/uae/2026/09/10/elon-musks-boring-company-raises-3-billion-in-uae-led-funding-round/"
+   }
+  },
+  "boring-music-city-loop": {
+   "milestone": "First segment open",
+   "original": {
+    "text": "2026",
+    "by": "2026-12",
+    "said": "2025",
+    "url": "https://driveteslacanada.ca/news/the-boring-company-pushes-back-nashville-tunnel-opening-addresses-safety-and-expansion-questions/"
+   },
+   "current": {
+    "text": "2027",
+    "by": "2027-12",
+    "url": "https://driveteslacanada.ca/news/the-boring-company-pushes-back-nashville-tunnel-opening-addresses-safety-and-expansion-questions/"
+   }
+  },
+  "boring-vegas-loop-paradise": {
+   "milestone": "Opening",
+   "original": {
+    "text": "Before the November 2026 Grand Prix",
+    "by": "2026-11",
+    "said": "2026-09",
+    "url": "https://www.fox5vegas.com/2026/09/15/boring-company-expansion-pushes-vegas-loop-toward-paradise-road/"
+   },
+   "current": {
+    "text": "Late 2026",
+    "by": "2026-12",
+    "said": "2026-11",
+    "url": "https://www.reviewjournal.com/local/traffic/boring-co-s-vegas-loop-paradise-line-hits-snag-ahead-of-las-vegas-grand-prix-3916451/"
+   }
+  },
+  "xai-gun-range": {
+   "milestone": "Data center running",
+   "original": {
+    "text": "End of November 2026",
+    "by": "2026-11",
+    "said": "2026-11",
+    "url": "https://memphisreport.com/2026/11/04/spacexai-gun-range-spam-southaven-data-centers/"
+   },
+   "note": "The target date has passed and no source confirms that it is running."
+  },
+  "tesla-giga-berlin": {
+   "milestone": "First deliveries",
+   "original": {
+    "text": "July 2021",
+    "by": "2021-07",
+    "url": "https://electrek.co/2021/05/03/tesla-facing-6-month-delay-in-opening-gigafactory-berlin-german-report/"
+   },
+   "revisions": [
+    {
+     "text": "End of January 2022 (reported)",
+     "by": "2022-01",
+     "said": "2021-05",
+     "url": "https://electrek.co/2021/05/03/tesla-facing-6-month-delay-in-opening-gigafactory-berlin-german-report/"
+    }
+   ],
+   "actual": {
+    "text": "22 March 2022",
+    "by": "2022-03",
+    "url": "https://electrek.co/2022/03/22/elon-musk-delivers-firs-germany-tesla-model-y-gigafactory-berlin/"
+   }
+  },
+  "tesla-semi-factory-nevada": {
+   "milestone": "High-volume Semi production",
+   "original": {
+    "text": "2019",
+    "by": "2019-12",
+    "url": "https://electrek.co/2025/04/28/tesla-gives-update-semi-factory-on-track-volume-production-2026/"
+   },
+   "revisions": [
+    {
+     "text": "Late 2025",
+     "by": "2025-12",
+     "said": "2024-04",
+     "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/IR/TSLA-Q1-2024-Update.pdf"
+    },
+    {
+     "text": "2026",
+     "by": "2026-12",
+     "said": "2025-04",
+     "url": "https://electrek.co/2025/04/28/tesla-gives-update-semi-factory-on-track-volume-production-2026/"
+    }
+   ],
+   "actual": {
+    "text": "24 September 2026",
+    "by": "2026-09",
+    "url": "https://www.ttnews.com/articles/tesla-semi-high-volume"
+   },
+   "note": "The 2019 date was for the truck itself; the dedicated factory was announced in 2023."
+  },
+  "tesla-samsung-taylor-ai-chips": {
+   "milestone": "Volume production",
+   "original": {
+    "text": "October 2024",
+    "by": "2024-10",
+    "url": "https://www.koreatimes.co.kr/business/tech-science/20260420/samsungs-taylor-plant-to-begin-operations-with-tesla-chips-ready-for-fabrication"
+   },
+   "current": {
+    "text": "H2 2027",
+    "by": "2027-12",
+    "said": "2026-07",
+    "url": "https://electrek.co/2026/07/13/samsung-taylor-fab-tesla-ai5-chip-2nm/"
+   },
+   "note": "Samsung's own fab. The 2024 date was Samsung's start of operations, set before the Tesla contract."
+  },
+  "tesla-mufasa-vlissingen": {
+   "milestone": "In operation",
+   "original": {
+    "text": "2026",
+    "by": "2026-12",
+    "url": "https://www.energy-storage.news/dutch-developer-lion-storage-planning-1-5gwh-bess-for-2026-operation"
+   },
+   "current": {
+    "text": "H1 2027",
+    "by": "2027-06",
+    "said": "2025-02",
+    "url": "https://www.enlit.world/library/finance-closed-for-project-mufasa-the-biggest-dutch-battery-project"
+   }
+  },
+  "tesla-giga-mexico": {
+   "milestone": "Production start",
+   "original": {
+    "text": "2025",
+    "by": "2025-12",
+    "said": "2023",
+    "url": "https://insideevs.com/news/740235/tesla-mexico-gigafactory-status-musk/"
+   },
+   "note": "Paused in July 2024; no new date has been given.",
+   "paused": true
+  },
+  "tesla-giga-texas-cybercab": {
+   "milestone": "Production start",
+   "original": {
+    "text": "2026 (\"before 2027\")",
+    "by": "2026-12",
+    "said": "2024-10",
+    "url": "https://www.axios.com/2024/10/11/tesla-robotaxi-tesla-cybercab-we-robot-musk"
+   },
+   "actual": {
+    "text": "April 2026",
+    "by": "2026-04",
+    "url": "https://electrek.co/2026/04/23/tesla-cybercab-production-starts-no-nhtsa-2500-vehicle-cap/"
+   }
+  },
+  "tesla-megafactory-texas": {
+   "milestone": "Production start",
+   "original": {
+    "text": "Late 2026",
+    "by": "2026-12",
+    "said": "2025-09",
+    "url": "https://www.teslarati.com/teslas-new-megablock-powers-400000-homes-in-under-a-month/"
+   },
+   "actual": {
+    "text": "August 2026",
+    "by": "2026-08",
+    "url": "https://electrek.co/2026/08/06/tesla-megapack-3-production-starts-texas/"
+   }
+  },
+  "tesla-megafactory-shanghai": {
+   "milestone": "Production start",
+   "original": {
+    "text": "Q2 2024",
+    "by": "2024-06",
+    "said": "2023-04",
+    "url": "https://en.people.cn/n3/2023/0410/c90000-20003145.html"
+   },
+   "revisions": [
+    {
+     "text": "Q1 2025",
+     "by": "2025-03",
+     "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250211/b7d9ad02808d4ade949eef453fb5a614.html"
+    }
+   ],
+   "actual": {
+    "text": "11 February 2025",
+    "by": "2025-02",
+    "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250211/b7d9ad02808d4ade949eef453fb5a614.html"
+   }
+  },
+  "tesla-giga-shanghai": {
+   "milestone": "Production start",
+   "original": {
+    "text": "End of 2019",
+    "by": "2019-12",
+    "said": "2019-01",
+    "url": "https://www.pressreader.com/egypt/the-daily-news-egypt/20190110/281659666185195"
+   },
+   "actual": {
+    "text": "October 2019",
+    "by": "2019-10",
+    "url": "https://en.wikipedia.org/wiki/Gigafactory_Shanghai"
+   }
+  }
+ }
+}
